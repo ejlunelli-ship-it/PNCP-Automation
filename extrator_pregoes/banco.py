@@ -1,4 +1,4 @@
-"""SQLite: tabela `itens` (uma linha por item) e `licitantes` (uma linha por licitante em cada item).
+"""SQLite: tabelas `itens` (uma linha por item), `licitantes` (uma por licitante em cada item) e `lances` (uma por lance).
 
 Cada execução atualiza o que foi processado (INSERT OR REPLACE) e mantém o resto. Ao regravar um item, os
 licitantes antigos dele são apagados antes, para não sobrarem os de uma leitura anterior.
@@ -9,7 +9,8 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 
-from .modelo import CHAVE_ITEM, CHAVE_LICITANTE, COLUNAS_ITEM, COLUNAS_LICITANTE, Licitante, RegistroPregao
+from .modelo import (CHAVE_ITEM, CHAVE_LANCE, CHAVE_LICITANTE, COLUNAS_ITEM, COLUNAS_LANCE, COLUNAS_LICITANTE,
+                     LanceItem, Licitante, RegistroPregao)
 
 
 def _tipo(modelo, campo):
@@ -43,21 +44,25 @@ def _preparar(con, tabela, modelo, colunas, chave):
             con.execute(f"ALTER TABLE {tabela} ADD COLUMN {c} {_tipo(modelo, c)}")
 
 
-def gravar(registros, licitantes, destino):
-    """Grava itens com chave completa e seus licitantes. Devolve (itens, itens_sem_chave, licitantes)."""
+def gravar(registros, licitantes, lances, destino):
+    """Grava itens com chave completa, seus licitantes e lances. Devolve (itens, sem_chave, licitantes, lances)."""
     destino = Path(destino)
     destino.parent.mkdir(parents=True, exist_ok=True)
     itens = [r.model_dump() for r in registros]
     com_chave = [i for i in itens if all(i.get(c) is not None for c in CHAVE_ITEM)]
     chaves = {tuple(i[c] for c in CHAVE_ITEM) for i in com_chave}
     lics = [l.model_dump() for l in licitantes if tuple(getattr(l, c) for c in CHAVE_ITEM) in chaves]
+    lans = [l.model_dump() for l in lances if tuple(getattr(l, c) for c in CHAVE_ITEM) in chaves]
 
     with sqlite3.connect(destino) as con:
         _preparar(con, "itens", RegistroPregao, COLUNAS_ITEM, CHAVE_ITEM)
         _preparar(con, "licitantes", Licitante, COLUNAS_LICITANTE, CHAVE_LICITANTE)
+        _preparar(con, "lances", LanceItem, COLUNAS_LANCE, CHAVE_LANCE)
         con.execute("CREATE INDEX IF NOT EXISTS licitantes_documento ON licitantes (chave_documento)")
-        con.executemany(
-            "DELETE FROM licitantes WHERE " + " AND ".join(f"{c} = ?" for c in CHAVE_ITEM), sorted(chaves))
+        con.execute("CREATE INDEX IF NOT EXISTS lances_documento ON lances (chave_documento)")
+        for tabela in ("licitantes", "lances"):
+            con.executemany(
+                f"DELETE FROM {tabela} WHERE " + " AND ".join(f"{c} = ?" for c in CHAVE_ITEM), sorted(chaves))
         con.executemany(
             f"INSERT OR REPLACE INTO itens ({', '.join(COLUNAS_ITEM)}) VALUES ({', '.join('?' * len(COLUNAS_ITEM))})",
             [[_valor(i[c]) for c in COLUNAS_ITEM] for i in com_chave])
@@ -65,4 +70,7 @@ def gravar(registros, licitantes, destino):
             f"INSERT OR REPLACE INTO licitantes ({', '.join(COLUNAS_LICITANTE)}) "
             f"VALUES ({', '.join('?' * len(COLUNAS_LICITANTE))})",
             [[_valor(l[c]) for c in COLUNAS_LICITANTE] for l in lics])
-    return len(com_chave), len(itens) - len(com_chave), len(lics)
+        con.executemany(
+            f"INSERT OR REPLACE INTO lances ({', '.join(COLUNAS_LANCE)}) VALUES ({', '.join('?' * len(COLUNAS_LANCE))})",
+            [[_valor(l[c]) for c in COLUNAS_LANCE] for l in lans])
+    return len(com_chave), len(itens) - len(com_chave), len(lics), len(lans)

@@ -1,11 +1,12 @@
 """Modelos: a linha do item (todos os campos do extrator_homologacao + resumo dos licitantes) e a linha de licitante."""
 
+from datetime import datetime
 from typing import Annotated
 
 from pydantic import BaseModel, ConfigDict, Field
 
 from extrator_homologacao.validacao import COLUNAS as COLUNAS_ANTIGAS
-from extrator_homologacao.validacao import Dinheiro, RegistroExtracao
+from extrator_homologacao.validacao import Dinheiro, Percentual, RegistroExtracao
 
 TIPOS_DOCUMENTO = ("CNPJ", "CPF", "ESTRANGEIRO", "OUTRO")
 
@@ -49,8 +50,39 @@ class Licitante(BaseModel):
     versao_parser: str | None = None
 
 
+class LanceItem(BaseModel):
+    """Uma linha = um lance da tabela "Lances do Item", na ordem do PDF. Chave: item + ordem.
+
+    Fechado/Aberto: a etapa fechada não tem lances na tabela (são as propostas "Valor proposta", que ficam em
+    `licitantes`); os lances daqui são da etapa aberta (ou do desempate).
+    """
+
+    model_config = ConfigDict(extra="forbid")
+
+    uasg: str | None = None
+    modalidade_compra: str | None = None
+    numero_compra: str | None = None
+    item: int | None = None
+    grupo: str | None = None
+    modo_disputa: str | None = None
+    ordem: int                                # posição na tabela de lances do PDF
+    documento: str
+    chave_documento: str                      # liga à tabela licitantes
+    data_hora: datetime | None = None
+    valor: Dinheiro                           # unitário, em R$ (Maior Desconto: o valor em R$ do par "P% (R$ V)")
+    percentual: Percentual | None = None      # Maior Desconto: desconto em %, quando o par é encontrado
+    excluido: bool                            # lance marcado com * no PDF
+    etapa: str | None = None                  # aberta, fechada ou desempate; vazio se o parser não separou as etapas
+    lance_vencedor: bool | None = None        # lance de onde saiu o lance aceito (último do vencedor com o valor aceito)
+    arquivo_origem: str | None = None
+    hash_arquivo: str | None = None
+    versao_parser: str | None = None
+
+
 COLUNAS_ITEM = list(RegistroPregao.model_fields)
 COLUNAS_LICITANTE = list(Licitante.model_fields)
+COLUNAS_LANCE = list(LanceItem.model_fields)
 CHAVE_ITEM = ("uasg", "modalidade_compra", "numero_compra", "item")
 CHAVE_LICITANTE = CHAVE_ITEM + ("chave_documento",)
+CHAVE_LANCE = CHAVE_ITEM + ("ordem",)
 assert set(COLUNAS_ANTIGAS) <= set(COLUNAS_ITEM)  # nenhum campo do parser antigo pode faltar

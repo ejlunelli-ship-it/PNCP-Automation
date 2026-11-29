@@ -43,7 +43,7 @@ def main(argv=None):
         print(f"Nenhum PDF encontrado em {args.pasta} ({args.padrao})")
         return 1
 
-    registros, licitantes = processar_lote(
+    registros, licitantes, lances = processar_lote(
         pdfs, cache_path=args.saida.with_name(args.saida.stem + ".cache.json"),
         reprocessar=args.reprocessar, ocr=not args.sem_ocr, workers=args.workers)
     compras = dados_das_compras(args.pasta, PASTA_PADRAO)
@@ -51,23 +51,23 @@ def main(argv=None):
     pasta_raiz = Path(args.pasta)
     registros = [r.model_copy(update={"pasta": _pasta(p, pasta_raiz), **compras.get(id_compra(p), vazio)})
                  for r, p in zip(registros, pdfs)]
-    gerar_excel(registros, licitantes, args.saida)
+    gerar_excel(registros, licitantes, lances, args.saida)
 
     db = args.db or args.saida.with_suffix(".db")
     if args.todos:
         print(f"--todos: SQLite não atualizado ({db})")
     else:
-        itens, sem_chave, n_lic = gravar(registros, licitantes, db)
+        itens, sem_chave, n_lic, n_lan = gravar(registros, licitantes, lances, db)
         extra = f", {sem_chave} sem uasg/compra/item ignorado(s)" if sem_chave else ""
-        log.info("sqlite - %d item(ns) e %d licitante(s) gravado(s)%s - %s", itens, n_lic, extra, db)
-        print(f"SQLite: {itens} item(ns) e {n_lic} licitante(s) gravado(s){extra} -> {db}")
+        log.info("sqlite - %d item(ns), %d licitante(s) e %d lance(s) gravado(s)%s - %s", itens, n_lic, n_lan, extra, db)
+        print(f"SQLite: {itens} item(ns), {n_lic} licitante(s) e {n_lan} lance(s) gravado(s){extra} -> {db}")
 
     contagem = {}
     for r in registros:
         contagem[r.status_extracao] = contagem.get(r.status_extracao, 0) + 1
     resumo = ", ".join(f"{s}: {n}" for s, n in sorted(contagem.items()))
     log.info("fim - %d PDF(s) - %s - %s", len(registros), resumo, args.saida)
-    print(f"{len(registros)} PDF(s) processados ({resumo}); {len(licitantes)} licitante(s) -> {args.saida}")
+    print(f"{len(registros)} PDF(s) processados ({resumo}); {len(licitantes)} licitante(s); {len(lances)} lance(s) -> {args.saida}")
     print(f"Log: {args.saida.with_suffix('.log')}")
     return 0
 

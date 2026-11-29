@@ -4,4 +4,4 @@ Reaproveita a leitura de `extrator_homologacao` (mesmos campos e regras por modo
 todos os licitantes de cada item (CNPJ, CPF ou identificador estrangeiro).
 """
 
-VERSAO_PARSER = "2.0.0"
+VERSAO_PARSER = "2.1.0"

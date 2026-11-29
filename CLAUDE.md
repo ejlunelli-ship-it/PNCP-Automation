@@ -20,7 +20,7 @@ Detalhes: [docs/README.md](docs/README.md) (índice). Comece por
 | Coletar pregões de órgãos | `get.py` | `dados/brutos/`, `dados/filtrados/pregao_<modo>/` |
 | Baixar PDFs (PNCP automático → navegador manual) | `relatorios.py` + `pncp_arquivos.py` | `dados/filtrados/<pasta>/relatorios/`, `pendentes.csv` |
 | Extrair campos dos PDFs | `python -m extrator_homologacao` | `dados/extracao/homologacoes.{xlsx,db}` |
-| Extrair campos dos PDFs dos 3 modos + todos os licitantes (parser 2.0.0; reaproveita o `extrator_homologacao`, que não muda) | `python -m extrator_pregoes` | `dados/extracao/pregoes.{xlsx,db}` (tabelas `itens` e `licitantes`) |
+| Extrair campos dos PDFs dos 3 modos + todos os licitantes (parser 2.1.0; reaproveita o `extrator_homologacao`, que não muda) | `python -m extrator_pregoes` | `dados/extracao/pregoes.{xlsx,db}` (tabelas `itens`, `licitantes` e `lances`) |
 | Base nacional (API, sem PDF) | `coleta_anos.py`, `coleta_itens.py`, `coleta_resultados.py` | `dados/brutos/<ano>/` |
 | Banco unificado da base nacional | `banco_unificado.py` | `dados/pncp.db` |
 | Pregões das demais plataformas (PNCP, por mês) | `coleta_pncp.py <início> [fim]` | `dados/brutos_pncp/<ano>/`, `dados/pncp.db` (`fonte = 'pncp'`) |

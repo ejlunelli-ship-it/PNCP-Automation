@@ -17,14 +17,14 @@ from extrator_homologacao.validacao import ERRO, OK, REVISAR, validar
 
 from . import VERSAO_PARSER
 from .extracao import extrair_documento
-from .modelo import CHAVE_ITEM, Licitante, RegistroPregao
+from .modelo import CHAVE_ITEM, LanceItem, Licitante, RegistroPregao
 
 log = logging.getLogger(__name__)
 HASH_THREADS = 8
 
 
 def processar_pdf(caminho, ocr=True):
-    """Devolve (RegistroPregao, [Licitante]). Nunca lança exceção: erros viram status ERRO."""
+    """Devolve (RegistroPregao, [Licitante], [LanceItem]). Nunca lança exceção: erros viram status ERRO."""
     caminho = Path(caminho)
     base = {"arquivo_origem": str(caminho), "versao_parser": VERSAO_PARSER,
             "processado_em": datetime.now().replace(microsecond=0)}
@@ -35,7 +35,7 @@ def processar_pdf(caminho, ocr=True):
         layout = layouts.ATUAL if usou_ocr else layouts.detectar(paginas)
         if layout == layouts.ANTIGO:
             paginas = paginas_em_ordem_visual(caminho)
-        r, lics = extrair_documento(paginas, caminho.name, layout)
+        r, lics, lances = extrair_documento(paginas, caminho.name, layout)
         if usou_ocr:
             r.avisos.append("texto obtido por OCR: conferir valores")
         problemas = r.problemas + validar(r.dados)
@@ -51,16 +51,17 @@ def processar_pdf(caminho, ocr=True):
         ident = {c: r.dados.get(c) for c in CHAVE_ITEM} | {"grupo": r.dados.get("grupo"),
                                                            "modo_disputa": r.dados.get("modo_disputa")}
         tecnicos = {"arquivo_origem": str(caminho), "hash_arquivo": base["hash_arquivo"], "versao_parser": VERSAO_PARSER}
-        return registro, [Licitante(**ident, **l, **tecnicos) for l in lics]
+        return (registro, [Licitante(**ident, **l, **tecnicos) for l in lics],
+                [LanceItem(**ident, **l, **tecnicos) for l in lances])
     except RelatorioNaoSuportado as e:
         log.warning("%s: %s", caminho, e)
-        return RegistroPregao(**base, status_extracao=ERRO, erros_extracao=str(e)), []
+        return RegistroPregao(**base, status_extracao=ERRO, erros_extracao=str(e)), [], []
     except ValidationError as e:
         log.exception("validação do modelo falhou em %s", caminho)
-        return RegistroPregao(**base, status_extracao=ERRO, erros_extracao=f"modelo inválido: {e}"), []
+        return RegistroPregao(**base, status_extracao=ERRO, erros_extracao=f"modelo inválido: {e}"), [], []
     except Exception as e:  # um PDF com problema não interrompe o lote
         log.exception("erro ao processar %s", caminho)
-        return RegistroPregao(**base, status_extracao=ERRO, erros_extracao=f"{type(e).__name__}: {e}"), []
+        return RegistroPregao(**base, status_extracao=ERRO, erros_extracao=f"{type(e).__name__}: {e}"), [], []
 
 
 def _json_padrao(v):
@@ -72,7 +73,7 @@ def _json_padrao(v):
 
 
 def carregar_cache(caminho):
-    """{chave: {registro, licitantes}} somente da versão atual do parser."""
+    """{chave: {registro, licitantes, lances}} somente da versão atual do parser."""
     caminho = Path(caminho)
     if not caminho.exists():
         return {}
@@ -93,7 +94,7 @@ def salvar_cache(caminho, cache):
 
 
 def processar_lote(pdfs, cache_path=None, reprocessar=False, ocr=True, workers=1):
-    """Devolve (registros, licitantes): um registro por PDF, na ordem recebida, e a lista de licitantes de todos."""
+    """Devolve (registros, licitantes, lances): um registro por PDF, na ordem recebida, e as listas de todos."""
     cache = {} if (reprocessar or not cache_path) else carregar_cache(cache_path)
     resultados = [None] * len(pdfs)
     pendentes = {}
@@ -109,13 +110,14 @@ def processar_lote(pdfs, cache_path=None, reprocessar=False, ocr=True, workers=1
     for i, (pdf, (h_arq, erro)) in enumerate(zip(pdfs, hashes)):
         if erro is not None:
             resultados[i] = (RegistroPregao(arquivo_origem=str(pdf), versao_parser=VERSAO_PARSER,
-                                            status_extracao=ERRO, erros_extracao=f"leitura: {erro}"), [])
+                                            status_extracao=ERRO, erros_extracao=f"leitura: {erro}"), [], [])
             continue
         h = chave_cache(h_arq, pdf)
         if h in cache:
             v = cache[h]
             resultados[i] = (RegistroPregao(**{**v["registro"], "arquivo_origem": str(pdf)}),
-                             [Licitante(**{**l, "arquivo_origem": str(pdf)}) for l in v["licitantes"]])
+                             [Licitante(**{**l, "arquivo_origem": str(pdf)}) for l in v["licitantes"]],
+                             [LanceItem(**{**l, "arquivo_origem": str(pdf)}) for l in v["lances"]])
             continue
         pendentes.setdefault(h, []).append(i)
 
@@ -128,14 +130,17 @@ def processar_lote(pdfs, cache_path=None, reprocessar=False, ocr=True, workers=1
     else:
         feitos = [processar_pdf(p, ocr) for _, p in unicos]
 
-    for (h, _), (reg, lics) in zip(unicos, feitos):
+    for (h, _), (reg, lics, lances) in zip(unicos, feitos):
         log.info("%s: %s%s", reg.arquivo_origem, reg.status_extracao,
                  f" - {reg.erros_extracao}" if reg.status_extracao != OK and reg.erros_extracao else "")
         if reg.status_extracao != ERRO:
-            cache[h] = {"registro": reg.model_dump(), "licitantes": [l.model_dump() for l in lics]}
+            cache[h] = {"registro": reg.model_dump(), "licitantes": [l.model_dump() for l in lics],
+                        "lances": [l.model_dump() for l in lances]}
         for i in pendentes[h]:
             resultados[i] = (reg.model_copy(update={"arquivo_origem": str(pdfs[i])}),
-                             [l.model_copy(update={"arquivo_origem": str(pdfs[i])}) for l in lics])
+                             [l.model_copy(update={"arquivo_origem": str(pdfs[i])}) for l in lics],
+                             [l.model_copy(update={"arquivo_origem": str(pdfs[i])}) for l in lances])
     if cache_path:
         salvar_cache(cache_path, cache)
-    return [r for r, _ in resultados], [l for _, ls in resultados for l in ls]
+    return ([r for r, _, _ in resultados], [l for _, ls, _ in resultados for l in ls],
+            [l for _, _, ls in resultados for l in ls])
