@@ -585,6 +585,34 @@ Atualize este arquivo ao tomar uma decisão ou concluir um passo (com data).
     validada está vazia até a revisão (`validar_revisao.py`). Antes de qualquer análise de preços, falta decidir e registrar
     como priorizar a revisão (por exemplo, a classe A do cenário rigoroso, com 6.216 famílias) e se haverá um período de
     formação para uma cesta causal.
+    - **25/11/2026 — priorização decidida e auditoria automática feita**
+      ([`analises/validacao_tecnica_cesta_20261125/`](../analises/validacao_tecnica_cesta_20261125/relatorio.md)).
+      - **Priorização:** P1 = A ∩ rigoroso (4.122), depois P2–P4, ordenados por compras.
+      - **Auditoria do P1:** cobriu 100% das 8.324 descrições. Resultado: 96,5% sem divergência no texto do catálogo,
+        143 a examinar e 1 conflito objetivo (desmembrável).
+      - **Formulários:** prontos para o piloto (100) e para todo o P1, com dupla revisão e fonte documental obrigatória.
+      - **Falta:**
+        1. cadastrar os revisores;
+        2. revisar o piloto e depois o P1;
+        3. rodar `executar.py concluir --exigir-dupla-revisao`.
+      - **Estado:** nenhum produto aprovado; `cesta_validada.csv` não existe.
+    - **25/11/2026 — validação automática (validador 2.0.0, sem revisão humana)**
+      ([`saidas/auto_P1_20261125/`](../analises/validacao_tecnica_cesta_20261125/saidas/auto_P1_20261125/conclusao.md)).
+      - **Famílias:** S1 de catálogo 3.065; S2 com ressalva 107; inconclusivos 949; CP1860 desmembrado.
+      - **Itens:** 36 validados individualmente pelo TR ou edital.
+      - **Decisão:** S1 é equivalência de catálogo, não conformidade das compras. O leitor do estudo econométrico ainda
+        exige `cesta_validada.csv` (revisão humana).
+      - **Falta:**
+        1. configuração própria no estudo para usar a integração automática, declarando se é por catálogo ou por item;
+        2. ampliar a amostra documental e acrescentar OCR, para aumentar o S4;
+        3. revisar as marcas de risco herdadas da auditoria 1.2.0, que são ruidosas e responsáveis por parte dos inconclusivos.
+    - **25/11/2026 — rodada econométrica exploratória sobre a S1**
+      ([`analises/efeito_modos_cesta_auto_S1_20261125/`](../analises/efeito_modos_cesta_auto_S1_20261125/conclusao.md)).
+      - **Resultado:** E3 −5,1 lp; E7 −2,2 lp; dCDH −6,5 lp, sem significância após Holm.
+      - **Identificação:** os placebos pré-troca continuam falhando e o HonestDiD inclui zero; as estimativas são sensíveis
+        à ponderação e à composição de produtos.
+      - **Decisão:** a heterogeneidade técnica não era o obstáculo à identificação.
+      - **Robustez da P1:** interrompida por memória e depois reexecutada; as 14 referências ficam estáveis (−5,75 a −5,50 lp).
 19. **Efeito A × AF na cesta padronizada (25/11/2026, exploratório)**
     ([`analises/efeito_modos_cesta_padronizada_20261124/`](../analises/efeito_modos_cesta_padronizada_20261124/conclusao.md)).
     - **Amostra:** sem produtos aprovados, tudo foi estimado sobre a cesta candidata e é exploratório.
@@ -596,6 +624,39 @@ Atualize este arquivo ao tomar uma decisão ou concluir um passo (com data).
       2. refazer o estudo com a amostra principal, que o código já suporta;
       3. ampliar os pré-períodos;
       4. investigar a seleção das trocas (reversão à média antes do abandono).
+    - **25/11/2026 — risk-set matching + DiD na S1**
+      ([`analises/risk_set_matching_s1_20261125/`](../analises/risk_set_matching_s1_20261125/conclusao.md); sem commit).
+      - **Desenho:** regimes trimestrais inequívocos; pareamento por evento (M0 institucional, M1 com preços de formação,
+        PS de mudança, PSM); placebo reservado em t0−2 → t0−1; peso igual por evento; protocolo congelado antes dos
+        desfechos.
+      - **Resultado:** o desenho **não tem suporte**. Dos 309 eventos inequívocos da janela, 9 têm histórico suficiente,
+        4 são pareados e balanceados (todos adoções) e só 2 têm desfecho em t0. A insuficiência foi declarada antes da
+        Fase II; as estimativas (+16 lp, IC ±70) são descritivas.
+      - **Por quê:** 10% dos trimestres misturam os modos, só 53% dos UASG-trimestres com compras têm índice S1 e as
+        cestas mudam quase inteiramente (C2 e C3 não estimáveis).
+      - **Decisão:** o matching não resolveu a endogeneidade nem melhorou a identificação.
+      - **Próximo passo (se houver):** pré-registrar um desfecho de maior cobertura e/ou períodos semestrais. Pela tabela
+        de viabilidade, a ordem de grandeza é de dezenas de eventos com placebo.
+    - **25/11/2026 — associação com efeitos fixos na S1 (M1–M5)**
+      ([`analises/associacao_modos_s1_fe_20261125/`](../analises/associacao_modos_s1_fe_20261125/conclusao.md); sem commit).
+      - **Amostra:** compra × produto, sem filtro A1.
+      - **Resultado:** M1 (UF × produto × trimestre + CNPJ) −4,65 lp; M2 −4,96; M3 −6,25 (3,4 órgãos efetivos); M4 −4,24
+        (WCR p = 0,19; sem o Exército, −1,9); M5 +1,5 com 301 compras (na mesma amostra, M1 ≈ 0).
+      - **Inferência:** nenhum modelo tem significância robusta (G* < 20).
+      - **Decisão:** a associação de −4% a −6% é estável no controle por órgão; as comparações dentro do órgão ou da UASG
+        dependem de pouquíssimas instituições. Associação condicional, não causal.
+
+    - **26/11/2026 — efeito do orçamento sigiloso × aberto**
+      ([`analises/efeito_sigilo_20261126/`](../analises/efeito_sigilo_20261126/conclusao.md); sem commit).
+      - **Decisão de dados:** só `fonte = 'dados_abertos'`. No PNCP das demais plataformas, a flag de sigilo é zerada
+        quando o sigilo cai, e os sigilosos aparecem com estimado 0.
+      - **Resultado:** o preço relativo (mediana leave-out por produto × ano) não muda (D2 M3 −0,1; M4 +0,5; Holm 1). O
+        desconto sobre o estimado é maior (+3,9 em M3), mas é artefato do estimado mais alto (V1). O sigilo aumenta os
+        fracassados (+1,3 a +3,7 p.p.) e reduz os desertos (≈ −1,2 p.p.) e as homologações (−2,6 p.p. em M4).
+      - **Decisão:** não usar "desconto sobre o estimado" para comparar sigilo; o efeito do sigilo é no processo, não no
+        preço.
+      - **Próximo passo (se houver):** teste confirmatório da redução de preço nos produtos com ≥ 20 CNPJs (−2,6 lp,
+        exploratório) e custo administrativo dos fracassados (republicações).
 
 ## Questões em aberto
 
@@ -606,6 +667,8 @@ Atualize este arquivo ao tomar uma decisão ou concluir um passo (com data).
 - **21/11/2026 — desfecho por modo de disputa concluído:** [relatório](../analises/desfecho_modos_20261121/relatorio.md), com protocolo prévio. Compras.gov.br, Pregão Eletrônico de 2023-01 a 2026-06 (5,08 milhões de itens decididos, 263 mil compras). Quatro especificações (bruta; controles; + UASG, a principal; UASG × CATMAT × ano), erro-padrão agrupado por CNPJ e CATMAT, Holm sobre 10 testes. Aberto-Fechado × Aberto: nenhuma diferença significativa em fracasso, deserção ou homologação da compra; a diferença bruta (AF com mais fracasso) vem dos órgãos que usam cada modo. Fechado-Aberto: compras com 5,2 p.p. menos chance de homologar todos os itens (IC95 −8,0 a −2,5; p Holm 0,002), sem diferença por item; compatível com compras FA maiores (24 itens contra 19). Resultados associativos.
 
 - **21/11/2026 — uso dos modos Aberto-Fechado e Fechado-Aberto concluído:** [relatório](../analises/uso_modos_20261121/relatorio.md), com protocolo prévio. Todas as plataformas, nov/2022 a out/2026 (1,07 milhão de compras, 35 mil unidades). Uso estável: AF em ~37% das compras do Compras.gov.br e ~21% nas outras, sem tendência significativa depois de Holm (no Compras.gov.br a queda de 2023 para 2025 vem da entrada de unidades novas). Só a queda do FA no Compras.gov.br passa em Holm (−0,25 p.p./ano dentro da unidade; p Holm 0,02); nas outras plataformas o FA sobe por causa da Agili Software (municípios de MT, 93–98% FA, 34% das compras FA da base). **A unidade explica 82–84% da escolha do AF**; a categoria do objeto, 2%, e quase nada além da unidade; 49% das unidades do Compras.gov.br quase nunca usam AF e 23% usam quase sempre. Implicações para o projeto: (a) comparar modos sem controlar a unidade mistura o modo com quem o usa; (b) o pareamento UASG × item só usa as unidades com os dois modos (28% com uso misto de fato), o que pesa na questão de representatividade abaixo; (c) 2023 tem poucas compras no Compras.gov.br (transição para a Lei 14.133) e não se compara diretamente com os anos seguintes.
+
+- **05/12/2026 — extração do Aberto (2024-01 a 2026-04) concluída com o `extrator_pregoes` 2.1.0 (o `integrity_check` do banco inteiro foi interrompido após mais de 12 h; integridade não confirmada, só as revisões mês a mês):** 28 meses lidos de `D:\PNCP_aberto\filtrados\` e gravados em `D:\aberto_parser-2.1.0.db` (banco novo, separado do AF 1.9.1; `itens` com as colunas do banco AF mais as novas, mais `licitantes` e `lances`; **a junção com a base do Aberto-Fechado e do Fechado-Aberto ainda não foi testada**). Detalhes do método e das armadilhas (Excel estoura em 1.048.576 linhas; guarda `__main__` no Windows; revisão por índice) na linha de 05/12/2026 do histórico de [07](07-metodologia-de-extracao.md). Pendências antes de usar a base: (a) **2025-06:** 26 itens "Aberto/Fechado" (UASG 984123, pregão 97011/2025) na pasta do Aberto, que podem duplicar a base do AF; (b) **2024-05:** 76 itens (UASG 987693, pregão 90018/2024) com tabela de lances não reconhecida, em REVISAR; (c) PDFs sem item no banco (0 a 26 por mês) e itens não desertos sem licitantes (0 a 76 por mês) ainda não diagnosticados mês a mês; só 2024-05 e 2025-06 foram; (d) 2026-05 em diante não foi extraído (download do Aberto vai até 2026-04).
 
 - Proposta inicial de fornecedor depois inabilitado deve definir o melhor lance aberto? Em Fortaleza
   90119/2025, item 1, ela dá 0,53 contra 0,74 dos lances, e o `ganho_fechada` zera.
