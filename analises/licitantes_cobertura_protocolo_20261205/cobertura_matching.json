@@ -1,0 +1,43 @@
+{
+ "impressao_bancos_antes": {
+  "A": {
+   "bytes": 89674584064,
+   "mtime_ns": 1796537697002867900
+  },
+  "AF": {
+   "bytes": 1971388416,
+   "mtime_ns": 1795371905136539700
+  }
+ },
+ "itens_sem_idCompra": 0,
+ "linhas_busca": {
+  "A": 48864,
+  "AF": 39689
+ },
+ "chaves_multiplas": {
+  "A": 0,
+  "AF": 0
+ },
+ "modo_no_banco": [
+  {
+   "af": false,
+   "modo_disputa": "Aberto",
+   "n": 67419
+  },
+  {
+   "af": true,
+   "modo_disputa": "Aberto/Fechado",
+   "n": 56636
+  }
+ ],
+ "impressao_bancos_depois": {
+  "A": {
+   "bytes": 89674584064,
+   "mtime_ns": 1796537697002867900
+  },
+  "AF": {
+   "bytes": 1971388416,
+   "mtime_ns": 1795371905136539700
+  }
+ }
+}

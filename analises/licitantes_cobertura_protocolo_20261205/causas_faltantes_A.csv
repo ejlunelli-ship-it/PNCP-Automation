@@ -1,0 +1,15 @@
+matching,causa,itens_A
+anual_principal,"baixado completo, item nao esta no banco",186
+anual_principal,"no banco, sem licitantes validos (status/0)",35
+anual_principal,ok: licitantes no banco,18443
+anual_principal,sem linha no registro de download,2159
+anual_simples,"baixado completo, item nao esta no banco",596
+anual_simples,"no banco, sem licitantes validos (status/0)",80
+anual_simples,ok: licitantes no banco,48687
+anual_simples,sem linha no registro de download,6946
+mensal_desconto,"baixado completo, item nao esta no banco",626
+mensal_desconto,ok: licitantes no banco,92
+mensal_desconto,sem linha no registro de download,49
+mensal_preco,"baixado completo, item nao esta no banco",615
+mensal_preco,ok: licitantes no banco,82
+mensal_preco,sem linha no registro de download,46

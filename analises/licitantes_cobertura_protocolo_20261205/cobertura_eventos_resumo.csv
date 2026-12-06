@@ -1,0 +1,4 @@
+tipo,eventos,cnpjs,compras_janela,compras_cobertas,pct_compras_cobertas,pct_itens_com_lic,eventos_ok_cmin1,cnpjs_ok_cmin1,cnpjs_efetivos_cmin1,eventos_ok_cmin2,cnpjs_ok_cmin2,cnpjs_efetivos_cmin2,eventos_ok_cmin3,cnpjs_ok_cmin3,cnpjs_efetivos_cmin3
+A->AF,76,48,1463,1160,79.3,70.9,69,44,18.2,59,41,20.4,44,31,19.0
+AF->A,76,43,2208,1887,85.5,70.7,70,42,16.9,61,36,13.8,50,31,15.1
+todos,152,70,3671,3047,83.0,70.8,139,66,19.3,120,60,18.7,94,50,19.5

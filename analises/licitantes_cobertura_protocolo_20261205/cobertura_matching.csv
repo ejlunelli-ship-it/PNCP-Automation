@@ -1,0 +1,21 @@
+matching,amostra,estratos,itens_A,itens_AF,compras,orgaos,orgaos_efetivos_por_itens,maior_orgao_pct,itens,achado_no_banco,com_licitantes_OK,pct_com_licitantes,compras_com_algum_item_OK
+mensal_desconto,todos os itens do matching,577.0,767.0,888.0,81,19.0,1.2,89.4,,,,,
+mensal_desconto,estratos com licitantes nos dois lados (todos os itens),68.0,76.0,74.0,45,15.0,5.9,32.7,,,,,
+mensal_desconto,estratos com licitantes nos dois lados (so itens com licitantes),68.0,76.0,72.0,45,15.0,5.7,33.1,,,,,
+mensal_desconto,cobertura item-nivel lado A,,,,41,,,,767.0,92.0,92.0,12.0,28.0
+mensal_desconto,cobertura item-nivel lado AF,,,,40,,,,888.0,79.0,79.0,8.9,26.0
+mensal_preco,todos os itens do matching,558.0,743.0,861.0,76,19.0,1.2,90.3,,,,,
+mensal_preco,estratos com licitantes nos dois lados (todos os itens),62.0,66.0,68.0,40,15.0,6.2,29.9,,,,,
+mensal_preco,estratos com licitantes nos dois lados (so itens com licitantes),62.0,66.0,66.0,40,15.0,6.0,30.3,,,,,
+mensal_preco,cobertura item-nivel lado A,,,,39,,,,743.0,82.0,82.0,11.0,27.0
+mensal_preco,cobertura item-nivel lado AF,,,,37,,,,861.0,73.0,73.0,8.5,23.0
+anual_principal,todos os itens do matching,12038.0,20823.0,18246.0,4930,45.0,3.9,36.4,,,,,
+anual_principal,estratos com licitantes nos dois lados (todos os itens),10553.0,19009.0,16442.0,4581,35.0,4.0,35.2,,,,,
+anual_principal,estratos com licitantes nos dois lados (so itens com licitantes),10553.0,17677.0,15759.0,4318,35.0,4.1,34.5,,,,,
+anual_principal,cobertura item-nivel lado A,,,,2702,,,,20823.0,18478.0,18443.0,88.6,2380.0
+anual_principal,cobertura item-nivel lado AF,,,,2228,,,,18246.0,16879.0,16868.0,92.4,2090.0
+anual_simples,todos os itens do matching,15730.0,56309.0,43381.0,10137,78.0,4.8,35.6,,,,,
+anual_simples,estratos com licitantes nos dois lados (todos os itens),13888.0,53621.0,40693.0,9472,62.0,4.6,35.7,,,,,
+anual_simples,estratos com licitantes nos dois lados (so itens com licitantes),13888.0,47644.0,38081.0,8791,62.0,4.8,34.3,,,,,
+anual_simples,cobertura item-nivel lado A,,,,5816,,,,56309.0,48767.0,48687.0,86.5,5102.0
+anual_simples,cobertura item-nivel lado AF,,,,4321,,,,43381.0,39605.0,39582.0,91.2,4002.0
