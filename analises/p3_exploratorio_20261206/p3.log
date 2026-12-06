@@ -1,0 +1,6 @@
+[    2s] principal 0 b -0.0357 b_ipw -0.0348 d -0.0329 med {'primeiro_estagio_a_lnlic': 0.0633, 'gamma_lnlic': -0.0432, 'pct_mediado': 7.6649}
+[    2s] principal 1 b -0.0674 b_ipw -0.0676 d -0.0612 med {'primeiro_estagio_a_lnlic': 0.0441, 'gamma_lnlic': -0.1424, 'pct_mediado': 9.3019}
+[    3s] simples 0 b -0.0239 b_ipw -0.0213 d -0.025 med {'primeiro_estagio_a_lnlic': -0.0086, 'gamma_lnlic': -0.1253, 'pct_mediado': -4.4825}
+[    3s] simples 1 b -0.0362 b_ipw -0.0381 d -0.0354 med {'primeiro_estagio_a_lnlic': 0.0036, 'gamma_lnlic': -0.235, 'pct_mediado': 2.3323}
+[    3s] P2 ok
+[    8s] FIM
