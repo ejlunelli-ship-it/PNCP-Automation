@@ -192,22 +192,43 @@ def bloco_I(p):
     salvar(L, "I_heterogeneidade")
 
 
-def bloco_K(p):
+def bloco_K(p=None):
+    """P5 adaptado: ganho da etapa fechada (só AF) × licitantes. ganho = 100·ln(melhor lance aberto / melhor lance fechado) (> 0: a fechada melhora)."""
     if feito("K_ganho_fechada"): return
-    par = pd.read_parquet(f"D:/efeito_sigilo_trabalho/parser.parquet", columns=["ncp", "numero_item", "lance_aberto", "lance_fechado"])
-    par = par[(par.lance_aberto > 0) & (par.lance_fechado > 0)].copy(); par["ganho"] = 100 * np.log(par.lance_aberto / par.lance_fechado)
-    par = par[par.ganho.abs() < 100 * np.log(10)]; par["numero_item"] = par.numero_item.astype(float)
-    ncp = p[["ncp_txt"]] if "ncp_txt" in p else None
-    return par  # a ligação por ncp (texto) exige a coluna textual; ver desvios.md se este bloco for adiado
+    cols = ["ncp", "numero_item", "modo_banco", "ms", "uasg", "cnpj", "produto", "ano", "mes", "uf", "lnq", "ln_vte", "me_epp", "exclusiva", "srp",
+            "sigilo", "af", "fa", "ln_lic", "lic", "alta", "modo"]
+    d = pd.read_parquet(f"{TRAB}/precos_lic.parquet", columns=cols)
+    d = d[(d.modo_banco == "AF") & (d.ms == "M") & (d.modo == "Aberto-Fechado")].copy()
+    par = pd.read_parquet("D:/efeito_sigilo_trabalho/parser.parquet", columns=["ncp", "numero_item", "lance_aberto", "lance_fechado"])
+    par = par[(par.lance_aberto > 0) & (par.lance_fechado > 0)].copy()
+    par["ganho"] = 100 * np.log(par.lance_aberto / par.lance_fechado)
+    lim = 100 * np.log(10)
+    n_ant = len(par); par = par[par.ganho.abs() < lim]
+    par["numero_item"] = par.numero_item.astype(float)
+    d = d.merge(par[["ncp", "numero_item", "ganho"]], on=["ncp", "numero_item"], how="inner")
+    log("K: itens AF com licitantes e ganho:", len(d), "ganho médio", round(d.ganho.mean(), 2), "% (1-fechada/aberta)", round(100 * (1 - np.exp(-d.ganho / 100)).mean(), 2))
+    for c in ("produto", "uasg", "cnpj", "ncp", "uf", "mes"): d[c] = pd.factorize(d[c])[0].astype(np.int32)
+    L = []
+    for x in ("ln_lic", "alta"):
+        for m, fes in FES.items():
+            ctrl = controles(m, "ganho", True)
+            r = reg_fe(d, "ganho", x=x, ctrl=[c for c in ctrl if c not in ("af", "fa")], fes=fes, rotulo=m, wcr=0); r["modelo"] = m; L.append(r)
+            log("K", x, m, round(r.get("beta", np.nan), 3), round(r.get("ep", np.nan), 3), r.get("obs"))
+    salvar(L, "K_ganho_fechada")
+    d["faixa"] = pd.cut(d.lic, [0, 1, 2, 5, 10, 10 ** 9], labels=["1", "2", "3-5", "6-10", ">10"])
+    d.groupby("faixa", observed=True).ganho.agg(["mean", "median", "size"]).reset_index().to_csv(f"{RES}/K_ganho_por_faixa.csv", index=False)
+    json.dump({"itens": len(d), "descartados_corte_plausibilidade": n_ant - len(par) if False else None}, open(f"{RES}/K_meta.json", "w"))
 
 
-BLOCOS = {"A": bloco_A, "B": bloco_B, "C": bloco_C, "D": bloco_D, "E": bloco_E, "F": bloco_F, "I": bloco_I}
+BLOCOS = {"A": bloco_A, "B": bloco_B, "C": bloco_C, "D": bloco_D, "E": bloco_E, "F": bloco_F, "I": bloco_I, "K": bloco_K}
 
 
 def main():
     pedidos = [a for a in sys.argv[1:] if a in BLOCOS] or list(BLOCOS)
-    t = time.time(); p = carregar(); log("carregado", len(p), "itens (materiais)", round(time.time() - t), "s")
+    p = None
     for b in pedidos:
+        if b != "K" and p is None:
+            t = time.time(); p = carregar(); log("carregado", len(p), "itens (materiais)", round(time.time() - t), "s")
         t = time.time(); BLOCOS[b](p); log("bloco", b, "ok", round(time.time() - t), "s")
     log("FIM")
 

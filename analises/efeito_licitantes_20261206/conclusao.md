@@ -35,5 +35,20 @@ Tabelas em `resultados/`. **Associações condicionais, não efeito causal da co
 - Seleção: licitantes não é atribuído; resulta do objeto, do preço esperado e do estimado (o placebo falhou). A leitura causal exigiria ignorabilidade
   da competição dentro de UASG × produto, que o placebo contradiz.
 - Mecânico: com preço mínimo entre propostas, mais propostas reduzem o mínimo por construção (estatística de ordem); parte do β é isso, não comportamento.
-- Medida: a contagem de proponentes não foi conferida à mão entre os modos (pendência de 05/12); o bloco K (ganho da etapa fechada no AF) não foi feito.
+- Medida: a contagem de proponentes não foi conferida à mão entre os modos (pendência de 05/12).
 - Cobertura de licitantes (83–95% dos itens do matching; em preço, 2,68 de 3,89 milhões de itens) depende da extração de PDFs; só materiais.
+
+## Ganho da etapa fechada no AF (bloco K, adaptação de P5)
+ganho = 100·ln(melhor lance aberto / melhor lance fechado) (> 0: a fechada melhora o resultado). Itens AF com licitantes e lances válidos: 871.507
+(ganho médio 25,4 lp ≈ 15,3% de queda do lance, coerente com os +15,4 pp de 22/11). Coeficiente do ganho sobre ln(licitantes), por 1 log-ponto:
+| Modelo | β | IC95 | Clusters efetivos |
+|---|---|---|---|
+| M1 produto×ano | −3,0 | [−5,0; −0,9] | 14,7 |
+| M2 + UF×mês + controles | −1,7 | [−4,0; +0,7] | 16,4 |
+| M3 + UASG | −1,4 | [−3,9; +1,0] | 16,0 |
+| M4 UASG×produto + mês | −0,8 | [−4,7; +3,0] | 12,2 |
+| M5 compra + produto×ano | +1,1 | [−1,7; +3,9] | 12,0 |
+- Não há associação robusta entre licitantes e o ganho da fechada: só M1 é significativo e some com os controles; `alta` dá −2,1 (M1) a +1,5 (M5), todos não significativos.
+- Por faixa de licitantes, o ganho médio tem forma de U invertido (19,8 com 1; 26,8 com 2; 28,7 com 3–5; 27,3 com 6–10; 19,9 com > 10),
+  como já registrado em 22/11; descritivo, sem controle.
+- Clusters efetivos abaixo de 20 em todos os modelos: leitura descritiva.
