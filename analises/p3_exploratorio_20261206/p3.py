@@ -141,6 +141,8 @@ def bloco_p1():
     def ag(r, **k):
         a = X.agrega(r, un, ic=False, **k); return {kk: (v if not isinstance(v, dict) else {x: v[x] for x in ("est", "ep", "p_wild") if x in v}) for kk, v in a.items() if kk in ("n", "efeito_AF", "A->AF", "AF->A")}
     out["principal_sem_ipw"] = ag(r0); out["principal_ipw"] = ag(r1)
+    kk = set(r0.k) & set(r1.k)                      # mesma amostra de eventos nas duas versões
+    out["mesma_amostra_eventos"] = {"n": len(kk), "sem_ipw": ag(r0[r0.k.isin(kk)]), "ipw": ag(r1[r1.k.isin(kk)])}
     # (ii) cobertura: DiD do indicador de compra coberta, nos mesmos eventos
     rc = Mo.did_eventos(pn, e_main, y="cov", perfil=False, **base); rc = rc[rc.k.isin(ks)]; rc["cnpj"] = X.cl(rc, un)
     out["cobertura_did"] = ag(rc, modo="iguais")
