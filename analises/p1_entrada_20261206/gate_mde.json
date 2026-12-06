@@ -1,0 +1,47 @@
+{
+ "gate": {
+  "eventos": 119,
+  "cnpjs": 60,
+  "efetivos": 18.462842242503253,
+  "por_tipo": {
+   "A->AF": {
+    "n": 59,
+    "cnpjs": 41
+   },
+   "AF->A": {
+    "n": 60,
+    "cnpjs": 35
+   }
+  },
+  "efetivos_por_tipo": {
+   "A->AF": 20.35672514619883,
+   "AF->A": 13.432835820895518
+  },
+  "controles_por_evento": {
+   "min": 5,
+   "mediana": 145.0,
+   "max": 577
+  },
+  "eventos_perdidos_vs_152": 33,
+  "passa": true
+ },
+ "limiares": {
+  "eventos": 90,
+  "cnpjs": 45,
+  "efetivos": 15
+ },
+ "pesos_e_mde": {
+  "var_modelo": {
+   "a": 0.013964474578485184,
+   "b": 0.43272248814993014
+  },
+  "icc_cnpj": 0.02131387004787008,
+  "deff": 1.1160620822774774,
+  "dp_placebo": 0.43145220139847523,
+  "EP_precisao": 0.03237055544501536,
+  "EMD_lp_precisao_agrupado": 0.09575299338430308,
+  "EMD_pct_precisao_agrupado": -9.131155959319523,
+  "EMD_pct_precisao_agrupado_sinal_oposto": 10.048720280002302
+ },
+ "nota": "so controles (unidades estaveis); desfecho da unidade tratada nao lido"
+}

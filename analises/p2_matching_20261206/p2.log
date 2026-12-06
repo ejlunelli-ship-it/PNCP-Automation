@@ -1,0 +1,30 @@
+[    1s] itens 249703 com lic OK: 88269 sem idCompra: 150013
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:116: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  c = nF.join(nA, lsuffix="F", rsuffix="A", how="inner")
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+[   19s] principal 0 {'a': (-0.0351, 41, 1.6, 18313), 'b': (-0.0357, 31, 1.6, 14966), 'c': (-0.0393, 25, 1.6, 6975), 'd': (-0.0329, 31, 1.6, 14966)} a-b 0.0006 b-c 0.0036 [-0.014659422053286995, 0.039525671763454895]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:116: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  c = nF.join(nA, lsuffix="F", rsuffix="A", how="inner")
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+[   41s] principal 1 {'a': (-0.0733, 11, 2.5, 20756), 'b': (-0.0674, 11, 2.5, 18470), 'c': (-0.0588, 8, 2.5, 11102), 'd': (-0.0612, 11, 2.5, 18470)} a-b -0.0059 b-c -0.0087 [-0.05138790373527945, -0.001686286162186656]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:116: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  c = nF.join(nA, lsuffix="F", rsuffix="A", how="inner")
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+[   82s] simples 0 {'a': (-0.0135, 67, 2.1, 52210), 'b': (-0.0239, 53, 2.0, 42630), 'c': (-0.0263, 45, 1.8, 27417), 'd': (-0.025, 53, 2.0, 42630)} a-b 0.0104 b-c 0.0024 [-0.006019001754968194, 0.028790810764771132]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:116: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  c = nF.join(nA, lsuffix="F", rsuffix="A", how="inner")
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+C:\Users\Absalão\Desktop\PNCP\PNCP(arquivos)\PNCP-Automation\analises\p2_matching_20261206\p2.py:61: RuntimeWarning: invalid value encountered in divide
+  def dm(a): return a - (np.bincount(s, weights=w * a, minlength=S) / W)[s]
+[  125s] simples 1 {'a': (-0.0439, 24, 3.0, 47480), 'b': (-0.0362, 20, 3.0, 43095), 'c': (-0.0499, 18, 2.8, 32125), 'd': (-0.0354, 20, 3.0, 43095)} a-b -0.0077 b-c 0.0137 [-0.011430310313177637, 0.03490596168053779]
+[  125s] FIM
