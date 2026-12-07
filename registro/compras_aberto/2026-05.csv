@@ -73,6 +73,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394429000100-1-000972/2026,12064305900172026,90017,2026,Aquisição de Peças e Acessórios para instrumentos musicais para atender as necessidades da Banda de ,2026-05-14T07:02:43,2026-05-14T08:00:00,00394429000100
 00394429000100-1-000976/2026,12063605900252026,90025,2026,Contratação de empresa especializada para prestação de serviço continuado de manutenção preventiva e,2026-05-14T07:10:23,2026-05-14T08:00:00,00394429000100
 00394429000100-1-000995/2026,12007205900142026,90014,2026,Contratação de serviços comuns de engenharia para a Conservação e Manutenção do Próprio Nacional Res,2026-05-15T07:09:17,2026-05-15T08:00:00,00394429000100
+00394429000100-1-001025/2026,12063305900442026,90044,2026,"Aquisicao de generos alimenticios do tipo LATICINIOS, OLEOS E GORDURAS VEGETAIS E CORRELATOS.",2026-05-18T07:11:19,2026-05-18T08:00:00,00394429000100
 00394429000100-1-001051/2026,12063605900262026,90026,2026,Aquisicao de material odontologico (ORTODONTIA E ENDODONTIA).,2026-05-19T07:12:41,2026-05-19T08:00:00,00394429000100
 00394429000100-1-001064/2026,12002305900112026,90011,2026,"Locação de infraestrutura temporária para atendimento ao evento INOVAERO, compreendendo tendas, esta",2026-05-20T07:19:36,2026-05-20T08:00:00,00394429000100
 00394429000100-1-001074/2026,12064305900162026,90016,2026,"Aquisição de Materiais de Hotelaria de Cama, Mesa e Banho",2026-05-21T07:05:58,2026-05-27T09:00:00,00394429000100
@@ -181,6 +182,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394452000103-1-009643/2026,16000205900082026,90008,2026,Registro de preço para eventual contratação de serviços contínuos de empresa especializada na presta,2026-05-18T07:03:03,2026-05-18T08:00:00,00394452000103
 00394452000103-1-009647/2026,16024105900062026,90006,2026,Constitui objeto da presente licitação o registro de preços para eventual e futura Aquisição de mate,2026-05-18T07:06:14,2026-05-18T08:00:00,00394452000103
 00394452000103-1-009651/2026,16035105900032026,90003,2026,Aquisição de medicamentos utilizados no tratamento oncológico.,2026-05-18T07:08:28,2026-05-18T08:00:00,00394452000103
+00394452000103-1-009732/2026,16011305900062026,90006,2026,Aquisição de Serviço de Instalação de Divisória Modular,2026-05-19T07:06:15,2026-05-19T08:00:00,00394452000103
 00394452000103-1-009735/2026,16011805900072026,90007,2026,"Cessão de uso para exercício de atividade de cantina, a título oneroso, de área situada nas dependên",2026-05-19T07:08:44,2026-05-19T08:00:00,00394452000103
 00394452000103-1-009736/2026,16051705900102026,90010,2026,Eventual aquisição de material odontológico destinado ao atendimento das necessidades da 14 Cia E Cm,2026-05-19T07:09:39,2026-05-19T10:30:00,00394452000103
 00394452000103-1-009739/2026,16030305900052026,90005,2026,Aquisição de materiais permanentes corporativos e de comunicação social,2026-05-19T07:11:04,2026-05-19T09:00:00,00394452000103
@@ -274,10 +276,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394502000144-1-004269/2026,79180005900122026,90012,2026,Contratação de empresa especializada para a prestação de Serviço de Telefonia Fixa Comutado (STFC) n,2026-05-13T07:13:15,2026-05-13T08:00:00,00394502000144
 00394502000144-1-004271/2026,79180005900082026,90008,2026,"Contratação de serviços contínuos de aparelhos móveis em regime de comodato, vinculados à prestação ",2026-05-13T07:14:08,2026-05-13T08:00:00,00394502000144
 00394502000144-1-004272/2026,79101005900092026,90009,2026,O objeto do presente procedimento é a escolha da proposta mais vantajosa para eventual aquisição de ,2026-05-13T07:15:34,2026-05-13T08:00:00,00394502000144
+00394502000144-1-004467/2026,76230005909922026,90992,2026,Eventual aquisição de tintas e materiais de pinturas acessórios utilizadas nos diversos serviços de ,2026-05-15T07:03:31,2026-05-15T08:00:00,00394502000144
 00394502000144-1-004469/2026,78900005900082026,90008,2026,"Contratação de serviços comuns de engenharia, contínuos de empresa especializada, sem regime de dedi",2026-05-15T07:08:02,2026-05-15T09:00:00,00394502000144
 00394502000144-1-004472/2026,78331005900032026,90003,2026,"Serviços de engenharia destinados à recuperação de coberturas, fachadas, muros de contenção e demais",2026-05-15T07:13:58,2026-05-15T09:00:00,00394502000144
 00394502000144-1-004560/2026,76570405900092026,90009,2026,"Contratação de serviço comum de engenharia, que disponha de mão de obra técnica, materiais, software",2026-05-18T07:02:24,2026-05-18T08:30:00,00394502000144
 00394502000144-1-004561/2026,76570005900022026,90002,2026,"O objeto da presente licitação é Contratação de serviço técnico de limpeza, conservação e higienizaç",2026-05-18T07:02:27,2026-05-27T08:00:00,00394502000144
+00394502000144-1-004562/2026,76230005909602026,90960,2026,Eventual aquisição de instrumentos musicais e peças de reposição para manutenção das atividades da B,2026-05-18T07:08:21,2026-05-18T08:00:00,00394502000144
 00394502000144-1-004710/2026,76570405900022026,90002,2026,"Contratação de empresa especializada para prestação de serviços de coleta, transporte externo, trata",2026-05-20T07:21:29,2026-06-03T08:30:00,00394502000144
 00394502000144-1-004711/2026,77121005900022026,90002,2026,Aquisição de um Equipamento Microseparômetro para o Laboratório do Depósito de Combustíveis da Marin,2026-05-20T07:21:40,2026-05-27T08:00:00,00394502000144
 00394502000144-1-004820/2026,78701005900062026,90006,2026,"Contratação de empresa fornecedora de serviços contínuos de ajudante de cozinha, a serem executados ",2026-05-21T07:08:56,2026-05-21T09:30:00,00394502000144
@@ -351,6 +355,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394544000185-1-000973/2026,25010305900282026,90028,2026,Dispositivo anatômico termoterápico em poliuretano de alta densidade confeccionado para uso em tempe,2026-05-22T07:13:55,2026-05-22T08:00:00,00394544000185
 00394544000185-1-000974/2026,25703505900112026,90011,2026,Aquisição de materiais médico-hospitalares (MMH) destinados à manutenção contínua dos estoques essen,2026-05-22T07:14:50,2026-05-22T08:00:00,00394544000185
 00394544000185-1-000975/2026,25703605900062026,90006,2026,Contratação de empresa especializada para a prestação de serviços de limpeza de fossas sépticas e su,2026-05-22T07:22:31,2026-05-22T08:00:00,00394544000185
+00394544000185-1-000977/2026,25005205911312026,91131,2026,Aquisição de material de laboratório ( Processo; 25410.004872/2024-21),2026-05-22T07:26:23,2026-05-22T09:00:00,00394544000185
 00394544000185-1-000979/2026,25005205911402026,91140,2026,Aquisição de Medicamentos Oncológicos. ( PROCESSO: 25410.007916/2025-56 ),2026-05-22T07:27:41,2026-05-22T09:00:00,00394544000185
 00394544000185-1-000980/2026,25704505900042026,90004,2026,Eventual aquisição de materiais e equipamentos antropométricos destinados a atender às necessidades ,2026-05-22T07:29:06,2026-05-22T08:00:00,00394544000185
 00394544000185-1-000982/2026,25005205911412026,91141,2026,Aquisição de Medicamentos - Produção Exclusiva. ( PROCESSO: 25410.008188/2025-08 ),2026-05-22T07:38:12,2026-06-24T09:00:00,00394544000185
@@ -360,6 +365,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394544000185-1-000995/2026,25005205911322026,91132,2026,Aquisição de Incubadora de CO² com sistema de jaqueta de água e Incubadora de CO² com sistema de des,2026-05-25T07:13:20,2026-05-25T09:00:00,00394544000185
 00394544000185-1-000997/2026,25005205911372026,91137,2026,Aquisição de fita de gravação de Dados e Outros PCA 2026,2026-05-25T07:15:19,2026-05-25T09:00:00,00394544000185
 00394544000185-1-000998/2026,25005205911382026,91138,2026,Aquisição de Kit para realização de Exames de Clostridium. ( PROCESSO: 25410.009173/2025-59 ),2026-05-25T07:15:50,2026-05-25T09:00:00,00394544000185
+00394544000185-1-000999/2026,25005205911332026,91133,2026,Aquisição de luvas e bandagens( Processo: 25410.009331/2024-90),2026-05-25T07:16:04,2026-05-25T09:00:00,00394544000185
 00394544000185-1-001000/2026,25005205911392026,91139,2026,Aquisição de Medicamentos Controlados. ( PROCESSO: 25410.007973/2025-35 ),2026-05-25T07:17:20,2026-05-25T09:00:00,00394544000185
 00394544000185-1-001007/2026,25005205911432026,91143,2026,Aquisição de Material de Endoscopia. ( PROCESSO: 25410.008746/2024-46 ),2026-05-26T07:03:38,2026-05-26T09:00:00,00394544000185
 00394544000185-1-001008/2026,25703105900092026,90009,2026,Contratação de empresa especializada na prestação de serviços em reforma e ampliação do sistema de a,2026-05-26T07:07:56,2026-05-27T08:00:00,00394544000185
@@ -388,9 +394,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00396895000125-1-000202/2026,13006205900022026,90002,2026,Contratação de empresa especializada para a prestação de serviços de vigilância patrimonial armada n,2026-05-28T07:00:14,2026-05-28T09:00:00,00396895000125
 00396895000125-1-000203/2026,13001805900012026,90001,2026,O objeto da presente licitação é Contratação de empresa para prestação de serviços contínuos de cope,2026-05-28T07:06:07,2026-05-28T09:00:00,00396895000125
 00396895000125-1-000204/2026,13000505900102026,90010,2026,"Contratação de serviços continuados de jardinagem, manutenção de áreas verdes e de plantas ornamenta",2026-05-28T07:24:03,2026-07-02T08:00:00,00396895000125
+00399857000126-1-000117/2026,19500605900032026,90003,2026,"SERVIÇOS DE FORNECIMENTO, TRANSPORTE, CARGA, DESCARGA, MONTAGEM E ADEQUADO FUNCIONAMENTO DE SISTEMAS",2026-05-06T07:06:10,2026-05-22T08:00:00,00399857000126
 00399857000126-1-000126/2026,19500505900052026,90005,2026,Contratação dos serviços de manutenção preventiva e corretiva na embarcação Guarujá que compõe o sis,2026-05-12T07:16:33,2026-05-12T08:00:00,00399857000126
 00399857000126-1-000131/2026,19500105900022026,90002,2026,"Fornecimento, por Sistema de Registro de Preços – SRP, de 50 (cinquenta) tanques de resfriamento de ",2026-05-14T07:05:57,2026-05-14T08:00:00,00399857000126
 00399857000126-1-000132/2026,19501105900022026,90002,2026,Contratação de empresa especializada para prestação de serviços comuns de engenharia de apoio à fisc,2026-05-14T07:11:43,2026-05-14T08:00:00,00399857000126
+00399857000126-1-000143/2026,19500605900042026,90004,2026,"Contratação de empresa para prestação de serviços de seguro de vida em grupo, com cobertura básica e",2026-05-26T07:09:44,2026-05-26T08:00:00,00399857000126
 00399857000126-1-000144/2026,19500305900012026,90001,2026,"Contratação de empresa especializada na prestação de serviços continuados, com dedicação de mão-de-o",2026-05-26T07:23:56,2026-05-26T08:00:00,00399857000126
 00399857000126-1-000148/2026,19501505900012026,90001,2026,"Fornecimento, por Sistema de Registro de Preços – SRP, de máquinas, equipamentos e materiais de apic",2026-05-29T07:11:01,2026-05-29T08:00:00,00399857000126
 00399857000126-1-000149/2026,19500105900032026,90003,2026,"Fornecimento, por Sistema de Registro de Preços – SRP, de 1.500 (mil e quinhentas) colmeias padrão l",2026-05-29T07:12:18,2026-05-29T08:00:00,00399857000126
@@ -398,6 +406,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00402552000126-1-000157/2026,11320305900052026,90005,2026,Contratação de empresa especializada para fornecimento de licenças de software Microsoft.,2026-05-12T07:04:32,2026-05-12T08:00:00,00402552000126
 00402552000126-1-000174/2026,11320205902752026,90275,2026,Serviço de análise da qualidade de ar comprimido e nitrogênio do Centro de Radiofarmácia do IPEN/CNE,2026-05-15T07:01:08,2026-05-15T08:00:00,00402552000126
 00402552000126-1-000208/2026,11320205905882026,90588,2026,"Aquisição de maravalha (lascas de madeira) de pinho branco, seca, sem pó, sem mistura de outras made",2026-05-27T07:13:28,2026-05-27T08:00:00,00402552000126
+00402552000126-1-000213/2026,11320205902612026,90261,2026,"Aquisição de Embalagem de Despacho Gerador, utilizada na produção do GERADOR IPEN-TEC do Centro de R",2026-05-29T07:15:53,2026-05-29T08:00:00,00402552000126
 00444232000139-1-000368/2026,16800805900202026,90020,2026,"Constitui objeto da presente licitação, por meio de pregão SRP, Realizar a manutenção preventiva e i",2026-05-04T07:05:45,2026-05-04T08:00:00,00444232000139
 00444232000139-1-000369/2026,16800505900282026,90028,2026,Gêneros alimentícios (em geral).,2026-05-04T07:06:08,2026-05-04T08:00:00,00444232000139
 00444232000139-1-000404/2026,16800705900122026,90012,2026,Ccontratação de empresa para adequação do estacionamento da IMBEL/FMCE,2026-05-11T07:03:31,2026-05-11T08:00:00,00444232000139
@@ -407,6 +416,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00444232000139-1-000421/2026,16800505900252026,90025,2026,Aquisição de BEBEDOURO INDUSTRIAL 100 LITROS INOX COM FILTRO DE ÁGUA INCLUSO.,2026-05-14T07:11:01,2026-05-14T08:00:00,00444232000139
 00444232000139-1-000429/2026,16800505900132026,90013,2026,Contratação de empresa especializada para prestação de serviços de manutenção corretiva e preventiva,2026-05-15T07:16:09,2026-05-15T08:00:00,00444232000139
 00444232000139-1-000439/2026,16800505900232026,90023,2026,Aquisição de produtos químicos para uso na Estação de Tratamento de Água (ETA) e Estação de Tratamen,2026-05-18T07:05:04,2026-05-18T08:00:00,00444232000139
+00444232000139-1-000441/2026,16800505900202026,90020,2026,Quadro giratório,2026-05-18T07:11:24,2026-05-18T08:00:00,00444232000139
 00444232000139-1-000442/2026,16800505900262026,90026,2026,Transformador Monofásico.,2026-05-18T07:12:22,2026-05-18T08:00:00,00444232000139
 00444232000139-1-000452/2026,16800605900092026,90009,2026,"Materiais para Seção de Manutenção Mecânica, conforme Termo de Referência 001/2026 DVAPRO.",2026-05-20T07:07:35,2026-05-20T08:00:00,00444232000139
 00444232000139-1-000474/2026,16800305900022026,90002,2026,Contratação de empresa para prestação de serviços de consultoria especializada para levantamento e m,2026-05-25T07:07:27,2026-06-10T08:00:00,00444232000139
@@ -424,6 +434,8 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00444232000139-1-001299/2025,16800605901352025,90135,2025,"Serviços Comuns de Engenharia, conforme Termo de Referência 018/2025 DVAP",2026-05-27T07:21:38,2026-05-27T08:00:00,00444232000139
 00445188000181-1-000015/2026,46141405900052026,90005,2026,Contratação de instituição financeira autorizada pelo Banco Central do Brasil para operar os serviço,2026-05-22T07:04:39,2026-06-19T08:00:00,00445188000181
 00470127000174-1-000256/2026,92771605905262026,90526,2026,Contratação de empresa especializada para prestação de serviços para gestão e operação do JEPS ELETR,2026-05-18T07:12:52,2026-05-18T08:00:00,00470127000174
+00470127000174-1-000259/2026,92771605905272026,90527,2026,Contratação de empresa especializada em Operação de transmissão ao vivo via internet para os Jogos E,2026-05-19T07:13:07,2026-05-19T08:00:00,00470127000174
+00470127000174-1-000260/2026,92771605905292026,90529,2026,"Contratação de empresa especializada para prestação de serviços para locação de estrutura, sonorizaç",2026-05-19T07:15:38,2026-05-19T08:00:00,00470127000174
 00475855000179-1-000021/2026,92614205900112026,90011,2026,"Contratação, na modalidade pregão eletrônico, de empresa especializada no fornecimento de etilômetro",2026-05-19T07:13:32,2026-05-27T08:00:00,00475855000179
 00489828000155-1-000190/2026,17010605900042026,90004,2026,Registro de preços para a contratação de pessoa jurídica para a prestação de Serviço de Telefonia Fi,2026-05-04T07:11:31,2026-05-04T08:00:00,00489828000155
 00489828000155-1-000192/2026,17017505900022026,90002,2026,"Contratação de serviços contínuos de manutenção corretiva, preventiva e preditiva com dedicação excl",2026-05-05T07:04:27,2026-05-05T08:00:00,00489828000155
@@ -451,6 +463,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00508903000188-1-000867/2026,09001205900112026,90011,2026,Aquisição de equipamentos de climatização (ar-condicionado tipo split) e contratação de serviço de i,2026-05-13T07:03:27,2026-05-13T08:00:00,00508903000188
 00508903000188-1-000868/2026,09001205900122026,90012,2026,Aquisição de dois nobreak de 2400va a serem utilizados nas instalações do Prédio sede e JEF da Seção,2026-05-13T07:03:33,2026-05-13T08:00:00,00508903000188
 00508903000188-1-000894/2026,09001705900082026,90008,2026,"Aquisição, mediante Registro de Preços, de divisórias, portas e acessórios, sem instalação, conforme",2026-05-18T07:02:56,2026-05-18T08:00:00,00508903000188
+00508903000188-1-000896/2026,09000405900092026,90009,2026,"Contratação de empresa especializada para prestar serviços continuados de Limpeza, Conservação, Higi",2026-05-18T07:08:09,2026-06-08T09:00:00,00508903000188
 00508903000188-1-000897/2026,09002505900032026,90003,2026,"Registro de Preços destinado ao fornecimento de lanche simples, coffee breaks e coquetéis, acompanha",2026-05-18T07:08:58,2026-05-18T08:00:00,00508903000188
 00508903000188-1-000913/2026,09001705900102026,90010,2026,"Aquisição de baterias para nobreak, conforme condições, quantidades e exigências estabelecidas no Ed",2026-05-19T07:07:56,2026-05-19T08:00:00,00508903000188
 00508903000188-1-000922/2026,09002305900122026,90012,2026,Contratação de empresa especializada em engenharia para execução de impermeabilização da cobertura d,2026-05-20T07:01:45,2026-05-20T08:00:00,00508903000188
@@ -494,6 +507,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00509018000113-1-001113/2026,07001205900042026,90004,2026,Contratação de mobiliário sob medida - expositores.,2026-05-21T07:07:36,2026-05-21T08:00:00,00509018000113
 00509018000113-1-001114/2026,07001005900152026,90015,2026,"Contratação de serviço de implantação de telas protetivas contra queda de mangas, para instalação no",2026-05-21T07:09:36,2026-05-21T08:00:00,00509018000113
 00509018000113-1-001123/2026,07001805900362026,90036,2026,Aquisição de manual e guia rápido para mesários.,2026-05-22T07:06:34,2026-05-22T08:00:00,00509018000113
+00509018000113-1-001126/2026,07001205900132026,90013,2026,Registro de preços para a eventual aquisição de materiais de consumo (ordinário e de eleição),2026-05-22T07:14:40,2026-05-22T08:00:00,00509018000113
 00509018000113-1-001127/2026,07001005900242026,90024,2026,Prestação de serviços não contínuos de manutenção de instalações elétricas dos locais de votação e u,2026-05-22T07:17:39,2026-05-22T08:00:00,00509018000113
 00509018000113-1-001128/2026,07001005900232026,90023,2026,Contratação de serviços de suporte ao servidor FORTINAC (NAC-Network Access Control da marca Fortine,2026-05-22T07:25:58,2026-05-22T08:00:00,00509018000113
 00509018000113-1-001138/2026,07001005900202026,90020,2026,"Contratação de serviços de licença de uso dos suítes Microsoft Office Home & Business, Adobe Creativ",2026-05-25T07:10:38,2026-07-20T08:00:00,00509018000113
@@ -521,6 +535,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00509968000148-1-001372/2026,08001305957432026,95743,2026,"Prestação de serviços de desinsetização, desratização e controle de pragas urbanas.",2026-05-13T07:15:05,2026-05-13T08:00:00,00509968000148
 00509968000148-1-001425/2026,08002005900172026,90017,2026,Contratação de empresa especializada para prestação de serviços de suporte técnico on-site e garanti,2026-05-15T07:12:26,2026-05-15T08:00:00,00509968000148
 00509968000148-1-001426/2026,08001305956312026,95631,2026,Contratação de empresa especializada para prestação de serviços continuados de manutenção preventiva,2026-05-15T07:13:12,2026-05-15T08:00:00,00509968000148
+00509968000148-1-001442/2026,08000505900052026,90005,2026,"Registro de Preços objetivando a eventual aquisição, com entrega parcelada, de equipamentos de sonor",2026-05-18T07:08:13,2026-05-18T08:00:00,00509968000148
 00509968000148-1-001468/2026,08000105900302026,90030,2026,Registro de preços para aquisição de televisores.,2026-05-19T07:01:19,2026-05-19T08:00:00,00509968000148
 00509968000148-1-001495/2026,08000105900322026,90032,2026,Aquisição e instalação de equipamento odontológico,2026-05-20T07:03:31,2026-05-20T08:00:00,00509968000148
 00509968000148-1-001497/2026,08000505900062026,90006,2026,"Concessão administrativa de uso de espaço físico, a título oneroso e em caráter precário, destinado ",2026-05-20T07:11:28,2026-05-20T08:00:00,00509968000148
@@ -761,6 +776,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 04018560000124-1-000002/2026,98014905900022026,90002,2026,"Contratação de empresa para aquisição de máquinas e equipamentos agrícolas, em atendimento aos Convê",2026-05-21T07:03:09,2026-05-21T08:00:00,04018560000124
 04034450000156-1-000039/2026,92589905900102026,90010,2026,Registro de Preços para a contratação de empresa fornecedora de café e açúcar visando atender às nec,2026-05-28T07:15:34,2026-05-28T08:00:00,04034450000156
 04034583000122-1-000076/2026,98013905900402026,90040,2026,"Contratação de pessoa jurídica, por sistema de registro de preço, para Aquisição de motobombas subme",2026-05-12T07:08:42,2026-05-12T09:00:00,04034583000122
+04034583000122-1-000082/2026,98013905900362026,90036,2026,Contratação de laboratório especializado para realização de análises físico-químicas e bacteriológic,2026-05-19T07:06:36,2026-05-19T08:00:00,04034583000122
 04034583000122-1-000084/2026,98013905900432026,90043,2026,Contratação de empresa para o fornecimento de materias de expediente (parte1),2026-05-21T07:00:29,2026-05-22T09:00:00,04034583000122
 04034583000122-1-000085/2026,98013905900442026,90044,2026,Contratação de empresa especializada para a prestação de serviços de organização de corrida pedestre,2026-05-27T07:02:23,2026-05-28T08:00:00,04034583000122
 04034872000121-1-000053/2026,92550905900222026,90022,2026,"Registro de Preços para Aquisição de televisores do tipo Smart TV, com tecnologia LED e resolução mí",2026-05-04T07:11:17,2026-05-04T08:00:00,04034872000121
@@ -818,6 +834,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 04477634000190-1-000025/2026,98027705900182026,90018,2026,Aquisição de triciclos moto cargo para escoamento da produção para prestar assistência às comunidade,2026-05-11T07:18:53,2026-05-11T08:00:00,04477634000190
 04477634000190-1-000027/2026,98027705900172026,90017,2026,Aquisição de material de limpeza pública,2026-05-15T07:18:20,2026-05-15T08:00:00,04477634000190
 04477634000190-1-000028/2026,98027705900212026,90021,2026,Aquisição de material hidráulico e elétrico,2026-05-15T07:18:56,2026-05-15T08:00:00,04477634000190
+04477634000190-1-000029/2026,98027705900222026,90022,2026,Eventual aquisição de materiais escolares (mochilas e estojos) e vestuário (calças tactel),2026-05-22T07:41:39,2026-05-22T08:00:00,04477634000190
 04508933000145-1-000005/2026,98010505900042026,90004,2026,Registro de Preços para Aquisição de Registradores Eletrônicos de Ponto (REP-C) com tecnologia de id,2026-05-06T07:05:58,2026-05-06T08:00:00,04508933000145
 04508933000145-1-000006/2026,98010505900032026,90003,2026,Aquisição de máquina de beneficiar café,2026-05-06T07:06:54,2026-05-06T08:00:00,04508933000145
 04508933000145-1-000007/2026,98010505900022026,90002,2026,Aquisição de Medicamentos de Uso Controlado,2026-05-06T07:09:45,2026-05-06T08:00:00,04508933000145
@@ -852,6 +869,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 04696490000163-1-000454/2025,92537305903102025,90310,2025,Contratação futura e eventual de empresa especializada no fornecimento de gás liquefeito de petróleo,2026-05-12T07:10:16,2026-05-12T08:00:00,04696490000163
 04696490000163-1-000455/2025,92537305901992025,90199,2025,Registro de Preços para eventual e futura Aquisição de Sistema e Equipamentos para Monitoramento Per,2026-05-14T07:06:38,2026-05-14T08:00:00,04696490000163
 04696490000163-1-000456/2025,92537305904242025,90424,2025,"Registro de Preços para futura e eventual aquisição de materiais de expediente, visando atender as n",2026-05-15T07:10:31,2026-05-15T08:00:00,04696490000163
+04696490000163-1-000457/2025,92537305904762025,90476,2025,Aquisição de Motores: Gerador e Centro-Rabeta,2026-05-18T07:06:32,2026-07-01T08:00:00,04696490000163
 04696490000163-1-000458/2025,92537305905632025,90563,2025,Registro de Preço para futuras e eventuais aquisições de Equipamentos de Proteção Individual – EPI’s,2026-05-18T07:11:15,2026-05-18T08:00:00,04696490000163
 04696490000163-1-000459/2025,92537305906582025,90658,2025,Sistema de Registro de Preços para Contratação de empresa para fornecimento de Caneca Térmica para a,2026-05-25T07:07:14,2026-05-25T08:00:00,04696490000163
 04696490000163-1-000460/2025,92537305906672025,90667,2025,Contratação de empresa especializada em prestação de serviço de instrutores para execução do projeto,2026-05-25T07:12:13,2026-05-25T08:00:00,04696490000163
@@ -931,6 +949,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 05077102000129-1-000021/2026,98047305900142026,90014,2026,"Aquisição DE MOBÍLIA ESCOLAR, OBJETIVANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃ",2026-05-04T07:15:51,2026-05-04T08:00:00,05077102000129
 05145721000103-1-000005/2026,92784105900012026,90001,2026,"O objeto da presente licitação é a locação de software para Gestão Previdenciária com foco em RPPS, ",2026-05-06T07:07:47,2026-05-06T08:00:00,05145721000103
 05149083000107-1-000013/2026,98043105900072026,90007,2026,"Registro DE PREÇOS, PARA FUTURA E EVENTUAL AQUISIÇÃO DE PNEUS, OBJETIVANDO ATENDER ÀS NECESSIDADES D",2026-05-21T07:17:53,2026-05-21T08:00:00,05149083000107
+05149083000107-1-000015/2026,98043105900082026,90008,2026,"Aquisição DE MOBÍLIA EM GERAL, OBJETIVANDO ATENDER ÀS NECESSIDADES DA PREFEITURA, SECRETARIAS E FUND",2026-05-21T07:17:59,2026-05-21T08:00:00,05149083000107
 05149158000141-1-000005/2026,98051105900042026,90004,2026,Registro de preços para contratação de pessoa jurídica visando a aquisição de Refeições e lanches pa,2026-05-08T07:05:18,2026-05-08T08:00:00,05149158000141
 05149158000141-1-000006/2026,98051105900052026,90005,2026,Registro de preços para contratação de pessoa jurídica visando a prestação do serviço de manutenção ,2026-05-13T07:09:56,2026-05-13T08:00:00,05149158000141
 05149158000141-1-000007/2026,98051105900062026,90006,2026,"Registro de preços para contratação de pessoa jurídica visando a aquisição de camisas, abadás, colet",2026-05-28T07:23:38,2026-05-28T08:00:00,05149158000141
@@ -987,6 +1006,8 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 05572870000159-1-000015/2026,92584805900152026,90015,2026,Aquisição de Móveis. Atenção: considerar descrição conforme TR,2026-05-22T07:42:25,2026-05-22T08:00:00,05572870000159
 05587519000131-1-000016/2026,92506505900022026,90002,2026,"Prestação de serviços de limpeza, asseio e conservação predial, limpeza de vidros em situação de ris",2026-05-22T07:25:19,2026-05-22T09:00:00,05587519000131
 05587823000189-1-000048/2026,92507005900032026,90003,2026,"Aquisição de Aquisição de Material de manutenção, em 3 (três) parcelas.",2026-05-07T07:17:15,2026-05-07T08:00:00,05587823000189
+05636771000193-1-000018/2026,92507505900062026,90006,2026,"Prestação de serviços de manutenção e conservação de galerias e demais dispositivos de drenagem, por",2026-05-06T07:08:25,2026-05-20T08:00:00,05636771000193
+05636771000193-1-000019/2026,92507505900072026,90007,2026,"Contratação de empresa especializada para a prestação de serviços contínuos de limpeza, asseio e con",2026-05-11T07:03:53,2026-05-11T08:00:00,05636771000193
 05652348000187-1-000004/2026,92508805900022026,90002,2026,"Contratação de serviços de manutenção de vias, logradouros, áreas públicas e desfazimento, através d",2026-05-06T07:07:37,2026-05-06T08:00:00,05652348000187
 05655070000100-1-000006/2026,92507905900022026,90002,2026,"Prestação de serviços de engenharia de limpeza mecânicanizada do sistema de drenagem, com a utilizaç",2026-05-06T07:14:21,2026-05-06T08:00:00,05655070000100
 05667941000105-1-000011/2026,92507405900142026,90014,2026,"Prestação de serviços de manutenção de vias, logradouros, áreas públicas e desfazimento.",2026-05-05T07:06:54,2026-05-05T08:00:00,05667941000105
@@ -998,9 +1019,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 05667941000105-1-000017/2026,92507405900162026,90016,2026,Aquisição de lâmpadas.,2026-05-13T07:04:15,2026-05-13T08:00:00,05667941000105
 05667941000105-1-000018/2026,92507405900172026,90017,2026,"Aquisição de Tubos em Concreto 400, 600, 800 e 1000 mm.",2026-05-28T07:20:36,2026-05-28T08:00:00,05667941000105
 05805924000189-1-000017/2026,92609205900122026,90012,2026,Registro de Preços para aquisição de suprimentos de TIC para atender as necessidades da divisão de a,2026-05-08T07:10:05,2026-05-08T08:00:00,05805924000189
+05805924000189-1-000018/2026,92609205900162026,90016,2026,"Registro de preços, pelo prazo de 12 (doze) meses, para a eventual aquisição de equipamentos de segu",2026-05-18T07:09:49,2026-05-18T08:00:00,05805924000189
 05805924000189-1-000020/2026,92609205900102026,90010,2026,"Registro de preços, pelo prazo de 12 (doze) meses, para a eventual aquisição de monitores de 24” e n",2026-05-22T07:15:17,2026-05-22T08:00:00,05805924000189
 05805924000189-1-000021/2026,92609205900152026,90015,2026,"Registro de preços, pelo prazo de 12 (doze) meses, para a eventual aquisição de materiais e equipame",2026-05-26T07:08:09,2026-05-26T08:00:00,05805924000189
 05818935000101-1-000035/2026,92546605900102026,90010,2026,"Registro de Preços para futura e eventual aquisição de fardamento, destinado aos motoristas vinculad",2026-05-06T07:10:15,2026-05-21T08:00:00,05818935000101
+05903125000145-1-000123/2026,92517205900472026,90047,2026,Aquisição de dois Caminhões Hidrojato e um Varredeira visando atender as necessidades da Secretaria ,2026-05-06T07:03:18,2026-08-06T08:00:00,05903125000145
 05903125000145-1-000124/2026,92517205900342026,90034,2026,"Contratação de empresa especializada na prestação de serviços de oficinas terapêuticas (yoga, pintur",2026-05-06T07:05:34,2026-05-06T08:00:00,05903125000145
 05903125000145-1-000125/2026,92517205900452026,90045,2026,Aquisição de equipamento permanente máquina unitizadora de medicamentos – máquina cortadora de blíst,2026-05-06T07:05:56,2026-05-06T08:00:00,05903125000145
 05903125000145-1-000126/2026,92517205900382026,90038,2026,Sistema de Registro de Preços – SRP para eventual a Aquisição de Equipamentos Odontológicos (Fotopol,2026-05-06T07:08:46,2026-05-06T08:00:00,05903125000145
@@ -1011,6 +1034,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 05903125000145-1-000136/2026,92517205900352026,90035,2026,Sistema de Registro de Preços – SRP para eventual contratação de empresa especializada na prestação ,2026-05-12T07:08:17,2026-05-12T08:00:00,05903125000145
 05903125000145-1-000137/2026,92517205900532026,90053,2026,Sistema de Registro de Preços – SRP para eventual e futura Aquisição de Calcário ensacado e adubo fo,2026-05-13T07:09:46,2026-05-13T08:00:00,05903125000145
 05903125000145-1-000139/2026,92517205900562026,90056,2026,Sistema de Registro de Preços – SRP para eventual AQUISIÇÃO DE GÊNERO ALIMENTÍCIOS PERECÍVEIS E NÃO ,2026-05-14T07:17:12,2026-07-07T08:00:00,05903125000145
+05903125000145-1-000140/2026,92517205900542026,90054,2026,Contratação de Empresa Especializada em REALIZAÇÃO DE EXAMES OTOACÚSTICAS EVOCADAS PARA TRIAGEM AUDI,2026-05-15T07:10:10,2026-09-11T08:00:00,05903125000145
 05903125000145-1-000142/2026,92517205900552026,90055,2026,Sistema de Registro de Preços – SRP para eventual para eventual aquisição de material farmacológico ,2026-05-18T07:09:08,2026-05-18T08:00:00,05903125000145
 05903125000145-1-000144/2026,92517205900572026,90057,2026,Sistema de Registro de Preços - SRP para eventual Contratação de empresa especializada em fornecimen,2026-05-20T07:11:36,2026-05-20T08:00:00,05903125000145
 05903125000145-1-000149/2026,92517205900582026,90058,2026,Sistema de Registro de Preços – SRP para eventual Aquisição de Material Farmacológico (medicamentos),2026-05-25T07:02:28,2026-05-22T08:00:00,05903125000145
@@ -1021,9 +1045,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 05903125000145-1-000161/2026,92517205900662026,90066,2026,O presente termo de referência tem por objeto a aquisição de materiais de consumo (insumos laborator,2026-05-28T07:20:17,2026-05-28T09:00:00,05903125000145
 05903125000145-1-000162/2026,92517205900672026,90067,2026,O presente termo de referência tem por objeto a Contratação de Empresa Especializada em fornecimento,2026-05-28T07:20:20,2026-06-16T09:00:00,05903125000145
 05903125000145-1-000164/2026,92517205900702026,90070,2026,"O presente termo de referência tem por objeto a aquisição de material permanente (notebook), para at",2026-05-29T07:13:00,2026-05-29T09:00:00,05903125000145
+05929042000125-1-000012/2026,92585205900112026,90011,2026,"Aquisição de materiais de consumo de informática, destinados a atender às necessidades da gestão dos",2026-05-07T07:09:46,2026-05-07T08:00:00,05929042000125
 05943030000155-1-000131/2026,98030105900522026,90052,2026,Eventual aquisição de gêneros alimentícios (pães) para atender a demanda da Secretaria Municipal de ,2026-05-04T07:13:31,2026-05-04T09:00:00,05943030000155
 05943030000155-1-000133/2026,98030105900532026,90053,2026,"Eventual fornecimento de kits de higiene pessoal, destinados ao atendimento do programa família que ",2026-05-06T07:13:32,2026-05-06T09:00:00,05943030000155
 05943030000155-1-000138/2026,98030105900542026,90054,2026,Eventual aquisição de kits de enxoval para a Secretaria Municipal de Assistência e Desenvolvimento S,2026-05-08T07:16:55,2026-05-08T09:00:00,05943030000155
+05943030000155-1-000139/2026,98030105900502026,90050,2026,"Eventual aquisição de uniformes padronizados, para atender o Serviço de Atendimento Móvel de Urgênci",2026-05-11T07:01:25,2026-05-11T09:00:00,05943030000155
 05943030000155-1-000140/2026,98030105900552026,90055,2026,Aquisição Gaiola de habilidades para fisioterapia e/ou terapia ocupacional para os Centros Especiali,2026-05-11T07:04:03,2026-05-11T09:00:00,05943030000155
 05943030000155-1-000142/2026,98030105900562026,90056,2026,Contratação de empresa especializada em prestação de serviço telefônico 0800 (discagem direta gratui,2026-05-12T07:18:05,2026-05-12T09:00:00,05943030000155
 05943030000155-1-000148/2026,98030105900572026,90057,2026,"Contratação Visa à Seleção de Empresa Especializada Para a Implantação, Operação, Manutenção e Gestã",2026-05-21T07:13:27,2026-05-21T09:00:00,05943030000155
@@ -1103,24 +1129,33 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 07237373000120-1-000033/2026,17908505900472026,90047,2026,"Contratação dos serviços eventuais de Transporte de Valores, no âmbito do estado do Rio Grande do No",2026-05-04T07:13:29,2026-05-04T08:00:00,07237373000120
 07237373000120-1-000034/2026,17908505900492026,90049,2026,Contratação de serviços de assistência técnica para computadores servidores de arquitetura x86-64 e ,2026-05-11T07:01:10,2026-05-11T08:00:00,07237373000120
 07237373000120-1-000035/2026,17908505900512026,90051,2026,"Contratação dos serviços de limpeza e conservação, por m², com fornecimento de materiais, para as Un",2026-05-15T07:16:38,2026-06-29T08:00:00,07237373000120
+07237373000120-1-000036/2026,17908505900502026,90050,2026,"Contratação de Solução de Gestão Jurídica, na modalidade SaaS (Software as a Service), capaz de aten",2026-05-18T07:01:41,2026-05-18T08:00:00,07237373000120
 07237373000120-1-000037/2026,17908505900542026,90054,2026,"Contratação de serviços gráficos para a confecção de cadernos personalizados, sendo: ITEM 1: Caderno",2026-05-18T07:12:18,2026-05-18T08:00:00,07237373000120
 07237373000120-1-000038/2026,17908505900562026,90056,2026,Contratação de serviço de garantia e assistência técnica da solução de armazenamento externo Huawei ,2026-05-22T07:17:20,2026-05-22T08:00:00,07237373000120
+07237373000120-1-000039/2026,17908505900572026,90057,2026,Registro de preços para eventual aquisição de balcões de atendimento (console).,2026-05-22T07:19:28,2026-10-21T08:00:00,07237373000120
 07237373000120-1-000041/2026,17908505900592026,90059,2026,"Aquisição de Portal de Governança, com solução de gestão de reuniões, na modalidade SAAS, acessível ",2026-05-27T07:21:33,2026-05-27T08:00:00,07237373000120
 07290290000102-1-000007/2026,33300505900012026,90001,2026,"Licenças de software e aplicativos, destinados aos equipamentos e estações de trabalho, incluindo su",2026-05-15T07:15:38,2026-05-15T08:00:00,07290290000102
 07424905000138-1-000142/2026,92599805901502026,90150,2026,Intenção de Registro de Preços visando futura e eventual AQUISIÇÃO DE EQUIPAMENTOS EXTERNOS DE MUSCU,2026-05-05T07:04:57,2026-05-05T08:00:00,07424905000138
 07424905000138-1-000143/2026,92599805910112026,91011,2026,"Intenção de Registro de Preço para futura e eventual AQUISIÇÃO DE SEMENTES (PARA TODOS OS ITENS, AS ",2026-05-07T07:04:24,2026-05-07T08:00:00,07424905000138
+07424905000138-1-000144/2026,92599805901582026,90158,2026,"Intenção de registro de preço, para futura e eventual AQUISIÇÃO DE MATERIAL DE EXPEDIENTE. (PARA OS ",2026-05-07T07:04:32,2026-05-07T08:00:00,07424905000138
 07424905000138-1-000146/2026,92599805901552026,90155,2026,Aquisição de Microcomputadores.,2026-05-07T07:05:25,2026-05-07T08:00:00,07424905000138
 07424905000138-1-000147/2026,92599805901562026,90156,2026,Aquisição Geomembranas de Revestimento de Tanque de Rejeito.,2026-05-07T07:05:27,2026-05-07T08:00:00,07424905000138
 07424905000138-1-000148/2026,92599805901542026,90154,2026,Intenção de Registro de Preços visando futura e eventual AQUISIÇÃO DE MATERIAL DE LABORATÓRIO (DIVER,2026-05-07T07:05:43,2026-05-07T08:00:00,07424905000138
 07424905000138-1-000150/2026,92599805901522026,90152,2026,"Intenção de Registro de Preços para futura e eventual AQUISIÇÃO DE DIETAS, SUPLEMENTOS E FÓRMULAS - ",2026-05-08T07:09:29,2026-05-08T08:00:00,07424905000138
+07424905000138-1-000151/2026,92599805901512026,90151,2026,"Intenção de registro de preços para futura e eventual AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (PROTEÍNAS),",2026-05-08T07:09:47,2026-05-08T08:00:00,07424905000138
 07424905000138-1-000152/2026,92599805901632026,90163,2026,Contratação de Solução de Tecnologia da Informação e Comunicação de Licenças Perpétuas dos Softwares,2026-05-12T07:05:23,2026-05-12T08:00:00,07424905000138
 07424905000138-1-000153/2026,92599805910102026,91010,2026,Aquisição de aparelhos condicionadores de ar.,2026-05-12T07:06:43,2026-05-12T08:00:00,07424905000138
 07424905000138-1-000155/2026,92599805901592026,90159,2026,Intenção de registro de preço para futura e eventual AQUISIÇÃO DE MEDICAMENTOS DIVERSOS. (PARA OS IT,2026-05-12T07:11:02,2026-05-12T08:00:00,07424905000138
 07424905000138-1-000156/2026,92599805901602026,90160,2026,Prestação de Serviços de Manutenção Predial.,2026-05-12T07:11:23,2026-05-12T08:00:00,07424905000138
+07424905000138-1-000157/2026,92599805901662026,90166,2026,Intenção de registro de preço para futura e eventual AQUISIÇÃO DE DIETAS ENTERAIS (ADULTO). (PARA TO,2026-05-15T07:04:40,2026-05-15T08:00:00,07424905000138
 07424905000138-1-000158/2026,92599805910582026,91058,2026,Aquisição de microcuvetas.,2026-05-15T07:05:16,2026-05-15T08:00:00,07424905000138
 07424905000138-1-000159/2026,92599805901652026,90165,2026,Intenção de Registro de Preço para futura e eventual AQUISIÇÃO DE MEDICAMENTOS (ONCOLÓGICOS) 07.,2026-05-15T07:05:31,2026-05-15T08:00:00,07424905000138
+07424905000138-1-000160/2026,92599805901642026,90164,2026,Intenção de Registro de Preços para futura e eventual AQUISIÇÃO DE MATERIAIS PARA REPARO E ACONDICIO,2026-05-15T07:05:37,2026-05-15T08:00:00,07424905000138
 07424905000138-1-000161/2026,92599805901682026,90168,2026,Aquisição de Motocicletas.,2026-05-15T07:07:47,2026-05-15T08:00:00,07424905000138
+07424905000138-1-000164/2026,92599805901692026,90169,2026,"Intenção de registro de preço, para futura e eventual AQUISIÇÃO DE MATERIAL DE EXPEDIENTE 02. (PARA ",2026-05-19T07:08:53,2026-05-19T08:00:00,07424905000138
+07424905000138-1-000165/2026,92599805901702026,90170,2026,Intenção de Registro de Preços visando futura e eventual AQUISIÇÃO DE MATERIAIS DE PLÁSTICO E DESCAR,2026-05-19T07:09:47,2026-05-19T08:00:00,07424905000138
 07424905000138-1-000166/2026,92599805901762026,90176,2026,Intenção de Registro de Preço visando futura e eventual AQUISIÇÃO DE MEDICAMENTOS (ANTIBIÓTICOS) - I,2026-05-22T07:13:27,2026-05-22T08:00:00,07424905000138
+07424905000138-1-000167/2026,92599805901392026,90139,2026,Aquisição de Insumos Laboratoriais para o Laboratório de Microbiologia e Micologia (TUBERCULOSE).,2026-05-22T07:28:49,2026-05-22T08:00:00,07424905000138
 07424905000138-1-000169/2026,92599805901732026,90173,2026,Intenção de registro de preços para futura e eventual (AQUISIÇÃO DE MEDICAMENTOS (ANTIBIÓTICOS E DIV,2026-05-22T07:29:29,2026-05-22T08:00:00,07424905000138
 07424905000138-1-000170/2026,92599805901752026,90175,2026,Intenção de Registro de Preços para futura e eventual AQUISIÇÃO DE MEDICAMENTOS (NUTRIÇÃO PARENTERAL,2026-05-22T07:29:57,2026-05-22T08:00:00,07424905000138
 07424905000138-1-000171/2026,92599805901742026,90174,2026,Intenção de Registro de Preços visando futura e eventual AQUISIÇÃO DE MEDICAMENTOS (INJETÁVEIS) - IN,2026-05-22T07:37:36,2026-05-22T08:00:00,07424905000138
@@ -1139,6 +1174,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 07424905000138-1-000443/2025,92599805930072025,93007,2025,Intenção de Registro de Preços visando futura e eventual AQUISIÇÃO DE MEDICAMENTOS (DIVERSOS) 10 - I,2026-05-19T07:08:49,2026-05-19T08:00:00,07424905000138
 07424905000138-1-000444/2025,92599805912592025,91259,2025,Intenção de Registro de Preços para futura e eventual AQUISIÇÃO DE MATERIAL ODONTOLÓGICO - INTENÇÃO ,2026-05-19T07:09:53,2026-05-19T08:00:00,07424905000138
 07424905000138-1-000445/2025,92599805912442025,91244,2025,Intenção de Registro de Preços para futura e eventual AQUISIÇÃO DE MEDICAMENTOS CEAF (DIVERSOS) - IN,2026-05-19T07:12:15,2026-05-19T08:00:00,07424905000138
+07424905000138-1-000446/2025,92599805920352025,92035,2025,Intenção de Registro de Preços visando futura e eventual Aquisição de OPME (Projetos Respirar) - Int,2026-05-22T07:14:44,2026-05-22T08:00:00,07424905000138
 07424905000138-1-000447/2025,92599805911062025,91106,2025,Intenção de Registro de Preços visando futura e eventual AQUISIÇÃO DE DIETAS E SUPLEMENTOS - INTENÇÃ,2026-05-28T07:09:43,2026-05-28T08:00:00,07424905000138
 07424905000138-1-000448/2025,92599805921502025,92150,2025,Intenção de Registro de Preços visando futura e eventual Aquisição de Material de Fisioterapia e Fon,2026-05-28T07:10:02,2026-05-28T08:00:00,07424905000138
 07424905000138-1-000450/2025,92599805920682025,92068,2025,Intenção de Registro de Preços para futura e eventual AQUISIÇÃO DE MEDICAMENTOS (ONCOLÓGICOS) 04 – 0,2026-05-28T07:10:50,2026-05-28T08:00:00,07424905000138
@@ -1173,6 +1209,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 07722779000106-1-000039/2026,15450305900112026,90011,2026,Contratação de serviço de garantia e suporte técnico para solução de rede sem fio.,2026-05-04T07:01:17,2026-05-04T09:00:00,07722779000106
 07722779000106-1-000049/2026,15450305900132026,90013,2026,Aquisição de equipamentos de pequeno porte para laboratório: peagâmetro e balança eletrônica.,2026-05-26T07:03:27,2026-05-26T08:00:00,07722779000106
 07722779000106-1-000050/2026,15450305900152026,90015,2026,Registro de preços para eventual aquisição de equipamentos de proteção individual e de resposta à em,2026-05-26T07:04:04,2026-05-26T09:00:00,07722779000106
+07722779000106-1-000051/2026,15450305900142026,90014,2026,"Aquisição de sistema de ultrapurificação de água, incluindo instalação, para atender as demandas da ",2026-05-26T07:05:59,2026-05-26T09:00:00,07722779000106
 07730458000145-1-000007/2026,92576905900032026,90003,2026,Fornecimento de água mineral para atender às demandas da Casa Civil da Governadoria do Estado do Par,2026-05-20T07:14:39,2026-05-20T08:00:00,07730458000145
 07750478000188-1-000322/2026,92730105900122026,90012,2026,Registro de preços para contratação de empresa para a execução do serviço de limpeza de estação elev,2026-05-08T07:15:38,2026-05-11T08:00:00,07750478000188
 07750478000188-1-000326/2026,92730105900192026,90019,2026,Contratação de empresa especializada para prestação de serviços de licenciamento mensal de software ,2026-05-12T07:17:35,2026-05-12T08:00:00,07750478000188
@@ -1182,6 +1219,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 07778129000174-1-000053/2026,98154705900152026,90015,2026,"Contratação de instituição financeira autorizada pelo Banco Central do Brasil para a prestação, em c",2026-05-20T07:22:33,2026-05-20T08:00:00,07778129000174
 07778129000174-1-000054/2026,98154705900162026,90016,2026,Aquisição de material permanente visando atender as necessidades e melhorias para a estrutura física,2026-05-22T07:42:40,2026-05-22T08:00:00,07778129000174
 07778129000174-1-000055/2026,98154705900172026,90017,2026,Contratação de empresa especializada para fornecimento de gêneros alimentícios destinados à composiç,2026-05-27T07:24:01,2026-05-27T08:00:00,07778129000174
+07778585000114-1-000135/2026,45976705900142026,90014,2026,Contratação de empresa especializada para fornecimento de passagens aéreas nacionais e internacionai,2026-05-25T07:14:18,2026-05-25T08:00:00,07778585000114
 07863214000130-1-000021/2026,92905105900172026,90017,2026,"Contratação de empresa operadora de Plano de Assistência à Saúde, na modalidade Coletivo Empresarial",2026-05-21T07:14:46,2026-05-21T09:00:00,07863214000130
 07865433000159-1-000012/2026,93171605900082026,90008,2026,"Contratação de empresa especializada em infraestrutura para eventos, disponibilização de espaço, ref",2026-05-28T07:21:09,2026-05-28T08:00:00,07865433000159
 07911696000157-1-000071/2026,98131905915062026,91506,2026,"AQUISIÇÃO DE CADEIRAS DE RODAS, ÓRTESES, PRÓTESES E DEMAIS MATERIAIS ESPECIAIS DE INTERESSE DA SECRE",2026-05-04T07:14:17,2026-05-04T08:00:00,07911696000157
@@ -1231,6 +1269,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 08334385000135-1-000045/2026,92577705900632026,90063,2026,"Registro de preços para eventual aquisição de MATERIAIS ELÉTRICOS, conforme condições, quantidades e",2026-05-14T07:16:12,2026-05-14T08:00:00,08334385000135
 08334385000135-1-000046/2026,92577705900672026,90067,2026,"Registro de preços para eventual aquisição de óleos, graxas e pastas lubrificantes, conforme condiçõ",2026-05-19T07:14:55,2026-05-19T08:00:00,08334385000135
 08334385000135-1-000048/2026,92577705900692026,90069,2026,"Aquisição de Conjunto Motobombas Centrífugas Eixo Horizontal multiestágio, conforme condições, quant",2026-05-27T07:07:21,2026-05-27T08:00:00,08334385000135
+08334385000135-1-000049/2026,92577705900702026,90070,2026,"Aquisição de motobombas submersíveis e centrífugas, conforme condições, quantidades e exigências est",2026-05-29T07:23:30,2026-10-14T08:00:00,08334385000135
 08349102000129-1-000064/2026,98164505900112026,90011,2026,Contratação de pessoa jurídica para o fornecimento de equipamentos e materiais permanentes de inform,2026-05-06T07:05:38,2026-05-06T08:00:00,08349102000129
 08349102000129-1-000066/2026,98164505900152026,90015,2026,CONTRATAÇÃO DE PESSOA JURÍDICA PARA AQUISIÇÃO DE MEDICAMENTOS DESTINADOS À ATENÇÃO PRIMÁRIA À SAÚDE ,2026-05-08T07:09:04,2026-05-08T08:00:00,08349102000129
 08349102000129-1-000072/2026,98164505900182026,90018,2026,"CONTRATAÇÃO DE PESSOA JURÍDICA PARA O FORNECIMENTO PARCELADO E CONTÍNUO DE COMBUSTÍVEIS AUTOMOTIVOS,",2026-05-22T07:13:47,2026-05-22T08:00:00,08349102000129
@@ -1471,6 +1510,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 11308894000106-1-000033/2026,92715205900302026,90030,2026,"Aquisição de etiquetas auto-adesivas, visando atender as necessidades do HPM/HPMIH, HPMS, PSM, UPA B",2026-05-07T07:14:56,2026-05-07T08:00:00,11308894000106
 11308894000106-1-000034/2026,92715205900292026,90029,2026,"Aquisição de materiais de órtese, prótese e materiais especiais – OPME, para realização de procedime",2026-05-07T07:17:30,2026-05-07T08:00:00,11308894000106
 11308894000106-1-000038/2026,92715205900312026,90031,2026,"Aquisição de material de consumo do tipo copo descartável, visando atender as necessidades de todas ",2026-05-14T07:15:38,2026-05-14T08:00:00,11308894000106
+11308894000106-1-000042/2026,92715205900322026,90032,2026,"Aquisição de filmes para mamografia, visando atender as necessidades da Secretaria Executiva de Aten",2026-05-18T07:06:23,2026-05-18T08:00:00,11308894000106
 11308894000106-1-000043/2026,92715205900342026,90034,2026,"Aquisição de materiais para consumo hospitalar do tipo lâminas para bisturi, visando atender as nece",2026-05-20T07:23:17,2026-05-20T08:00:00,11308894000106
 11308894000106-1-000044/2026,92715205900332026,90033,2026,"Aquisição de dietas enterais, suplementos alimentares e fórmula infantis para atender às necessidade",2026-05-20T07:25:06,2026-05-20T08:00:00,11308894000106
 11308894000106-1-000045/2026,92715205900352026,90035,2026,"Aquisição de REAGENTE PARA DIAGNÓSTICO CLÍNICO (QUALITATIVO ANTÍGENO) VÍRUS SINCICIAL, DETECÇÃO ADEN",2026-05-21T07:11:57,2026-05-21T08:00:00,11308894000106
@@ -1559,11 +1599,14 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 14222012000175-1-000008/2026,98346105900102026,90010,2026,"Contratação de empresa para o fornecimento de combustíveis, sendo Diesel S500 e Gasolina Comum, dest",2026-05-08T07:16:48,2026-05-08T08:00:00,14222012000175
 14222012000175-1-000009/2026,98346105900112026,90011,2026,"Registro de preços para futuras e eventuais aquisições de materiais de construção, destinados a supr",2026-05-13T07:13:56,2026-05-13T08:00:00,14222012000175
 14239578000100-1-000128/2026,98396505900262026,90026,2026,Papel sulfite formato A4,2026-05-19T07:05:18,2026-05-19T08:00:00,14239578000100
+14239578000100-1-000136/2026,98396505900272026,90027,2026,Prestação de serviço de CAMINHÃO PIPA E TRATOR COM ROÇADEIRA.,2026-05-26T07:05:34,2026-05-26T08:00:00,14239578000100
 14239578000100-1-000140/2026,98396505900292026,90029,2026,"Plantadeira de mandioca - No mínimo 02 linhas, plataforma lateral ou traseira, com pneus, composta c",2026-05-28T07:10:57,2026-05-28T08:00:00,14239578000100
+14372148000161-1-000008/2026,39900905900192026,90019,2026,"Aquisição, mediante Ata de Registro de Preços, de 02 (duas) embarcações de patrulhamento marítimo e ",2026-05-13T07:17:01,2026-05-19T08:00:00,14372148000161
 14662886000143-1-000028/2026,92548905900052026,90005,2026,"Contratação de serviços continuados de outsourcing de impressão, cópia e digitalização (lote único),",2026-05-14T07:04:20,2026-05-14T08:00:00,14662886000143
 14662886000143-1-000031/2026,92548905900042026,90004,2026,Contratação de empresa de prestação de serviços técnicos especializados de manutenção preventiva e c,2026-05-29T07:11:14,2026-05-29T08:00:00,14662886000143
 14788457000117-1-000057/2026,92830605906822026,90682,2026,"Contratação de empresa especializada no fornecimento de materiais e equipamentos de uso individual, ",2026-05-26T07:01:43,2026-05-26T08:00:00,14788457000117
 14788457000117-1-000059/2026,92830605906972026,90697,2026,Contratação de empresa especializada na prestação de serviços de manutenção corretiva e preventiva d,2026-05-28T07:06:48,2026-05-28T08:00:00,14788457000117
+14840270000115-1-000009/2026,92628505900032026,90003,2026,O objeto da presente licitação é contratação de empresa especializada para a prestação de serviços c,2026-05-27T07:01:20,2026-09-08T08:00:00,14840270000115
 14895272000101-1-000012/2026,92630705900022026,90002,2026,"Contratação, via Registro de Preços, de serviços gráficos.",2026-05-05T07:10:09,2026-05-05T08:00:00,14895272000101
 14971626000150-1-000005/2026,92972105900042026,90004,2026,"Prestação de serviços de apoio logísticos e fornecimento de materiais para eventos, atos e solenidad",2026-05-15T07:06:06,2026-05-18T08:00:00,14971626000150
 15126437000305-1-001527/2026,15501805900102026,90010,2026,Registro de Preços para Aquisição de insumos com cessão de instrumentais/equipamentos em regime de c,2026-05-04T07:04:13,2026-05-04T08:00:00,15126437000305
@@ -1665,6 +1708,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 15126437000305-1-001754/2026,15500805900302026,90030,2026,"Contratação, por meio de Pregão Eletrônico, da proposta mais vantajosa para a prestação de serviços ",2026-05-19T07:06:58,2026-05-19T08:30:00,15126437000305
 15126437000305-1-001755/2026,15590905900292026,90029,2026,Aquisição de Materiais e Insumos para cirurgias de Facoemulsificação (2026),2026-05-19T07:07:15,2026-05-19T08:00:00,15126437000305
 15126437000305-1-001756/2026,15500705900542026,90054,2026,"Aquisição Centralizada de Medicamentos Curva A (antimicrobianos, controlados, anestésicos e injetáve",2026-05-19T07:08:09,2026-05-19T08:00:00,15126437000305
+15126437000305-1-001758/2026,15502105900262026,90026,2026,"Prestação de serviços contínuos de Qualificação e Certificação periódica, sob demanda, em equipament",2026-05-19T07:09:01,2026-05-19T08:00:00,15126437000305
 15126437000305-1-001759/2026,15590205900562026,90056,2026,"Aquisição parcelada em regime de consignação de produtos para a saúde, sendo insumos para hemodinâmi",2026-05-19T07:09:24,2026-05-19T08:00:00,15126437000305
 15126437000305-1-001760/2026,15501305900442026,90044,2026,"Aquisição de Material Médico-Hospitalar para hemodinâmica, cardiologia intervencionista, diagnóstico",2026-05-19T07:10:52,2026-05-19T08:00:00,15126437000305
 15126437000305-1-001761/2026,15501805900122026,90012,2026,Aquisição de material de consumo (gases medicinais) com fornecimento ininterrupto através de equipam,2026-05-19T07:10:54,2026-05-19T08:00:00,15126437000305
@@ -1692,6 +1736,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 15126437000305-1-001818/2026,15512405900292026,90029,2026,"Registro de Preços para a aquisição de produtos para saúde: Órteses, Próteses e Materiais Especiais ",2026-05-21T07:12:25,2026-05-21T09:00:00,15126437000305
 15126437000305-1-001831/2026,15512505900912026,90091,2026,"Aquisição de medicamentos diversos, a fim de atender às necessidades do Hospital Universitário de Sa",2026-05-22T07:20:22,2026-05-22T08:00:00,15126437000305
 15126437000305-1-001833/2026,15591305900542026,90054,2026,"Registro de Preços visando à aquisição dos seguintes Materiais de Consumo, por meio de processo lici",2026-05-22T07:21:25,2026-05-22T08:00:00,15126437000305
+15126437000305-1-001834/2026,15590205900582026,90058,2026,"Aquisição de material médico hospitalar (catéteres), para o CHC/UFPR.",2026-05-22T07:21:40,2026-05-22T08:00:00,15126437000305
 15126437000305-1-001837/2026,15512505900772026,90077,2026,Aquisição de materiais para Angioplastia Coronária para o Hospital Universitário de Santa Maria.,2026-05-22T07:24:24,2026-05-22T08:00:00,15126437000305
 15126437000305-1-001838/2026,15512405900322026,90032,2026,"Registro de Preços para a aquisição de Produtos para Saúde - OPME - Bucomaxilo, a fim de atender às ",2026-05-22T07:24:39,2026-05-22T09:00:00,15126437000305
 15126437000305-1-001839/2026,15512405900302026,90030,2026,"Registro de Preços para a aquisição de produtos para saúde: Órteses, Próteses e Materiais Especiais ",2026-05-22T07:25:09,2026-05-22T09:00:00,15126437000305
@@ -1739,6 +1784,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 15126437000305-1-001938/2026,15695605900052026,90005,2026,Aquisição de Gás Nitrogênio Líquido Medicinal,2026-05-29T07:17:36,2026-05-29T08:00:00,15126437000305
 15126437000305-1-001939/2026,15502105900172026,90017,2026,"Prestação de serviço especializado para monitoramento, afugentamento e controle populacional de pomb",2026-05-29T07:20:00,2026-05-29T08:00:00,15126437000305
 15126437000305-1-004573/2025,15502105901012025,90101,2025,Aquisição de Produtos para Saúde para o Hospital das Clínicas da Universidade Federal de Minas Gerai,2026-05-07T07:11:19,2026-05-20T08:00:00,15126437000305
+15126437000305-1-004575/2025,15502105901022025,90102,2025,"Aquisição de Produtos para Saúde - ETIQUETAS E FORMULÁRIOS, para o Hospital das Clínicas da Universi",2026-05-22T07:15:06,2026-05-22T08:00:00,15126437000305
 15126437000305-1-004576/2025,15695605900822025,90082,2025,"Prestação de serviços comuns de engenharia, de demolição, conserto, instalação, montagem, reparação ",2026-05-25T07:05:57,2026-05-25T08:00:00,15126437000305
 15255346000108-1-000004/2026,92852705900022026,90002,2026,"Registro de preços para futuras e eventuais aquisições de Aquisição de 01 (um) caminhão 8x4, PBT 28.",2026-05-06T07:14:25,2026-05-06T08:00:00,15255346000108
 15461510000133-1-000016/2026,15405405900042026,90004,2026,Aquisição de Água Mineral,2026-05-06T07:01:01,2026-05-06T08:00:00,15461510000133
@@ -1761,6 +1807,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 15563402000171-1-000047/2026,92978305906782026,90678,2026,"Aquisição de café em pó, torrado e moído. pacote de 500g. Classificação TRADICIONAL, embalado à vácu",2026-05-22T07:16:48,2026-05-22T08:00:00,15563402000171
 15848351000124-1-000002/2026,38917905900012026,90001,2026,Aquisição de materiais de consumo (limpeza e expediente) e de bens permanentes de pequeno e médio po,2026-05-27T07:09:09,2026-05-27T08:00:00,15848351000124
 15883796000145-1-000025/2026,92600205900182026,90018,2026,"Registro de Preços para a contratação de SOLUÇÃO INTEGRADA DE VIDEOMONITORAMENTO, composta pelo forn",2026-05-04T07:07:54,2026-05-04T08:00:00,15883796000145
+15883796000145-1-000029/2026,92600205900102026,90010,2026,"Serviço de Manutenção Preventiva e Corretivade 02 Data Bunkers 44US TIER4, Modelo: DB44A do DataCent",2026-05-27T07:17:20,2026-05-27T08:00:00,15883796000145
 15883796000145-1-000030/2026,92600205900072026,90007,2026,Registro de Preço para Eventual e Futura Aquisição de Materiais de Expediente para atendimento das n,2026-05-28T07:19:51,2026-05-28T08:00:00,15883796000145
 16589137000163-1-000012/2026,28901005900122026,90012,2026,"Contratação de empresa(s), em regime de não exclusividade, para fornecimento de materiais elétricos ",2026-05-05T07:03:05,2026-05-05T08:30:00,16589137000163
 16692121000181-1-000031/2026,92665805900462026,90046,2026,"Locação de equipamento automatizado para execução de exames de hemocultura, com fornecimento dos res",2026-05-08T07:01:34,2026-05-08T08:00:00,16692121000181
@@ -1777,6 +1824,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 16958425000148-1-000202/2026,92799605901622026,90162,2026,Registro de preços para futura e eventual contratação de empresa especializada para execução de serv,2026-05-05T07:11:11,2026-05-05T08:00:00,16958425000148
 16958425000148-1-000203/2026,92799605901662026,90166,2026,"Contratação de empresa especializada para o fornecimento de veículo pesado tipo caminhão trator 6x4,",2026-05-06T07:06:17,2026-05-06T08:00:00,16958425000148
 16958425000148-1-000204/2026,92799605901672026,90167,2026,Aquisição de Tablets Educacionais para atender as necessidades atuais e futuras da Secretaria de Est,2026-05-06T07:07:38,2026-05-06T08:00:00,16958425000148
+16958425000148-1-000205/2026,92799605901682026,90168,2026,"Registro de preços para Aquisição de kit curativo a vácuo, com fonte de vácuo em regime de comodato ",2026-05-06T07:09:42,2026-07-09T08:00:00,16958425000148
 16958425000148-1-000206/2026,92799605901692026,90169,2026,"Aquisição de mobiliário (cadeira escolar tipo universitária com prancheta em MDF), visando o Aparelh",2026-05-06T07:11:48,2026-08-24T08:00:00,16958425000148
 16958425000148-1-000208/2026,92799605901512026,90151,2026,Aquisição de um conjunto diversificado de equipamentos essenciais que servirão como suporte fundamen,2026-05-07T07:06:26,2026-05-07T08:00:00,16958425000148
 16958425000148-1-000209/2026,92799605901702026,90170,2026,Contratação de empresa especializada para executar os serviços continuados de manutenção preventiva ,2026-05-07T07:08:38,2026-05-07T08:00:00,16958425000148
@@ -1787,9 +1835,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 16958425000148-1-000217/2026,92799605901742026,90174,2026,"Contratação de pessoa jurídica para a confecção, fornecimento e instalação de materiais gráficos e d",2026-05-11T07:06:14,2026-05-11T08:00:00,16958425000148
 16958425000148-1-000219/2026,92799605901652026,90165,2026,Aquisição de recursos pedagógicos acessíveis e materiais específicos para o Atendimento Educacional ,2026-05-12T07:06:53,2026-05-12T08:00:00,16958425000148
 16958425000148-1-000220/2026,92799605901792026,90179,2026,"Aquisição de equipamentos de informática e comunicação - ATER Digital, para a estruturação física e ",2026-05-13T07:05:22,2026-05-29T08:00:00,16958425000148
+16958425000148-1-000221/2026,92799605901782026,90178,2026,O presente Termo de Referência tem por objeto a contratação de pessoa jurídica especializada para o ,2026-05-13T07:05:31,2026-05-13T08:00:00,16958425000148
 16958425000148-1-000222/2026,92799605901802026,90180,2026,"Aquisição de medicamentos oncológicos e hospitalares de uso exclusivo da UNACON, no âmbito da Secret",2026-05-13T07:10:15,2026-05-13T08:00:00,16958425000148
 16958425000148-1-000223/2026,92799605901822026,90182,2026,Aquisição de veículos destinados ao deslocamento seguro e eficiente das equipes técnicas e materiais,2026-05-14T07:06:34,2026-05-14T08:00:00,16958425000148
 16958425000148-1-000224/2026,92799605901772026,90177,2026,"O presente tem por objeto a Contratação de empresa(s) especializada(s) no fornecimento, instalação e",2026-05-14T07:09:11,2026-05-14T08:00:00,16958425000148
+16958425000148-1-000225/2026,92799605901842026,90184,2026,Registro de Preços para futura e eventual contratação de empresa para prestação de serviços de prepa,2026-05-14T07:09:38,2026-08-27T08:00:00,16958425000148
+16958425000148-1-000227/2026,92799605901832026,90183,2026,"Registro de Preços para contratação de empresa para prestação de serviços de preparo, fornecimento c",2026-05-14T07:10:01,2026-08-17T08:00:00,16958425000148
 16958425000148-1-000229/2026,92799605901852026,90185,2026,"Contratação, sob demanda, de pessoa jurídica para fornecimento de alimentação (coffee break e café d",2026-05-15T07:07:04,2026-05-15T08:00:00,16958425000148
 16958425000148-1-000230/2026,92799605901862026,90186,2026,"Aquisição de veículos automotores, tipo caminhonete 4x4 e pick-up cabine dupla, zero quilômetro, des",2026-05-15T07:10:22,2026-05-15T08:00:00,16958425000148
 16958425000148-1-000233/2026,92799605901912026,90191,2026,"Aquisição de materiais permanentes e de Consumo, para a produção de acessórios com miçangas e produç",2026-05-19T07:08:32,2026-05-19T08:00:00,16958425000148
@@ -1872,6 +1923,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 18477315000190-1-000020/2026,98427305900102026,90010,2026,Registro de Preços para eventual e futura contratação de prestação de serviços de locação de máquina,2026-05-25T07:10:50,2026-05-25T08:00:00,18477315000190
 18477315000190-1-000021/2026,98427305900222026,90022,2026,"Registro de preços para eventual e futura aquisição de bandeiras e acessórios cívicos, para atender ",2026-05-27T07:14:50,2026-05-27T08:00:00,18477315000190
 18677591000100-1-000218/2026,92973005900062026,90006,2026,"Contratração exclusiva de ME, EPP ou equiparadas para fornecimento de equipamentos e materiais desti",2026-05-14T07:11:13,2026-05-14T08:00:00,18677591000100
+18677591000100-1-000223/2026,92973005900072026,90007,2026,"Contratação exclusiva de ME, EPP ou equiparadas para fornecimento de 01(um) detector de metais tipo ",2026-05-19T07:06:21,2026-05-19T08:00:00,18677591000100
 18677591000100-1-000228/2026,92973005900112026,90011,2026,Contratação de empresa especializada para prestação de serviços contínuos de terceirização de arquiv,2026-05-20T07:23:38,2026-05-20T08:00:00,18677591000100
 18677591000100-1-000236/2026,92973005900082026,90008,2026,Aquisição de 17 (dezessete) unidades de notebooks.,2026-05-26T07:16:39,2026-05-26T08:00:00,18677591000100
 18677591000100-1-000238/2026,92973005900102026,90010,2026,"Contratação exclusiva de microempresa (ME), empresa de pequeno porte (EPP) ou equiparadas para forne",2026-05-27T07:21:58,2026-05-27T08:00:00,18677591000100
@@ -1942,6 +1994,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 22980973000177-1-000049/2026,92544905900162026,90016,2026,Contratação de empresa especializada para fornecimento e instalação de telas de proteção para as jan,2026-05-06T07:08:49,2026-05-06T08:00:00,22980973000177
 22980973000177-1-000051/2026,92544905900172026,90017,2026,"Aquisição eventual de FRAÇÃO FOSFOLIPÍDICA e IMUNOGLOBULINA ANTI RH, para atender a necessidade de 1",2026-05-07T07:14:45,2026-05-07T08:00:00,22980973000177
 22980973000177-1-000056/2026,92544905900182026,90018,2026,"Aquisição de kits reanimadores manuais adulto, pediátrico e neonatal com reservatórios, por um perío",2026-05-11T07:09:36,2026-05-11T08:00:00,22980973000177
+22980973000177-1-000057/2026,92544905900192026,90019,2026,Contratação de empresa especializada para ministrar o Curso ACLS – Advanced Cardiac Life Support (Su,2026-05-11T07:15:04,2026-09-04T08:00:00,22980973000177
 22980973000177-1-000062/2026,92544905900212026,90021,2026,"Aquisição de beliche e bicama, a fim de trazer um local apropriado e digno para o repouso dos servid",2026-05-18T07:13:49,2026-05-18T08:00:00,22980973000177
 22980973000177-1-000065/2026,92544905900222026,90022,2026,Aquisição de água mineral natural e o comodato de 500 (quinhentas) unidades de garrafão em polipropi,2026-05-19T07:15:08,2026-05-19T08:00:00,22980973000177
 22980973000177-1-000067/2026,92544905900232026,90023,2026,"Aquisição de materiais químicos, saneantes e de higiene, a serem distribuídos e utilizados nos setor",2026-05-20T07:15:43,2026-05-20T08:00:00,22980973000177
@@ -1954,6 +2007,8 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 22981427000150-1-000006/2026,98059305900052026,90005,2026,"Registro de preço para eventual e futura aquisição de materiais de pintura, destinados a atender às ",2026-05-08T07:00:33,2026-05-08T08:00:00,22981427000150
 22981427000150-1-000007/2026,98059305900062026,90006,2026,Registro de preço para eventual e futura aquisição de eletrodomésticos visando atender as necessidad,2026-05-11T07:00:17,2026-05-11T08:00:00,22981427000150
 22981427000150-1-000008/2026,98059305900122026,90012,2026,"Aquisição de maquinas pesadas, para atender as demandas da prefeitura municipal de pacajá/pa.",2026-05-13T07:01:10,2026-05-13T08:00:00,22981427000150
+22981427000150-1-000010/2026,98059305900142026,90014,2026,"Aquisição de 300.000 litros de óleo diesel s10 para recuperação de 283,02 km de estradas e vicinais ",2026-05-18T07:00:56,2026-05-18T08:00:00,22981427000150
+22981427000150-1-000012/2026,98059305900042026,90004,2026,"Registro de preço para eventual e futura aquisição de materiais de informática permanente, destinado",2026-05-20T07:01:15,2026-05-20T08:00:00,22981427000150
 22981427000150-1-000014/2026,98059305900162026,90016,2026,"Locação de máquinas e veículos pesados, destinados ao atendimento das demandas operacionais da prefe",2026-05-25T07:00:43,2026-05-25T08:00:00,22981427000150
 23070659000110-1-000013/2026,15404605900012026,90001,2026,"Registro de preços para eventual aquisição de material de expediente, conforme condições e exigência",2026-05-04T07:02:18,2026-05-04T08:00:00,23070659000110
 23070659000110-1-000065/2025,15404605900102025,90010,2025,"O objeto é a contratação de empresa(s) de construção civil para, sob demanda, prestar(em) serviços c",2026-05-29T07:07:42,2026-05-29T08:00:00,23070659000110
@@ -2005,6 +2060,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 24039073000155-1-000574/2026,93205905900712026,90071,2026,"Aquisição de materiais ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPME) com entrega parcelada, em como",2026-05-20T07:09:45,2026-05-25T08:00:00,24039073000155
 24039073000155-1-000575/2026,93205905900722026,90072,2026,Trata-se de Aquisição de materiais hidráulicos para atender a demanda das unidades Funeas: Hospital ,2026-05-20T07:14:50,2026-05-25T08:00:00,24039073000155
 24039073000155-1-000577/2026,93205905900732026,90073,2026,"Trata-se de fornecimento e instalação de persianas horizontais em alumínio metálico, para atender as",2026-05-21T07:05:48,2026-05-27T08:00:00,24039073000155
+24039073000155-1-000578/2026,93205905900672026,90067,2026,A presente licitação tem por objeto a PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA NOS,2026-05-21T07:06:02,2026-06-24T08:00:00,24039073000155
 24039073000155-1-000579/2026,93205905900742026,90074,2026,"Contratação de SERVIÇOS ANÁLISE MICROBIOLÓGICA FÓRMULAS INFANTIS E SWAB SUPERFÍCIES E UTENSÍLIOS, po",2026-05-21T07:06:10,2026-05-21T08:00:00,24039073000155
 24039073000155-1-000580/2026,93205905900692026,90069,2026,A presente licitação tem por objeto a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO,2026-05-21T07:06:33,2026-05-21T08:00:00,24039073000155
 24039073000155-1-000603/2026,93205905900782026,90078,2026,Contratação de empresa especializada para prestação de serviço de Coleta de Análise Microbiológica d,2026-05-25T07:05:30,2026-05-25T08:00:00,24039073000155
@@ -2036,12 +2092,14 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 24098477000110-1-000464/2025,15306505900582025,90058,2025,Contratação de [ ] [ ] [ ] obras OU serviços [ ] de engenharia contínuos de manutenção preventiva e ,2026-05-25T07:11:51,2026-05-25T08:00:00,24098477000110
 24134488000108-1-000047/2026,15308005900102026,90010,2026,Registro de Preço para aquisição de MATERIAIS HIDRÁULICOS necessários à execução de manutenção da SI,2026-05-05T07:02:41,2026-05-05T08:00:00,24134488000108
 24134488000108-1-000048/2026,15308005900152026,90015,2026,"Contratação de serviços de coleta, transporte, segregação com caracterização analítica, tratamento e",2026-05-06T07:05:16,2026-05-06T08:00:00,24134488000108
+24134488000108-1-000059/2026,15308005900162026,90016,2026,"Contratação de empresa especializada na prestação de serviços de limpeza, asseio, conservação predia",2026-05-29T07:07:25,2026-07-03T08:00:00,24134488000108
 24365710000183-1-000103/2026,15310305900032026,90003,2026,Pregão nº.: 90003/2026 Aquisição de eletrodoméstico,2026-05-06T07:00:24,2026-05-06T08:00:00,24365710000183
 24365710000183-1-000110/2026,15310305900102026,90010,2026,Pregão Eletrônico SISRP Nº.: 90010/2026 - Serviços contínuos de controle de pragas,2026-05-13T07:01:22,2026-05-13T08:00:00,24365710000183
 24365710000183-1-000111/2026,15310305900082026,90008,2026,Pregão nº.: 90008/2026 Contratação de empresa para prestação de serviços de manutenção de Linha Viva,2026-05-14T07:00:48,2026-05-14T08:00:00,24365710000183
 24365710000183-1-000112/2026,15310305900122026,90012,2026,"Pregão Eletrônico SISRP nº.: 90012/2026 - Aquisição de gêneros alimentícios (frutas, verduras, horta",2026-05-18T07:02:01,2026-05-18T08:00:00,24365710000183
 24365710000183-1-000191/2024,15310305900632024,90063,2024,Pregão Eletrônico SISRP nº.: 90063/2024 - Contratação de serviços de manutenção preventiva e correti,2026-05-20T07:00:48,2026-05-20T08:00:00,24365710000183
 24365710000183-1-000221/2025,15310305900452025,90045,2025,Pregão Eletrônico SISRP Nº.: 90045/2025 - Aquisição de material laboratorial para atender demandas d,2026-05-25T07:00:40,2026-05-25T08:00:00,24365710000183
+24416174000106-1-000023/2026,15316505900022026,90002,2026,"Contratação de serviços contínuos de apoio administrativo, técnico e operacional, com regime de dedi",2026-05-05T07:01:59,2026-09-01T08:00:00,24416174000106
 24416174000106-1-000037/2026,15316505900032026,90003,2026,Contratação de serviços contínuos de limpeza e conservação nas dependências internas e externas da U,2026-05-28T07:17:57,2026-06-03T08:00:00,24416174000106
 24464109000148-1-000030/2026,15303705900032026,90003,2026,"Aquisição de material de copa, cozinha, limpeza e higienização para a universidade federal de alagoa",2026-05-13T07:07:56,2026-05-13T08:00:00,24464109000148
 24464109000148-1-000035/2026,15303705900042026,90004,2026,"Contratação de serviços contínuos especializados de coleta, transporte, tratamento por incineração e",2026-05-29T07:02:18,2026-05-29T08:00:00,24464109000148
@@ -2055,7 +2113,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 25053083000108-1-000029/2026,92616405900082026,90008,2026,Aquisição de Gás Liquefeito de Petróleo (GLP) e vasilhames visando atender as necessidades da Secret,2026-05-14T07:11:08,2026-05-14T08:00:00,25053083000108
 25053083000108-1-000036/2026,92616405900112026,90011,2026,"Aquisições de premiações destinados a atender os alunos, professores e servidores, que participarão ",2026-05-29T07:02:23,2026-05-29T08:00:00,25053083000108
 25053117000164-1-000083/2026,92595805900192026,90019,2026,Medicamentos anestésicos e analgésicos.,2026-05-04T07:08:02,2026-05-04T08:00:00,25053117000164
+25053117000164-1-000084/2026,92595805900432026,90043,2026,"PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA em câmaras refrigeradas, freezers e gelad",2026-05-04T07:08:06,2026-05-04T08:00:00,25053117000164
 25053117000164-1-000085/2026,92595805900462026,90046,2026,"Materiais hospitalares - grupo 7 – agulha, cateter e kit’s, 2025-2026.",2026-05-04T07:08:10,2026-05-04T08:00:00,25053117000164
+25053117000164-1-000086/2026,92595805900472026,90047,2026,"Materiais hospitalares – grupo 12 - curativos: soluções, pomadas, coberturas, pó, 2025-2026.",2026-05-04T07:08:16,2026-05-04T08:00:00,25053117000164
 25053117000164-1-000087/2026,92595805900492026,90049,2026,"Nutrições enterais em pó, suplementos, leites uht e fórmulas infantis - 2025-2026.",2026-05-04T07:08:20,2026-05-04T08:00:00,25053117000164
 25053117000164-1-000088/2026,92595805900502026,90050,2026,"Medicamentos anti-infecciosos, 2025-2026.",2026-05-04T07:08:22,2026-05-04T08:00:00,25053117000164
 25053117000164-1-000089/2026,92595805900512026,90051,2026,Medicamentos respiratórios e endócrinos.,2026-05-04T07:08:24,2026-05-04T08:00:00,25053117000164
@@ -2067,12 +2127,16 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 25053117000164-1-000101/2026,92595805900562026,90056,2026,"Materiais hospitalares – grupo 5 - dispositivos de infusao: equipos, seringas, transdutores, clamp e",2026-05-13T07:10:32,2026-06-19T08:00:00,25053117000164
 25053117000164-1-000104/2026,92595805900572026,90057,2026,"Órteses, próteses e materiais especiais – OPME",2026-05-22T07:27:57,2026-05-22T08:00:00,25053117000164
 25053117000164-1-000105/2026,92595805900582026,90058,2026,Equipamentos de Laboratório.,2026-05-22T07:28:05,2026-05-22T08:00:00,25053117000164
+25053117000164-1-000106/2026,92595805900592026,90059,2026,Insumos Laboratoriais (meios de cultura e reagentes).,2026-05-22T07:28:22,2026-05-22T08:00:00,25053117000164
 25053117000164-1-000108/2026,92595805900612026,90061,2026,"Aquisição de micropipetas, termômetros e afins destinados a atender as necessidades Hemorrede do Toc",2026-05-22T07:28:54,2026-05-22T08:00:00,25053117000164
+25053117000164-1-000110/2026,92595805900632026,90063,2026,Materiais de Consumo.,2026-05-22T07:29:34,2026-05-22T08:00:00,25053117000164
 25053125000100-1-000004/2026,92618105900042026,90004,2026,"Contratação de empresa especializada para o fornecimento de vasos ornamentais, plantas naturais (nat",2026-05-07T07:15:34,2026-05-08T08:30:00,25053125000100
 25053133000157-1-000037/2026,92540205900052026,90005,2026,Contratação de empresa especializada para a prestação de serviços continuados de manutenção preventi,2026-05-04T07:09:26,2026-05-04T08:00:00,25053133000157
 25053133000157-1-000041/2026,92540205900062026,90006,2026,"Aquisição de material Gêneros de Alimentação, Material de Copa e Cozinha e Material de Limpeza e Pro",2026-05-15T07:07:24,2026-05-15T08:00:00,25053133000157
+25053190000136-1-000156/2026,92581405900212026,90021,2026,"Contratação de empresa especializada na prestação de serviços continuados de gestão documental, para",2026-05-18T07:02:54,2026-05-18T08:00:00,25053190000136
 25062332000121-1-000001/2026,92929205900092026,90009,2026,Aquisição de gêneros alimentícios.,2026-05-21T07:10:09,2026-05-21T08:00:00,25062332000121
 25089137000195-1-000023/2026,92596205900162026,90016,2026,Contratação de empresa ou instituição especializada para capacitação de agricultores familiares e té,2026-05-11T07:04:50,2026-05-11T08:00:00,25089137000195
+25141524000123-1-000081/2026,92699505900292026,90029,2026,Aquisição de Gênero Alimentício (kit alimentício) destinados à produção e complementação da alimenta,2026-05-18T07:08:07,2026-05-18T08:00:00,25141524000123
 25141524000123-1-000082/2026,92699505900262026,90026,2026,"Aquisição de Fórmulas para nutrição oral e/ou enteral, destinados aos pacientes atendidos pelo Proto",2026-05-18T07:08:44,2026-05-18T08:00:00,25141524000123
 25141524000123-1-000086/2026,92699505900242026,90024,2026,"Aquisição de insumos laboratoriais, na modalidade PREGÃO ELETRÔNICO POR SISTEMA DE REGISTRO DE PREÇO",2026-05-28T07:02:22,2026-06-22T08:00:00,25141524000123
 25141524000123-1-000087/2026,92699505900402026,90040,2026,Aquisição de equipamentos e insumos para implementação do laboratório de diagnóstico molecular e sor,2026-05-29T07:03:48,2026-05-29T08:00:00,25141524000123
@@ -2185,9 +2249,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 28614865000167-1-000057/2026,98582905900172026,90017,2026,O objeto da presente licitação é a escolha da proposta mais vantajosa para futura e eventual contrat,2026-05-07T07:17:06,2026-05-07T08:00:00,28614865000167
 28614865000167-1-000058/2026,98582905900182026,90018,2026,"Serviço de contratação de empresa especializada para prestação de serviços de Buffet, com fornecimen",2026-05-07T07:17:11,2026-05-07T08:00:00,28614865000167
 28636579000100-1-000028/2026,92694605900112026,90011,2026,O objeto da presente licitação é o registro de preços para a contratação de empresa especializada em,2026-05-25T07:03:59,2026-05-25T09:00:00,28636579000100
+28636579000100-1-000030/2026,92694605900132026,90013,2026,O objeto da presente licitação é o registro de preços para a prestação de serviços de arbitragem esp,2026-05-28T07:27:00,2026-05-28T09:00:00,28636579000100
 28645794000160-1-000036/2026,98582105900382026,90038,2026,"Registro de Preços para futura e eventual contratação de empresa, para prestação de serviço de palco",2026-05-04T07:12:00,2026-05-04T08:00:00,28645794000160
 28645794000160-1-000037/2026,98582105900362026,90036,2026,Registro de Preços para futura e eventual aquisição de medicamentos integrantes da Farmácia Básica d,2026-05-05T07:01:22,2026-05-05T09:00:00,28645794000160
 28645794000160-1-000038/2026,98582105900372026,90037,2026,Registro de Preços para futura e eventual aquisição de medicamentos integrantes da Relação Municipal,2026-05-05T07:01:26,2026-05-05T09:00:00,28645794000160
+28645794000160-1-000039/2026,98582105900352026,90035,2026,Registro de Preços para futura e eventual aquisição de lousas digitais interativas móveis de 75 pole,2026-05-05T07:01:32,2026-05-26T08:00:00,28645794000160
 28645794000160-1-000040/2026,98582105900392026,90039,2026,Registro de Preços para futura e eventual aquisição de material de consumo para o setor de enfermage,2026-05-06T07:17:39,2026-05-06T08:00:00,28645794000160
 28645794000160-1-000041/2026,98582105900402026,90040,2026,"Registro de preços para futura e eventual aquisição de materiais de limpeza e higiene, classificados",2026-05-25T07:02:46,2026-05-25T08:00:00,28645794000160
 28645794000160-1-000042/2026,98582105900412026,90041,2026,Contratação de empresa especializada para a prestação de serviços médico-veterinários de castração d,2026-05-27T07:22:50,2026-05-27T08:00:00,28645794000160
@@ -2218,11 +2284,14 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 29115474000160-1-000284/2026,98584705900222026,90022,2026,Contratação de empresa especializada em organização e realização de competição de rodeio na categori,2026-05-07T07:03:10,2026-05-07T08:00:00,29115474000160
 29115474000160-1-000286/2026,98584705900232026,90023,2026,Contratação de empresa especializada na prestação dos serviços de Buffet para realização de Coffee B,2026-05-08T07:18:36,2026-05-08T08:00:00,29115474000160
 29115474000160-1-000287/2026,98584705900242026,90024,2026,"Aquisição de materiais e contratação de serviços diversos para a 2ª Corrida de Rua do Agosto Lilás, ",2026-05-13T07:11:07,2026-05-13T09:00:00,29115474000160
+29115474000160-1-000292/2026,98584705900252026,90025,2026,"Aquisição de sementes de milho e feijão, para atender às necessidades da Secretaria Municipal de Agr",2026-05-18T07:11:26,2026-05-18T09:00:00,29115474000160
 29115474000160-1-000295/2026,98584705900262026,90026,2026,"Aquisição de monitores e computadores portáteis (notebooks) de uso corporativo, com licença do Siste",2026-05-19T07:15:31,2026-05-19T09:00:00,29115474000160
 29115474000160-1-000305/2026,98584705900272026,90027,2026,Contratação de empresa especializada em serviços de produção e organização de competição de cavalos ,2026-05-22T07:10:42,2026-05-22T08:00:00,29115474000160
 29115474000160-1-000307/2026,98584705900282026,90028,2026,"Contratação de empresa especializada para aquisição de brita corrida, pedra de mão, brita 01, pó de ",2026-05-22T07:42:29,2026-05-22T08:00:00,29115474000160
+29115474000160-1-000309/2026,98584705900292026,90029,2026,Contratação de empresa especializada para fornecimento de fardamento e acessórios para os Guardas Mu,2026-05-27T07:04:46,2026-05-27T08:00:00,29115474000160
 29131075000193-1-000211/2026,98585305900192026,90019,2026,Contratação de serviço especializado de avaliação psicológica (exame psicotécnico) e emissão de laud,2026-05-15T07:08:53,2026-05-15T08:00:00,29131075000193
 29131075000193-1-000234/2026,98585305900202026,90020,2026,Contratação de Empresa especializada para a Confecção sob demanda e fornecimento de Uniformes (calça,2026-05-28T07:14:27,2026-05-28T08:00:00,29131075000193
+29131075000193-1-000390/2025,98585305900262025,90026,2025,Contratação de Serviços de Vigilância Desarmada Patrimonial com regime de dedicação exclusiva de mão,2026-05-12T07:07:48,2026-05-12T08:00:00,29131075000193
 29131075000193-1-000391/2025,98585305900462025,90046,2025,Aquisição de Geladeira para armazenamento de insulinas para atender as necessidades da Secretaria de,2026-05-15T07:11:05,2026-05-15T08:00:00,29131075000193
 29131075000193-1-000392/2025,98585305900592025,90059,2025,"Aquisição de Cardiotocógrafo, para atender as necessidades, da Secretaria de Saúde.",2026-05-20T07:05:37,2026-05-20T08:00:00,29131075000193
 29138328000150-1-000037/2026,98583305900122026,90012,2026,"REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA ORGANIZAÇÃO, PLANE",2026-05-04T07:06:46,2026-05-04T08:00:00,29138328000150
@@ -2285,6 +2354,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 32356680000177-1-000042/2026,92734205900052026,90005,2026,Registro de Preço para Aquisição de Insumos para a Execução de Formas e Isolamento de Obras a fim de,2026-05-06T07:18:08,2026-05-06T08:00:00,32356680000177
 32356680000177-1-000043/2026,92734205900102026,90010,2026,Aquisição de bebedouros,2026-05-13T07:09:35,2026-05-13T08:00:00,32356680000177
 32356680000177-1-000044/2026,92734205900032026,90003,2026,Registro de Preços para Aquisição de Pedras de Enrocamento destinadas a execução de enrocamentos hid,2026-05-22T07:27:55,2026-05-22T08:00:00,32356680000177
+32356680000177-1-000046/2026,92734205900142026,90014,2026,Registro de Preços para Aquisição de Saibro a fim de atender as necessidades da Autarquia de Serviço,2026-05-27T07:01:32,2026-05-27T08:00:00,32356680000177
 32412819000152-1-000033/2026,92693805900062026,90006,2026,Registro de Preços para futura e eventual Aquisição de Material de Limpeza e higiene para atender às,2026-05-06T07:11:24,2026-05-15T08:00:00,32412819000152
 32479123000143-1-000039/2026,15305005920022026,92002,2026,"Formação de Registro de Preços para aquisição de materiais estocáveis de limpeza e higienização, pro",2026-05-29T07:13:31,2026-05-29T08:00:00,32479123000143
 32504664000184-1-000019/2026,92782805900142026,90014,2026,"Contratação de serviços de telefonia móvel pessoal (móvel- móvel, móvel-fixo e dados), nas modalidad",2026-05-22T07:27:33,2026-05-22T08:00:00,32504664000184
@@ -2292,9 +2362,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 32556060000181-1-000018/2026,92501605900112026,90011,2026,"Aquisição de suplementos, fórmulas infantis para alergia alimentar e alimentos para fins especiais, ",2026-05-15T07:15:10,2026-05-19T08:00:00,32556060000181
 32556060000181-1-000020/2026,92501605900122026,90012,2026,Aquisição de REAGENTES PARA ANÁLISES DA QUALIDADE MICROBIOLÓGICA E FISICO QUÍMICA DA ÁGUA PARA CONSU,2026-05-28T07:15:41,2026-05-28T08:00:00,32556060000181
 32634420000116-1-000021/2026,92547105900032026,90003,2026,"Constitui objeto desta Licitação selecionar as melhores Propostas para Registro de Preços, visando a",2026-05-05T07:09:29,2026-05-05T08:00:00,32634420000116
+32634420000116-1-000024/2026,92547105900042026,90004,2026,"Selecionar as melhores propostas para REGISTRO DE PREÇOS, visando a Contratação de Empresa para aqui",2026-05-20T07:25:50,2026-05-21T08:00:00,32634420000116
 32690668000102-1-000004/2026,92757005900292026,90029,2026,Aquisição de veículo automotor do tipo Quadriciclo.,2026-05-21T07:08:08,2026-05-21T08:00:00,32690668000102
 32696567000130-1-000013/2026,92776005900012026,90001,2026,"Contratação de empresa especializada para a execução de serviços comuns de engenharia, destinados à ",2026-05-06T07:17:02,2026-05-06T08:00:00,32696567000130
 32696567000130-1-000014/2026,92776005900022026,90002,2026,"Contratação de empresa especializada para fornecimento de alimentação (coffee break) sob demanda, vi",2026-05-08T07:06:29,2026-05-12T08:00:00,32696567000130
+32855236000104-1-000002/2026,92749905900162026,90016,2026,Aquisição de 01 (um) equipamento portátil de espectroscopia no infravermelho por transformada de Fou,2026-05-29T07:01:08,2026-05-29T08:00:00,32855236000104
 33540014000157-1-000002/2026,92597405901742026,90174,2026,Caminhão cabine dupla,2026-05-18T07:00:48,2026-05-18T08:00:00,33540014000157
 33540014000157-1-000004/2026,92597405901772026,90177,2026,Aquisição de equipamento GUINCHO HIDRÁULICO para acoplar em caminhão,2026-05-22T07:01:14,2026-06-12T08:00:00,33540014000157
 33665647000191-1-000053/2026,92517505900042026,90004,2026,Serviço especializado de Tecnologia da Informação para realização de eleições eletrônicas via intern,2026-05-05T07:14:34,2026-05-05T08:00:00,33665647000191
@@ -2366,6 +2438,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 33781055000135-1-000753/2026,25444505901032026,90103,2026,"Aquisição de itens de marcas, Bethyl, Nordic, Cefar e outros.",2026-05-29T07:03:40,2026-05-29T09:00:00,33781055000135
 33787094000140-1-000142/2026,11462005900032026,90003,2026,"Locação de veículos para atender ao IBGE/MS, órgão gerenciador, e órgãos participantes.",2026-05-07T07:09:48,2026-05-07T09:00:00,33787094000140
 33787094000140-1-000147/2026,11462005900022026,90002,2026,"Registro de preços para aquisição de pneus automotivos para o IBGE, nos termos estabelecidos no Term",2026-05-11T07:02:59,2026-05-11T09:00:00,33787094000140
+33787094000140-1-000161/2026,11461405900012026,90001,2026,Contratação serviços de engenharia sob demanda de manutenção preventiva e corretiva de 02 (dois) ele,2026-05-22T07:14:27,2026-05-22T08:00:00,33787094000140
 33820785000106-1-000004/2026,46296505900042026,90004,2026,Aquisição de equipamento permanente de informática (NOTEBOOK),2026-05-08T07:13:40,2026-06-19T08:00:00,33820785000106
 33874330000165-1-000013/2026,92661405900052026,90005,2026,O presente Pregão Eletrônico tem por objeto o Registro de Preços para eventual contratação de empres,2026-05-27T07:03:10,2026-05-27T08:00:00,33874330000165
 33892175000100-1-000029/2026,11360105900562026,90056,2026,Aquisição de biblioteca de fitas ( baseada em tecnologia LTO-9 e aquisição de fitas Tape Library) (c,2026-05-12T07:13:34,2026-05-20T08:00:00,33892175000100
@@ -2450,6 +2523,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 42498733000148-1-000950/2026,98600105903102026,90310,2026,Contratação de serviços de LOCAÇÃO DE MINI VARREDEIRAS ELÉTRICAS,2026-05-15T07:06:42,2026-05-15T09:00:00,42498733000148
 42498733000148-1-000951/2026,98600105903112026,90311,2026,Contratação de Serviços de LOCAÇÃO DE TRICICLOS DE CARGA ELÉTRICOS.,2026-05-15T07:09:43,2026-05-28T09:00:00,42498733000148
 42498733000148-1-000953/2026,98600105903172026,90317,2026,Contratação de empresa especializada para prestação de serviços de engenharia destinados à manutençã,2026-05-15T07:14:34,2026-05-15T09:00:00,42498733000148
+42498733000148-1-000971/2026,98600105903182026,90318,2026,Aquisição de TELA GALVANIZADA FIO 12,2026-05-18T07:08:17,2026-05-18T09:00:00,42498733000148
 42498733000148-1-000983/2026,98600105903222026,90322,2026,Aquisição de TOALHA DE PAPEL EM BOBINA DE 200 METROS COM FORNECIMENTOS DE DISPENSER EM COMODATO,2026-05-19T07:07:50,2026-05-19T09:00:00,42498733000148
 42498733000148-1-000998/2026,98600105903282026,90328,2026,Aquisição de DESINFETANTE DE USO HOSPITALAR COM AÇÃO DETERGENTE,2026-05-20T07:07:32,2026-05-20T09:00:00,42498733000148
 42498733000148-1-001001/2026,98600105903252026,90325,2026,"Aquisição de tintas de demarcação emulsionada em água, 100% acrílica, destinada à demarcação viária ",2026-05-20T07:15:39,2026-05-20T08:00:00,42498733000148
@@ -2484,6 +2558,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 44477909000100-1-000430/2026,98668105900502026,90050,2026,Contratação de empresa especializada para execução de serviço de engenharia visando o FORNECIMENTO D,2026-05-14T07:14:41,2026-05-14T08:00:00,44477909000100
 44477909000100-1-000435/2026,98668105900482026,90048,2026,"Registro de Preços, pelo prazo de 12 meses, visando eventual prestação de serviços para confecção e ",2026-05-15T07:14:36,2026-05-15T08:00:00,44477909000100
 44477909000100-1-000443/2026,98668105900442026,90044,2026,"Registro de Preços, pelo prazo de 12 meses, visando a eventual aquisição de vidros devidamente coloc",2026-05-18T07:12:30,2026-05-18T08:00:00,44477909000100
+44477909000100-1-000444/2026,98668105900552026,90055,2026,Contratação de empresa visando o fornecimento de material e mão de obra para recapeamento asfáltico ,2026-05-18T07:13:20,2026-05-18T08:00:00,44477909000100
 44477909000100-1-000445/2026,98668105900542026,90054,2026,"Contratação de empresa para prestação de serviços de radiografia panorâmica digital, destinados à Se",2026-05-18T07:14:36,2026-05-18T08:00:00,44477909000100
 44477909000100-1-000454/2026,98668105900512026,90051,2026,"Registro de Preços, pelo prazo de 12 meses, visando eventual aquisição de Utensílios Domésticos, des",2026-05-19T07:07:41,2026-05-19T08:00:00,44477909000100
 44477909000100-1-000474/2026,98668105900532026,90053,2026,"Registro de Preços, pelo prazo de 12 meses, visando a eventual aquisição de Braços de Iluminação Púb",2026-05-21T07:02:13,2026-05-21T08:00:00,44477909000100
@@ -2517,7 +2592,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 44959021000104-1-000192/2026,98647505900412026,90041,2026,Registro de Preços de produtos manipulados para contratação por Ata de Registro de Preços a fim de a,2026-05-25T07:00:45,2026-05-25T08:00:00,44959021000104
 44959021000104-1-000193/2026,98647505900432026,90043,2026,Contratação de empresa especializada em locação de compressores de ar comprimido odontológicos com f,2026-05-25T07:00:50,2026-05-25T08:00:00,44959021000104
 44959021000104-1-000198/2026,98647505900462026,90046,2026,"Contratação de empresa especializada para prestação de serviços de licenciamento de uso de software,",2026-05-26T07:01:16,2026-05-26T08:00:00,44959021000104
+44959021000104-1-000199/2026,98647505900422026,90042,2026,Registro de preços de materiais médico-hospitalares - Grupo 2/2026 para contratação por ata de regis,2026-05-27T07:00:19,2026-05-27T08:00:00,44959021000104
 44959021000104-1-000200/2026,98647505900442026,90044,2026,"Aquisição de 01 (uma) motoniveladora de porte médio, nova, zero hora de uso, destinada a Secretaria ",2026-05-27T07:00:21,2026-05-27T08:00:00,44959021000104
+44959021000104-1-000204/2026,98647505900472026,90047,2026,"Aquisição e instalação de playgrounds inclusivos e sustentáveis, destinados às unidades escolares da",2026-05-29T07:00:29,2026-05-29T08:00:00,44959021000104
 44959021000104-1-000205/2026,98647505900482026,90048,2026,Registro de preços de medicamentos Bloco 4_26 – psicotrópicos para atendimento da Assistência Farmac,2026-05-29T07:00:58,2026-05-29T08:00:00,44959021000104
 45113669000128-1-000010/2026,93047605900042026,90004,2026,Aquisição de Equipamentos para implementação do Sistema de Votação Eletrônica na Câmara Municipal de,2026-05-07T07:15:21,2026-05-07T09:00:00,45113669000128
 45113669000128-1-000012/2026,93047605900052026,90005,2026,"Contratação, por meio de Pregão, de empresa especializada na prestação de serviços continuados de co",2026-05-29T07:19:13,2026-05-29T09:00:00,45113669000128
@@ -2626,6 +2703,8 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46137410000180-1-000253/2026,98621905932552026,93255,2026,Aquisição de equipamentos e suprimentos de informática da categoria de materiais de consumo para ate,2026-05-15T07:11:57,2026-05-18T08:00:00,46137410000180
 46137410000180-1-000254/2026,98621905980972026,98097,2026,"Contratação de empresa especializada para administrar, coordenar, supervisionar os passeios dos tren",2026-05-15T07:15:53,2026-05-18T08:00:00,46137410000180
 46137410000180-1-000255/2026,98621905931752026,93175,2026,"Aquisição de insumos para atendimento de mandado judicial, devidamente especificados no anexo I do e",2026-05-15T07:17:48,2026-05-19T08:00:00,46137410000180
+46137410000180-1-000264/2026,98621905981472026,98147,2026,"Aquisição de diversos materiais de limpeza, sendo: 5.588 (cinco mil, quinhentas e oitenta e oito) un",2026-05-18T07:03:58,2026-05-19T08:00:00,46137410000180
+46137410000180-1-000265/2026,98621905981692026,98169,2026,Contratação de empresa especializada em cursos de capacitação em segurança do trabalho para atender ,2026-05-18T07:12:58,2026-05-19T08:00:00,46137410000180
 46137410000180-1-000266/2026,98621905981602026,98160,2026,Contratação de empresa especializada para locação de brinquedos infláveis e barracas com máquina pip,2026-05-18T07:14:26,2026-05-19T08:00:00,46137410000180
 46137410000180-1-000267/2026,98621905931942026,93194,2026,"Aquisição de insumos hospitalares para abastecimento das unidades da Secretaria Municipal de Saúde, ",2026-05-18T07:15:18,2026-05-20T08:00:00,46137410000180
 46137410000180-1-000274/2026,98621905981572026,98157,2026,"Aquisição de fogão cooktop de indução 4 bocas, fogão cooktop de indução 02 bocas, chaleira elétrica,",2026-05-20T07:09:00,2026-05-22T08:00:00,46137410000180
@@ -2634,6 +2713,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46137410000180-1-000289/2026,98621905981932026,98193,2026,"Aquisição de diversos tipos de ração animal, destinada ao Zoológico Municipal de Bauru, pelo Sistema",2026-05-25T07:09:37,2026-05-26T08:00:00,46137410000180
 46137410000180-1-000298/2026,98621905932632026,93263,2026,"Aquisição de medicamentos para atendimento a mandados judiciais, devidamente especificados no anexo ",2026-05-27T07:16:33,2026-05-28T08:00:00,46137410000180
 46137410000180-1-000299/2026,98621905932162026,93216,2026,"Aquisição de insumos odontológicos, devidamente especificados no anexo I do edital, através do siste",2026-05-27T07:16:56,2026-05-28T08:00:00,46137410000180
+46137410000180-1-000309/2026,98621905981172026,98117,2026,"Contratação de empresa especializada em fornecimento de Sistema para a Gestão Tributária, abrangendo",2026-05-29T07:02:21,2026-06-01T08:00:00,46137410000180
 46137410000180-1-000310/2026,98621905932302026,93230,2026,"Aquisição de insumos hospitalares, devidamente especificados no anexo i do edital, através do sistem",2026-05-29T07:05:00,2026-06-01T08:00:00,46137410000180
 46137410000180-1-000311/2026,98621905932342026,93234,2026,"Aquisição de gerador de energia a gasolina, devidamente especificados no anexo i do edital, através ",2026-05-29T07:07:53,2026-05-29T08:00:00,46137410000180
 46137410000180-1-000312/2026,98621905931802026,93180,2026,"Aquisição de câmara de conservação de vacinas, para atender as demandas da secretaria municipal de s",2026-05-29T07:17:24,2026-06-01T08:00:00,46137410000180
@@ -2651,6 +2731,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46139952000191-1-000081/2026,93009805930452026,93045,2026,"Aquisição de Anéis de borracha de diversos diâmetros, conforme condições, quantidades e exigências e",2026-05-20T07:02:05,2026-05-20T08:00:00,46139952000191
 46139952000191-1-000083/2026,93009805930462026,93046,2026,Contratação de serviços de manutenção corretiva de conjunto motobomba submersa para poços tubulares ,2026-05-21T07:15:06,2026-05-21T08:00:00,46139952000191
 46139952000191-1-000084/2026,93009805930472026,93047,2026,"Aquisição de tijolo cerâmico comum e tijolo baiano com 08 (oito) furos, conforme condições, quantida",2026-05-22T07:06:32,2026-05-22T08:00:00,46139952000191
+46139952000191-1-000085/2026,93009805930482026,93048,2026,"Aquisição de tubos de PVC ou PVC-O, modelo Defofo, com diâmetros nominais diversos, conforme condiçõ",2026-05-26T07:03:53,2026-05-26T08:00:00,46139952000191
 46139952000191-1-000086/2026,93009805930492026,93049,2026,"Aquisição de conexões e válvulas para adutoras DN 250 e DN 400, conforme condições, quantidades e ex",2026-05-27T07:01:44,2026-07-07T08:00:00,46139952000191
 46139952000191-1-000088/2026,93009805930502026,93050,2026,"Aquisição de contêineres marítimos one way (dry), conforme condições, quantidades e exigências estab",2026-05-28T07:18:15,2026-05-28T08:00:00,46139952000191
 46139952000191-1-000089/2026,93009805930512026,93051,2026,"Aquisição de conjunto de motobomba centrífuga, conforme condições, quantidades e exigências estabele",2026-05-29T07:01:56,2026-06-03T08:00:00,46139952000191
@@ -2923,6 +3004,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46374500000194-1-003665/2026,09012705901492026,90149,2026,"Aquisição de Insumos, em atendimento às demandas judiciais, de pacientes da região do DRS.XV.",2026-05-15T07:16:36,2026-05-15T08:00:00,46374500000194
 46374500000194-1-003667/2026,09016305900662026,90066,2026,Aquisição de óculos para fototerapia,2026-05-15T07:16:52,2026-05-15T08:00:00,46374500000194
 46374500000194-1-003668/2026,09012705901502026,90150,2026,"Aquisição de Insumos, em atendimento às demandas judiciais, de pacientes da região do DRS.XV.",2026-05-15T07:16:59,2026-05-15T08:00:00,46374500000194
+46374500000194-1-003672/2026,09015405900482026,90048,2026,"Contratação de empresa especializada em prestação de serviços de coleta, transporte e destinação fin",2026-05-15T07:18:04,2026-05-18T08:00:00,46374500000194
 46374500000194-1-003673/2026,09018705900152026,90015,2026,"Aquisição do material de enfermagem – bicarbonato de sódio pó extra fino, composto protetor, curativ",2026-05-15T07:18:13,2026-05-15T08:00:00,46374500000194
 46374500000194-1-003684/2026,09016305900682026,90068,2026,Aquisição de Telefones,2026-05-18T07:03:28,2026-05-19T08:00:00,46374500000194
 46374500000194-1-003686/2026,09016305900672026,90067,2026,Aquisição de Materiais para Unitarização,2026-05-18T07:04:52,2026-05-19T08:00:00,46374500000194
@@ -2934,6 +3016,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46374500000194-1-003694/2026,09012705901472026,90147,2026,"Aquisição de Insumos - Suplementos Alimentares, em atendimento às demandas judiciais, de pacientes d",2026-05-18T07:06:52,2026-05-18T08:00:00,46374500000194
 46374500000194-1-003695/2026,09011005900352026,90035,2026,Aquisição de medicamentos (ácido valpróico e outros),2026-05-18T07:07:02,2026-05-18T08:00:00,46374500000194
 46374500000194-1-003698/2026,09011005900362026,90036,2026,Aquisição de medicamentos (dexametasona e outros),2026-05-18T07:07:51,2026-05-18T08:00:00,46374500000194
+46374500000194-1-003700/2026,09017105900542026,90054,2026,"Contratação de empresa para serviço gerenciamento, emissão e fornecimento de vale transporte para se",2026-05-18T07:08:19,2026-05-18T08:00:00,46374500000194
 46374500000194-1-003702/2026,09017105900552026,90055,2026,Aquisição de Material de Farmácia - Bobina para Seladora e Outros,2026-05-18T07:08:35,2026-05-18T08:00:00,46374500000194
 46374500000194-1-003709/2026,09011005900372026,90037,2026,Aquisição de medicamentos (ácido acetilsalicilico e outros),2026-05-18T07:09:39,2026-05-18T08:00:00,46374500000194
 46374500000194-1-003710/2026,09018305901412026,90141,2026,Aquisição de Dreno de Torax e Outros,2026-05-18T07:09:42,2026-05-18T08:00:00,46374500000194
@@ -2951,9 +3034,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46374500000194-1-003734/2026,09013205900432026,90043,2026,"Aquisição de medicamento(s) sem marca específica, não contemplados em ata de registro de preços, em ",2026-05-19T07:00:47,2026-05-19T08:00:00,46374500000194
 46374500000194-1-003736/2026,09013205900442026,90044,2026,"Aquisição de água mineral natural potável e não gasosa, com entrega parcelada, em garrafões retornáv",2026-05-19T07:00:57,2026-05-19T08:00:00,46374500000194
 46374500000194-1-003745/2026,09020105902612026,90261,2026,Aquisição de Medicamento Importado para o atendimento de Demandas Judiciais,2026-05-19T07:05:03,2026-05-19T08:00:00,46374500000194
+46374500000194-1-003746/2026,09017205900872026,90087,2026,Kit transdutor de pressão,2026-05-19T07:06:30,2026-05-19T08:00:00,46374500000194
 46374500000194-1-003747/2026,09016305900702026,90070,2026,"Aquisição de solução para diálise peritoneal, cloreto de potássio e outros",2026-05-19T07:07:00,2026-05-20T08:00:00,46374500000194
 46374500000194-1-003748/2026,09016505900492026,90049,2026,Aquisição de dispenser,2026-05-19T07:07:52,2026-05-20T08:00:00,46374500000194
 46374500000194-1-003749/2026,09016305900692026,90069,2026,"Aquisição de Benzilpenicilina, Flunazenil, Amiodorona e outros",2026-05-19T07:08:15,2026-05-20T08:00:00,46374500000194
+46374500000194-1-003751/2026,09016605900622026,90062,2026,Prestação de Serviços de Nutrição e Alimentação Hospitalar e Servidores,2026-05-19T07:08:59,2026-09-22T08:00:00,46374500000194
+46374500000194-1-003752/2026,09012705901552026,90155,2026,Contratação de Empresa para Prestação de Serviços Terceirizado de Gerenciamento / assistência de Saú,2026-05-19T07:09:26,2026-05-19T09:00:00,46374500000194
 46374500000194-1-003756/2026,09017505900212026,90021,2026,Aquisição de detergente enzimático,2026-05-19T07:11:24,2026-05-19T08:00:00,46374500000194
 46374500000194-1-003757/2026,09017505900202026,90020,2026,"Aquisição de Material Permanente - Carro de Transporte Manual, Tipo Condomínio",2026-05-19T07:11:46,2026-05-19T08:00:00,46374500000194
 46374500000194-1-003758/2026,09018305901532026,90153,2026,Aq. de Curativo não Adesivo 10x10cm e Outros - Parcelado por 06 Meses (1º Semestre),2026-05-19T07:13:22,2026-05-19T08:00:00,46374500000194
@@ -3041,6 +3127,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46374500000194-1-003957/2026,09018305901482026,90148,2026,Aquisição de Frascos para Hemocultura com Concessão Gratuita de Equipamento (comodato) - Entrega Par,2026-05-25T07:01:04,2026-05-25T08:00:00,46374500000194
 46374500000194-1-003958/2026,09015405900382026,90038,2026,Aquisição de material técnico hospitalar - sonda Foley,2026-05-25T07:01:10,2026-05-26T08:00:00,46374500000194
 46374500000194-1-003959/2026,09015405900392026,90039,2026,"Aquisição de mobiliário técnico hospitalar (poltronas, cadeira)",2026-05-25T07:01:15,2026-05-26T08:00:00,46374500000194
+46374500000194-1-003961/2026,09015405900412026,90041,2026,"Aquisição de material de técnico hospitalar (embalagem descartável, cateter para infusão, seringa de",2026-05-25T07:01:42,2026-05-26T08:00:00,46374500000194
 46374500000194-1-003962/2026,09110105900082026,90008,2026,Aquisição de Padrões de Referência,2026-05-25T07:02:38,2026-05-25T08:00:00,46374500000194
 46374500000194-1-003963/2026,09015405900472026,90047,2026,Confecção de enxoval (camisolas/lençol),2026-05-25T07:03:06,2026-05-25T08:00:00,46374500000194
 46374500000194-1-003965/2026,09018105902442026,90244,2026,Aquisição de Fralda infantil grande,2026-05-25T07:04:06,2026-05-25T08:00:00,46374500000194
@@ -3086,10 +3173,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46374500000194-1-004038/2026,09020105901952026,90195,2026,Registro de preço para aquisição de medicamentos - PERP 195/2026,2026-05-26T07:13:15,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004039/2026,09019005900062026,90006,2026,Aquisição de gêneros alimentícios (sucos e biscoitos),2026-05-26T07:13:24,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004040/2026,09016305900742026,90074,2026,Aquisição de Válvula Reguladora de Pressão Oxigênio,2026-05-26T07:13:38,2026-05-27T08:00:00,46374500000194
+46374500000194-1-004041/2026,09017705900302026,90030,2026,"Aquisição Reagente biológico-Anticorpo, antígeno, antissoro e soro",2026-05-26T07:13:51,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004042/2026,09016605900782026,90078,2026,Aquisição de Medicamentos,2026-05-26T07:13:57,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004043/2026,09016605900772026,90077,2026,Aquisição de Campo e Avental Cirúrgico,2026-05-26T07:14:26,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004044/2026,09014605900432026,90043,2026,Aquisição de Material Permanente (Ar Condicionado 48.000 btus) com Instalação,2026-05-26T07:15:51,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004045/2026,09012705901632026,90163,2026,Contratação de Empresa para Prestação de Serviços Serviços Terceirizado de Gerenciamento / assistênc,2026-05-26T07:17:43,2026-05-26T09:00:00,46374500000194
+46374500000194-1-004046/2026,09017705900352026,90035,2026,Aquisição Permanente - Colorímetro,2026-05-26T07:17:46,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004047/2026,09018105902422026,90242,2026,"Aquisição de algodao em rolete, tira de lixa aco, papel de ecg e agulha de sutura g 312 - 9",2026-05-26T07:17:59,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004048/2026,09110105900062026,90006,2026,"Aquisição de meios de cultura, reagentes e materiais para o laboratório de controle de qualidade mic",2026-05-26T07:18:53,2026-05-26T08:00:00,46374500000194
 46374500000194-1-004049/2026,09017705900342026,90034,2026,Aquisição de reagente químico-Sal e reagente / Específico-Cromatografia/Espectrometria,2026-05-26T07:20:04,2026-05-26T08:00:00,46374500000194
@@ -3328,6 +3417,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46377800000127-1-001940/2026,18037305900082026,90008,2026,Manutenção de 1º escalão na sede do Pelotão PM da 5ª Companhia do 2º Batalhão de Polícia Militar do ,2026-05-18T07:09:10,2026-05-18T08:00:00,46377800000127
 46377800000127-1-001941/2026,18039005900132026,90013,2026,Aquisição gêneros alimentícios para o CBI-1,2026-05-18T07:12:16,2026-05-18T08:00:00,46377800000127
 46377800000127-1-001942/2026,18016005900662026,90066,2026,Equipamentos táticos operacionais,2026-05-18T07:12:50,2026-05-18T08:00:00,46377800000127
+46377800000127-1-001943/2026,18020505900072026,90007,2026,Exaustor de Fumaça e Descensor para Salvamento,2026-05-18T07:13:22,2026-05-18T08:00:00,46377800000127
 46377800000127-1-001944/2026,18035205900182026,90018,2026,"Serviço de manutenção predial, pintura da sede da 1ª Cia PM do 25ºBPM/I",2026-05-18T07:14:48,2026-05-28T08:00:00,46377800000127
 46377800000127-1-001945/2026,18017605910052026,91005,2026,"Contratação de empresa especializada para a prestação de serviços não continuados, em grupo único, n",2026-05-18T07:15:12,2026-05-18T08:00:00,46377800000127
 46377800000127-1-001956/2026,18020705900012026,90001,2026,Instalação de placa cimentícia e pintura com fornecimento de mão de obra especializada e materiais.,2026-05-19T07:07:08,2026-05-19T08:00:00,46377800000127
@@ -3408,6 +3498,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46377800000127-1-002091/2026,18022305900182026,90018,2026,"Contratação o de empresa especializada na prestação de serviços de limpeza, asseio e conservação pre",2026-05-26T07:25:11,2026-05-26T08:00:00,46377800000127
 46377800000127-1-002103/2026,18036305901082026,90108,2026,"Contratação de serviço de manutenção das coberturas da motomec e academia, pintura do muro do CPA/M-",2026-05-27T07:00:39,2026-05-27T08:00:00,46377800000127
 46377800000127-1-002104/2026,18036205900322026,90032,2026,O objeto da presente licitação é “Contratação de serviços especializados em outsourcing de impressão,2026-05-27T07:01:25,2026-05-27T08:00:00,46377800000127
+46377800000127-1-002105/2026,18015305900102026,90010,2026,Aquisição de televisores para monitoramento,2026-05-27T07:03:59,2026-05-27T08:00:00,46377800000127
 46377800000127-1-002106/2026,18019505910032026,91003,2026,"Contratação de empresa do ramo da construção civil, com fornecimento total de mão de obra e materiai",2026-05-27T07:05:46,2026-05-28T08:00:00,46377800000127
 46377800000127-1-002107/2026,18018805900482026,90048,2026,Recuperação e pintura das fachadas do 4º BAEP,2026-05-27T07:07:33,2026-05-27T09:00:00,46377800000127
 46377800000127-1-002108/2026,18019905900172026,90017,2026,Constituição de Sistema de Registro de Preços para a eventual contratação de serviço de exame toxico,2026-05-27T07:08:35,2026-05-27T08:00:00,46377800000127
@@ -3489,6 +3580,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46392114001288-1-000017/2026,92520305900022026,90002,2026,Aquisição de Material de Consumo diversos para o Recreio nas Férias Julho 2026,2026-05-18T07:05:14,2026-05-18T08:00:00,46392114001288
 46392155000111-1-000015/2026,92501805900042026,90004,2026,Registro de Preços para contratação de empresa especializada para prestação de serviço de agenciamen,2026-05-05T07:17:22,2026-05-05T08:00:00,46392155000111
 46392171000104-1-000048/2026,92505805900032026,90003,2026,"Contratação de empresa especializada para fornecimento, instalação, configuração, locação, manutençã",2026-05-13T07:06:54,2026-06-18T09:00:00,46392171000104
+46410775000136-1-000426/2026,98684305910112026,91011,2026,"Contratação(ões) de pessoa(s) jurídica(s) para o fornecimento parcelado de Gêneros Alimentícios, des",2026-05-07T07:10:51,2026-12-02T08:00:00,46410775000136
 46410775000136-1-000474/2026,98684305900162026,90016,2026,"Contratação de pessoa(s) jurídica(s) para a prestação de serviços de locação, instalação, operação, ",2026-05-21T07:10:22,2026-05-21T08:00:00,46410775000136
 46410775000136-1-000498/2026,98684305900152026,90015,2026,"Contratação(ões) de pessoa(s) jurídica(s) para o fornecimento parcelado de materiais para limpeza, h",2026-05-27T07:15:55,2026-06-03T08:00:00,46410775000136
 46523056000121-1-000064/2026,98715105900292026,90029,2026,Aquisição de equipamentos para movimentação e armazenamento de materiais no almoxarifado da SME.,2026-05-18T07:05:16,2026-05-18T08:00:00,46523056000121
@@ -3559,7 +3651,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46854998000192-1-000302/2026,92510205901642026,90164,2026,Aquisição de Medicamentos Diversos,2026-05-22T07:16:40,2026-05-22T08:00:00,46854998000192
 46854998000192-1-000303/2026,92510205901652026,90165,2026,Registro de preços para futura e eventual (aquisição de SOLUÇÃO DESINFETANTE DE ALTO NÍVEL A BASE DE,2026-05-22T07:17:43,2026-07-28T08:00:00,46854998000192
 46854998000192-1-000309/2026,92510205901662026,90166,2026,Registro de preços para futura e eventual (aquisição de GAZE ESTÉRIL COM FIO RADIOPACO PARA LAPAROSC,2026-05-26T07:03:13,2026-05-26T08:00:00,46854998000192
+46854998000192-1-000310/2026,92510205901672026,90167,2026,Registro de preços para futura e eventual (aquisição de TORNEIRA DESCARTÁVEL COM 03 VIAS E EXTENSOR ,2026-05-26T07:03:18,2026-05-26T08:00:00,46854998000192
 46854998000192-1-000311/2026,92510205901682026,90168,2026,"Aquisição de material médico hospitalar (Tiras reagentes para dosagem de cetonemia, com aparelho de ",2026-05-26T07:03:22,2026-05-26T08:00:00,46854998000192
+46854998000192-1-000312/2026,92510205901692026,90169,2026,Aquisição de material médico hospitalar (Atadura de crepe de 20 cm),2026-05-26T07:03:24,2026-05-26T08:00:00,46854998000192
 46854998000192-1-000313/2026,92510205901702026,90170,2026,"Registro de preços para futura e eventual (aquisição de INDICADOR BIOLÓGICO DE 3ª GERAÇÃO, PARA CONT",2026-05-26T07:05:23,2026-05-26T08:00:00,46854998000192
 46854998000192-1-000314/2026,92510205901712026,90171,2026,Registro de preços para futura e eventual (aquisição de GAZE ANCORADA ESTÉRIL COM FIO PRETO RADIOPAC,2026-05-26T07:05:27,2026-06-24T08:00:00,46854998000192
 46854998000192-1-000315/2026,92510205901722026,90172,2026,"Aquisição De Medicamento/Produto (Álcool Etílico Hidratado 70%, Antisséptico Para Higienização Das M",2026-05-26T07:05:32,2026-05-26T08:00:00,46854998000192
@@ -3594,6 +3688,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 47018676000176-1-000165/2026,93032405900802026,90080,2026,Registro de Preços de material de higiene (Sabonete líquido e dispenser).,2026-05-18T07:07:22,2026-05-18T08:00:00,47018676000176
 47018676000176-1-000166/2026,93032405900812026,90081,2026,Registro de Preços de material de escritório (Saco plástico transparente e outros).,2026-05-18T07:07:26,2026-05-18T08:00:00,47018676000176
 47018676000176-1-000167/2026,93032405900822026,90082,2026,"Registro de Preços de discos rígidos (HDs) para expansão da capacidade de armazenamento, compatíveis",2026-05-18T07:07:33,2026-05-18T08:00:00,47018676000176
+47018676000176-1-000181/2026,93032405900832026,90083,2026,Registro de Preços de Locação de Monitorização Eletrofisiológica Intraoperatória dos Nervos Craniano,2026-05-26T07:02:40,2026-05-26T08:00:00,47018676000176
 47018676000176-1-000182/2026,93032405900872026,90087,2026,Registro de Preços de materiais para cirurgias endovasculares (Fio guia e outros).,2026-05-26T07:05:30,2026-05-26T08:00:00,47018676000176
 47018676000176-1-000183/2026,93032405900852026,90085,2026,Registro de Preços de Medicamentos Diversos (Ampicilina e outros).,2026-05-26T07:06:03,2026-05-27T08:00:00,47018676000176
 47018676000176-1-000184/2026,93032405900862026,90086,2026,Registro de Preços de material hospitalar (curativo de fibras e outros).,2026-05-26T07:06:09,2026-05-26T08:00:00,47018676000176
@@ -3723,6 +3818,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 51174001000193-1-000124/2026,92649505900162026,90016,2026,"Constituição de Sistema de Registro de Preços para aquisição de papéis diversos, utilizados pela grá",2026-05-15T07:16:50,2026-05-15T09:00:00,51174001000193
 51174001000193-1-000125/2026,92649505900562026,90056,2026,"Contratação de serviços de limpeza, asseio e conservação predial, limpeza de vidros e manutenção de ",2026-05-19T07:10:11,2026-05-19T09:00:00,51174001000193
 51174001000193-1-000126/2026,92649505900552026,90055,2026,Contratação de empresa especializada para a execução dos serviços necessários aos reparos apontados ,2026-05-19T07:10:27,2026-05-19T09:00:00,51174001000193
+51174001000193-1-000128/2026,92649505900172026,90017,2026,Contratação de empresa especializada para fornecimento de solução integrada de Privileged Access Man,2026-05-20T07:25:20,2026-05-20T09:00:00,51174001000193
 51174001000193-1-000130/2026,92649505900542026,90054,2026,Constituição de Sistema de Registro de Preços para a contratação de empresa especializada para a pre,2026-05-21T07:17:20,2026-05-21T09:00:00,51174001000193
 51174001000193-1-000135/2026,92649505900462026,90046,2026,Constituição de Sistema de Registro de Preços para aquisição de etiquetas com tecnologia RFID e leit,2026-05-22T07:27:47,2026-05-22T09:00:00,51174001000193
 51174001000193-1-000136/2026,92649505900432026,90043,2026,Contratação de empresa especializada para fornecimento de 1 (uma) impressora de etiquetas RFID para ,2026-05-22T07:28:51,2026-05-22T09:00:00,51174001000193
@@ -3756,6 +3852,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 51885242000140-1-000425/2026,98629105900882026,90088,2026,Aquisição de mobiliário hospitalar.,2026-05-19T07:01:08,2026-05-19T08:00:00,51885242000140
 51885242000140-1-000428/2026,98629105900952026,90095,2026,Aquisição de piso porcelanato e revestimento cerâmico.,2026-05-20T07:11:38,2026-05-20T08:00:00,51885242000140
 51885242000140-1-000434/2026,98629105900972026,90097,2026,Registro de Preços de fórmulas infantis e suplementos alimentares. (*) No caso de divergência entre ,2026-05-21T07:03:37,2026-05-21T08:00:00,51885242000140
+51885242000140-1-000435/2026,98629105900982026,90098,2026,Registro de Preços de equipamentos destinados à ampliação do sistema de videomonitoramento do Municí,2026-05-21T07:09:21,2026-05-21T08:00:00,51885242000140
 51885242000140-1-000437/2026,SMS-2105000992026,099,2026,Registro de Preços de contraceptivos e outros hormônios. OBS: No caso de divergência entre a descriç,2026-05-25T07:19:26,2026-05-25T08:00:00,51885242000140
 51885242000140-1-000445/2026,98629105900962026,90096,2026,Registro de Preços de insumos agrícolas - OBS: NO CASO DE DIVERGÊNCIA ENTRE A DESCRIÇÃO DOS ITENS RE,2026-05-27T07:02:43,2026-05-27T08:00:00,51885242000140
 51885242000140-1-000450/2026,98629105901022026,90102,2026,"Aquisição de microchip com aplicador individual e leitor de transponders, para identificação de cães",2026-05-28T07:38:27,2026-05-28T08:00:00,51885242000140
@@ -3772,6 +3869,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 52030830000165-1-000038/2026,09130105900262026,90026,2026,"Contratação de serviço de armazenamento, gerenciamento, transporte e administração de arquivo interm",2026-05-20T07:17:49,2026-05-21T08:00:00,52030830000165
 52030830000165-1-000039/2026,09130105900222026,90022,2026,Aquisição de Testes Confirmatórios Western Blot / Imunoblot / Ensaio Enzimático,2026-05-25T07:19:37,2026-05-26T08:00:00,52030830000165
 52152923000162-1-000003/2026,93139005900012026,90001,2026,Contratação de empresa especializada para execução de serviços comuns de engenharia destinados à ref,2026-05-07T07:01:28,2026-05-07T08:00:00,52152923000162
+52152923000162-1-000004/2026,93139005900022026,90002,2026,"Contratação de empresa especializada para a prestação de serviços integrados, englobando planejament",2026-05-19T07:08:57,2026-05-19T08:00:00,52152923000162
 52373396000116-1-000021/2026,93006505900022026,90002,2026,Contratação de empresa especializada para fornecimento de licença de uso de sistema corporativo em p,2026-05-12T07:13:06,2026-05-12T08:00:00,52373396000116
 53291992000110-1-000001/2026,92529605900032026,90003,2026,Aquisição de equipamentos de informática (materiais de processamento de dados) para apoiar a execuçã,2026-05-18T07:15:16,2026-05-18T08:00:00,53291992000110
 53882509000171-1-000002/2026,93144405900012026,90001,2026,"Contratação de empresa para prestação de serviços continuados de limpeza e conservação, com dedicaçã",2026-05-29T07:16:48,2026-07-02T08:00:00,53882509000171
@@ -3810,6 +3908,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 56023443000152-1-000325/2026,09220105902892026,90289,2026,Constituição de sistema de registro de preços para aquisição futura e eventual de material de consum,2026-05-14T07:14:36,2026-08-04T08:00:00,56023443000152
 56023443000152-1-000326/2026,09220105902902026,90290,2026,Constituição de sistema de registro de preços para aquisição futura e eventual de material de consum,2026-05-14T07:14:44,2026-05-14T08:00:00,56023443000152
 56023443000152-1-000327/2026,09220105902912026,90291,2026,Constituição de sistema de registro de preços para aquisição futura e eventual de material médico.,2026-05-14T07:14:49,2026-05-14T08:00:00,56023443000152
+56023443000152-1-000328/2026,09220105902922026,90292,2026,Prestação Serviços de Controle de Pragas,2026-05-14T07:14:53,2026-05-14T08:00:00,56023443000152
 56023443000152-1-000330/2026,09220105902832026,90283,2026,Constituição de sistema de registro de preços para aquisição futura e eventual de gêneros alimentíci,2026-05-15T07:10:18,2026-05-15T08:00:00,56023443000152
 56023443000152-1-000331/2026,09220105902942026,90294,2026,Constituição de sistema de registro de preços para aquisição futura e eventual de material médico.,2026-05-15T07:10:56,2026-05-15T08:00:00,56023443000152
 56023443000152-1-000332/2026,09220105902932026,90293,2026,Constituição de sistema de registro de preços para aquisição futura e eventual de material médico.,2026-05-15T07:12:07,2026-05-15T08:00:00,56023443000152
@@ -3908,7 +4007,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 60448040000122-1-000302/2026,09230105902402026,90240,2026,Prestação de serviços contínuos de manutenção preventiva e corretiva em equipamentos de combate a in,2026-05-14T07:12:43,2026-05-14T09:00:00,60448040000122
 60448040000122-1-000304/2026,09230105903372026,90337,2026,"Avental de prot.radiologica panoramico p/paciente adulto, avental proteção paciente periapical 0,25 ",2026-05-18T07:03:36,2026-05-18T08:00:00,60448040000122
 60448040000122-1-000305/2026,09230105903382026,90338,2026,"Lamina lapidada vidro para microscopia - medindo 76 x 26mm, laminula vd p/microscopio 24x40mm, lamin",2026-05-18T07:04:02,2026-05-18T08:00:00,60448040000122
+60448040000122-1-000306/2026,09230105903392026,90339,2026,"Kit teste de endotoxina bacteriana (metodo de coagulacao), fita p/teste de contato p/ diag. De derma",2026-05-18T07:06:42,2026-05-18T08:00:00,60448040000122
 60448040000122-1-000307/2026,09230105903402026,90340,2026,"Fita adesiva autoclavavel p fechamento especifico de emb sms, indicador biologico de leitura rapida ",2026-05-18T07:07:30,2026-05-18T08:00:00,60448040000122
+60448040000122-1-000308/2026,09230105903412026,90341,2026,"Maravalha_de pinus elliotti na cor marfim, racao p/ animal de laborat., peletizada, autoclavavel, ra",2026-05-18T07:08:11,2026-05-18T08:00:00,60448040000122
 60448040000122-1-000309/2026,09230105903422026,90342,2026,"Kit para antibeta 2 gpi igg, kit para anti beta 2 gpi igm",2026-05-18T07:13:31,2026-05-18T08:00:00,60448040000122
 60448040000122-1-000310/2026,09230105903432026,90343,2026,"Sensor OXIMETRIA SPO2 NEONATAL, MONITOR PHILIPS, MANGUEIRA EXTENSORA PNI OBESO/AD/INF PHILIPS, SENSO",2026-05-19T07:09:27,2026-05-19T08:00:00,60448040000122
 60448040000122-1-000311/2026,09230105903442026,90344,2026,"Sal Individual, Vinagre De Vinho Individual, Molho Individual Para Salada",2026-05-19T07:09:49,2026-05-19T08:00:00,60448040000122
@@ -3954,6 +4055,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 60453032000174-1-000106/2026,15303105900602026,90060,2026,Locação de caçamba estacionária de 4m,2026-05-25T07:14:20,2026-05-25T08:00:00,60453032000174
 60509015000101-1-000078/2026,08110105900872026,90087,2026,Registro de preços para contratação(ões) futura(s) de plataformas de carregamento móvel para noteboo,2026-05-13T07:07:00,2026-05-13T08:00:00,60509015000101
 60509015000101-1-000080/2026,08110105900902026,90090,2026,Registro de preços para contratação futura de aquisição de fones de ouvido destinados ao uso da Secr,2026-05-15T07:14:27,2026-05-15T08:00:00,60509015000101
+60509015000101-1-000084/2026,08110105900972026,90097,2026,Ata de Registro de preços para contratação futura de serviço de infraestrutura que compreende os ser,2026-05-19T07:06:13,2026-05-19T08:00:00,60509015000101
 60633674000155-1-000033/2026,10310105900072026,90007,2026,"Prestação de serviços de perfurações, amostragem de testemunho de solo, perfurações e instalação de ",2026-05-25T07:17:46,2026-05-25T08:00:00,60633674000155
 60633674000155-1-000034/2026,10310105900082026,90008,2026,"Prestação de serviços de gerenciamento, aquisição, intermediação, distribuição e controle de vale-tr",2026-05-26T07:23:58,2026-05-26T08:00:00,60633674000155
 60747318000162-1-000517/2026,53210105905172026,90517,2026,"Contratação de de Impressão Corporativa, por meio de outsourcing, na Prestação de Serviços contínuos",2026-05-04T07:09:41,2026-05-04T08:00:00,60747318000162
@@ -4098,6 +4200,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 62070362000106-1-000335/2026,37330105902102026,90210,2026,Graxa lubrificante,2026-05-29T07:13:52,2026-06-01T08:00:00,62070362000106
 62577929000135-1-000019/2026,53320105900212026,90021,2026,"Prestação de serviços de transporte mediante locação de 3 (três) veículos novos, sem condutor e sem ",2026-05-08T07:14:17,2026-05-19T08:00:00,62577929000135
 62577929000135-1-000020/2026,53320105900232026,90023,2026,"Prestação de serviços de apoio técnico especializado em tecnologias AWS - Amazon Web Services, conte",2026-05-21T07:14:32,2026-05-21T08:00:00,62577929000135
+62577929000135-1-000021/2026,53320105900172026,90017,2026,"Prestação de serviços de apoio técnico especializado em tecnologias Intersystems, abrangendo desenvo",2026-05-22T07:42:08,2026-05-22T08:00:00,62577929000135
 62577929000135-1-000022/2026,53320105900272026,90027,2026,Prestação de serviços de suporte técnico especializado em solução de infraestrutura de segurança da ,2026-05-27T07:16:41,2026-05-27T08:00:00,62577929000135
 62577929000135-1-000023/2026,53320105900242026,90024,2026,Solução de interconexão dedicada Multicloud para integração segura entre o Data Center PRODESP e os ,2026-05-29T07:14:26,2026-05-29T08:00:00,62577929000135
 62655246000159-1-000131/2025,38929705900612025,90061,2025,"Prestação de serviços gráficos, compreendendo a impressão, envelopamento e etiquetamento, conforme e",2026-05-18T07:14:30,2026-05-18T08:30:00,62655246000159
@@ -4203,8 +4306,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 63025530000104-1-001608/2026,10215005901222026,90122,2026,"Aquisição de diclofenaco, enalapril e outros",2026-05-15T07:14:42,2026-05-18T08:00:00,63025530000104
 63025530000104-1-001626/2026,10215005901112026,90111,2026,"Aquisição de ciprofloxacino, neomicina e outros.",2026-05-18T07:01:59,2026-05-19T08:00:00,63025530000104
 63025530000104-1-001628/2026,10211905900052026,90005,2026,Fornecimento de Espectrômetro de Plasma,2026-05-18T07:02:10,2026-05-18T08:00:00,63025530000104
+63025530000104-1-001629/2026,10212605900012026,90001,2026,Papel Higiênico e Papel Toalha,2026-05-18T07:02:44,2026-05-18T08:00:00,63025530000104
 63025530000104-1-001630/2026,10211705990162026,99016,2026,Condicionadores de ar,2026-05-18T07:03:44,2026-05-18T08:00:00,63025530000104
 63025530000104-1-001632/2026,10212105900272026,90027,2026,"Aquisição de impressora 3D, cabine de cura e lavagem e resina fotopolimerizável",2026-05-18T07:10:58,2026-05-18T08:00:00,63025530000104
+63025530000104-1-001633/2026,10210905900152026,90015,2026,Prestação de serviço para contratação de empresa especializada em manutenção preventiva e corretiva ,2026-05-18T07:11:21,2026-05-18T08:00:00,63025530000104
+63025530000104-1-001634/2026,10213805910042026,91004,2026,Aquisição de papel higiênico e sabonete líquido.,2026-05-18T07:11:32,2026-05-18T08:00:00,63025530000104
+63025530000104-1-001635/2026,10215005901162026,90116,2026,"Tinta acrilico,tinta esmalte",2026-05-18T07:11:52,2026-05-19T08:00:00,63025530000104
 63025530000104-1-001636/2026,10214605900102026,90010,2026,Aquisição de INSUMOS DENTAIS e QUÍMICOS,2026-05-18T07:12:09,2026-05-18T08:00:00,63025530000104
 63025530000104-1-001637/2026,10215005901302026,90130,2026,Aquisição de de fita para demarcação de solo cores diversas.,2026-05-18T07:12:13,2026-05-19T08:00:00,63025530000104
 63025530000104-1-001651/2026,93143705900072026,90007,2026,Aquisição de Mobiliário em Geral,2026-05-19T07:00:18,2026-06-23T08:00:00,63025530000104
@@ -4222,6 +4329,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 63025530000104-1-001687/2026,10212705900112026,90011,2026,"Aquisição de PILHAS AAA, AA E BATERIAS 9V, CR2032 E CR123A",2026-05-20T07:11:20,2026-05-20T09:00:00,63025530000104
 63025530000104-1-001688/2026,10215005901062026,90106,2026,"Canula de guedel, sonda de aspiração e outros.",2026-05-20T07:11:47,2026-05-21T08:00:00,63025530000104
 63025530000104-1-001689/2026,10215005901052026,90105,2026,"Lampada tubular, lâmpada de led e outros",2026-05-20T07:13:47,2026-05-21T08:00:00,63025530000104
+63025530000104-1-001691/2026,10215005901352026,90135,2026,Mão de obra e peças para cama hillroom,2026-05-20T07:19:45,2026-06-22T08:00:00,63025530000104
 63025530000104-1-001693/2026,10211805900272026,90027,2026,"Aquisição de farelo de trigo, farelo de algodão, sal comum e ureia usados para alimentação animal.",2026-05-20T07:21:38,2026-05-20T09:00:00,63025530000104
 63025530000104-1-001694/2026,10214605900112026,90011,2026,Aquisição de equipamentos eletrônicos,2026-05-20T07:23:03,2026-05-20T08:00:00,63025530000104
 63025530000104-1-001714/2026,10213805910082026,91008,2026,Suprimentos de informática,2026-05-21T07:06:51,2026-05-21T09:00:00,63025530000104
@@ -4315,6 +4423,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 71832679000123-1-000081/2026,37320105900392026,90039,2026,Fornecimento de gás especial hexafluoreto.,2026-05-25T07:01:34,2026-05-25T08:00:00,71832679000123
 71832679000123-1-000083/2026,37320105900412026,90041,2026,Fornecimento de gás oxigênio.,2026-05-26T07:02:09,2026-05-26T08:00:00,71832679000123
 71832679000123-1-000089/2026,37320105900432026,90043,2026,Fornecimento de colete refletivo tipo X.,2026-05-28T07:03:21,2026-05-28T08:00:00,71832679000123
+71832679000123-1-000090/2026,37320105900112026,90011,2026,"Prestação de serviços técnicos de manutenção corretiva, evolutiva, on-site, em hardware e software n",2026-05-28T07:06:19,2026-07-08T08:00:00,71832679000123
 72229982000107-1-000033/2026,45678205900122026,90012,2026,"Registro de preços para futura e eventual aquisição de extintores, recarga e materiais de sinalizaçã",2026-05-14T07:01:08,2026-05-14T08:00:00,72229982000107
 73564064000199-1-000002/2026,92807805900072026,90007,2026,"Registro de Preços para a contratação de empresa especializada em serviços de manutenção predial, vi",2026-05-05T07:15:47,2026-05-05T08:00:00,73564064000199
 75095679000149-1-000172/2026,15307905900292026,90029,2026,"Aquisição de materiais de consumo de uso comum, que podem incluir materiais de expediente, materiais",2026-05-04T07:03:53,2026-05-04T08:00:00,75095679000149
@@ -4400,6 +4509,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76105675000167-1-000047/2026,98776905900182026,90018,2026,Aquisição de Pães e Bolos com Entrega Ponto a Ponto Visando Suprir as Necessidades das Secretarias M,2026-05-08T07:15:15,2026-05-08T08:00:00,76105675000167
 76105675000167-1-000048/2026,98776905900192026,90019,2026,Contratação de empresa especializada para fornecimento de solução tecnológica informatizada para ges,2026-05-11T07:16:20,2026-05-11T08:00:00,76105675000167
 76105675000167-1-000049/2026,98776905900202026,90020,2026,Contratação de empresa para coleta transporte e destinação final de resíduos de saúde,2026-05-19T07:01:49,2026-05-19T08:00:00,76105675000167
+76105675000167-1-000051/2026,98776905900212026,90021,2026,"Prestação de Serviço de Telecomunicações Unificadas em Nuvem,contemplando solução de telefonia VoIP ",2026-05-22T07:14:34,2026-05-29T08:00:00,76105675000167
 76105675000167-1-000052/2026,98776905900222026,90022,2026,Aquisição de Trator Esteira,2026-05-25T07:15:33,2026-05-25T08:00:00,76105675000167
 76167717000194-1-000068/2026,98776305900272026,90027,2026,"Aquisição de instrumentos de avaliação psicopedagógica e neurológica, destinados ao atendimento das ",2026-05-07T07:01:41,2026-05-07T08:00:00,76167717000194
 76167717000194-1-000069/2026,98776305900302026,90030,2026,Aquisição de fórmulas nutricionais e suplementos alimentares visando ao atendimento de pacientes con,2026-05-12T07:15:32,2026-05-21T08:00:00,76167717000194
@@ -4462,6 +4572,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76206606000140-1-000207/2026,98756305910222026,91022,2026,"Contratação de empresa especializada para execução de serviços de limpeza, desinfecção e higienizaçã",2026-05-11T07:03:24,2026-05-11T08:00:00,76206606000140
 76206606000140-1-000213/2026,98756305900292026,90029,2026,"Seleção de Propostas destinada ao Registro de preço para futuras aquisições de medicamentos, fórmula",2026-05-13T07:17:34,2026-05-13T08:00:00,76206606000140
 76206606000140-1-000215/2026,98756305900302026,90030,2026,"REGISTRO DE PREÇOS para futura e eventual aquisição de GÊNEROS ALIMENTÍCIOS PERECÍVEIS, destinados à",2026-05-15T07:18:46,2026-05-15T08:00:00,76206606000140
+76206606000140-1-000216/2026,98756305900312026,90031,2026,"Registro de preços visando a futura e eventual aquisição de MATERIAL GRÁFICO, conforme especificaçõe",2026-05-15T07:18:49,2026-05-15T08:00:00,76206606000140
 76206606000140-1-000217/2026,98756305900322026,90032,2026,"REGISTRO DE PREÇOS para futura e eventual aquisição de MATERIAIS DE ESCRITÓRIO E EXPEDIENTE, conform",2026-05-20T07:10:09,2026-05-20T08:00:00,76206606000140
 76206606000140-1-000232/2026,92811805900262026,90026,2026,"REGISTRO DE PREÇOS PARA AQUISIÇÃO DE FRALDAS DESCARTÁVEIS, visando atender a necessidade da Fundação",2026-05-21T07:04:45,2026-05-21T08:01:00,76206606000140
 76206606000140-1-000239/2026,92811805900272026,90027,2026,PREGÃO ELETRÔNICO - Contratação de empresa especializada na prestação de serviços de outsourcing de ,2026-05-27T07:16:54,2026-05-27T08:00:00,76206606000140
@@ -4476,6 +4587,8 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76208834000159-1-000098/2026,98748905900452026,90045,2026,Contratação de empresa para a aquisição de protetor solar e repelente para Agentes Comunitários de S,2026-05-13T07:11:20,2026-05-13T08:00:00,76208834000159
 76208834000159-1-000099/2026,98748905900462026,90046,2026,A presente licitação tem por objeto a contratação de empresa especializada para o fornecimento de li,2026-05-13T07:14:36,2026-05-13T08:00:00,76208834000159
 76208834000159-1-000115/2026,98748905900472026,90047,2026,A presente licitação tem por objeto a aquisição de equipamentos e materiais pedagógicos destinados à,2026-05-19T07:04:33,2026-05-19T08:00:00,76208834000159
+76208834000159-1-000116/2026,98748905900482026,90048,2026,A presente licitação tem por objeto a aquisição de kit pedagógico Brincar e Incluir para atendimento,2026-05-19T07:05:39,2026-05-19T08:00:00,76208834000159
+76208834000159-1-000117/2026,98748905900492026,90049,2026,A presente licitação tem por objeto a aquisição de Equipamento de Proteção Individual(EPI’s) e unifo,2026-05-19T07:06:26,2026-05-19T08:00:00,76208834000159
 76208834000159-1-000120/2026,98748905900502026,90050,2026,"A presente licitação tem por objeto a aquisição de 01 (um) rolo faca, 01 (uma) roçadeira articulada ",2026-05-21T07:15:29,2026-05-21T08:00:00,76208834000159
 76208834000159-1-000124/2026,98748905900512026,90051,2026,"A presente licitação tem por objeto a aquisição de 01 (uma) Retroescavadeira 4x4 nova, zero hora, vi",2026-05-22T07:20:46,2026-05-22T08:00:00,76208834000159
 76208834000159-1-000133/2026,98748905900522026,90052,2026,"A presente licitação tem por objeto a aquisição de flores e brindes, destinados à utilização em even",2026-05-26T07:08:31,2026-05-26T08:00:00,76208834000159
@@ -4511,6 +4624,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76208867000107-1-000217/2026,98749305900512026,90051,2026,"Contratação de empresa especializada em serviços de frete, incluindo trabalhos de carregamento e des",2026-05-27T07:18:04,2026-06-16T08:00:00,76208867000107
 76208867000107-1-000223/2026,98749305900542026,90054,2026,"Registro de preços para contratação de Serviço de capina elétrica, a serem executados em vias públic",2026-05-28T07:13:52,2026-05-28T08:00:00,76208867000107
 76208867000107-1-000224/2026,98749305900532026,90053,2026,Aquisição de dispositivos medidores de vazão (Hidrômetros) e materiais necessários para a Secretaria,2026-05-28T07:18:10,2026-05-28T08:00:00,76208867000107
+76245059000101-1-000075/2026,98778905900412026,90041,2026,Aquisição de um conjunto de mobiliários para escola profissionalizante do município de Primeiro de M,2026-05-18T07:11:22,2026-05-18T08:00:00,76245059000101
 76247360000154-1-000027/2026,98794905900082026,90008,2026,Aquisição de um Caminhão Plataforma 8x4 Novo.,2026-05-13T07:05:26,2026-05-13T08:00:00,76247360000154
 76279959000170-1-000038/2026,98778705900272026,90027,2026,"Aquisição de veículo automotor novo, zero quilômetro, do tipo passeio, com capacidade mínima para 5 ",2026-05-05T07:17:11,2026-05-05T08:00:00,76279959000170
 76279959000170-1-000040/2026,98778705900282026,90028,2026,"Aquisição de carrinho funerário para transporte e movimentação de urnas mortuárias (caixões), destin",2026-05-12T07:01:28,2026-05-12T08:00:00,76279959000170
@@ -4549,8 +4663,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76402882000183-1-000093/2026,98763705900192026,90019,2026,"Aquisição de materiais de limpeza, produtos químicos, utensílios de copa e cozinha, embalagens e dem",2026-05-15T07:12:38,2026-05-29T08:00:00,76402882000183
 76402882000183-1-000099/2026,98763705900202026,90020,2026,"Aquisição de cestas básicas, destinadas a atender às necessidades da Secretaria Municipal de Assistê",2026-05-20T07:18:35,2026-05-20T08:00:00,76402882000183
 76402882000183-1-000105/2026,98763705900212026,90021,2026,"Aquisição de materiais para pavimentação asfáltica, drenagem pluvial e execução de obras de infraest",2026-05-22T07:19:13,2026-05-22T08:00:00,76402882000183
+76404136000129-1-000024/2026,98768905900162026,90016,2026,"Contratação de empresa especializada para execução de serviços de pintura predial, destinados à manu",2026-05-25T07:19:49,2026-05-25T08:00:00,76404136000129
 76416890000189-1-000008/2026,92921505900032026,90003,2026,Contratação de empresa especializada para Prestação de serviços continuados de auditoria independent,2026-05-08T07:02:41,2026-05-08T08:00:00,76416890000189
+76416932000181-1-000128/2026,45307905900852026,90085,2026,Prestação de serviço de Curso Prático de Voo por Instrumentos de Helicóptero (IFRH) em Centro de Ins,2026-05-12T07:02:47,2026-05-12T08:00:00,76416932000181
 76416932000181-1-000141/2026,45307905901612026,90161,2026,"Prestação de Serviço continuado de CONTROLE EXTERNO DE QUALIDADE, para atender a demanda do Laborató",2026-05-22T07:05:40,2026-06-16T08:00:00,76416932000181
+76416932000181-1-000155/2026,45307905901642026,90164,2026,Prestação de Serviço continuado de Locação de Impressoras Térmicas para etiquetas autoadesivas com f,2026-05-27T07:01:22,2026-05-27T08:00:00,76416932000181
 76416932000181-1-000158/2026,45307905904602026,90460,2026,"Aquisição de fardamento - gorro de lã, para o CBMPR.",2026-05-28T07:03:33,2026-05-28T08:00:00,76416932000181
 76416932000181-1-000605/2025,45307905919552025,91955,2025,"A presente licitação tem por objeto a aquisição de gêneros alimentícios, com entrega parcelada, para",2026-05-28T07:02:25,2026-05-28T08:00:00,76416932000181
 76416940000128-1-000035/2026,98546905900222026,90022,2026,"Aquisição de 02 (dois) veículos automotores novos (zero quilômetro), destinados ao atendimento das d",2026-05-07T07:07:20,2026-05-07T08:00:00,76416940000128
@@ -4588,8 +4705,10 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76972074000151-1-000091/2026,98766305900292026,90029,2026,A presente licitação tem como objeto o Registro de Preços para contratação de empresa especializada ,2026-05-15T07:14:12,2026-05-15T08:00:00,76972074000151
 76972074000151-1-000092/2026,98766305900282026,90028,2026,A presente licitação tem como objeto o Registro de Preços para eventual aquisição de equipamentos de,2026-05-15T07:16:46,2026-06-09T08:00:00,76972074000151
 76972074000151-1-000095/2026,98766305900312026,90031,2026,A presente licitação tem por objeto o Registro de Preço para eventual aquisição de Câmaras Refrigera,2026-05-18T07:03:26,2026-05-18T08:00:00,76972074000151
+76972074000151-1-000096/2026,98766305900322026,90032,2026,A presente licitação tem como objeto o Registro de Preços para contratação de empresa especializada ,2026-05-18T07:04:00,2026-05-18T08:00:00,76972074000151
 76972074000151-1-000108/2026,98766305900342026,90034,2026,A presente licitação tem por objeto o Registro de Preço para contratação de eventual empresa para aq,2026-05-26T07:17:41,2026-05-26T08:00:00,76972074000151
 76972074000151-1-000112/2026,98766305900362026,90036,2026,A presente licitação tem por objeto o Registro de Preço para contratação de empresa especializada pa,2026-05-29T07:07:10,2026-05-29T08:00:00,76972074000151
+76977768000181-1-000101/2026,98774905900252026,90025,2026,"REGISTRO DE PREÇOS para aquisição futura e parcelada de TECIDOS, destinados à confecção de figurinos",2026-05-18T07:11:38,2026-05-18T08:00:00,76977768000181
 76977768000181-1-000104/2026,98774905900262026,90026,2026,"Registro de Preços para fornecimento de cobertores, colchões, capas impermeáveis para colchões, cama",2026-05-22T07:35:12,2026-05-22T08:00:00,76977768000181
 76995323000124-1-000073/2026,98769305900232026,90023,2026,O objeto da presente licitação é a implantação de REGISTRO DE PREÇOS para futura eventual aquisição ,2026-05-11T07:06:19,2026-05-11T08:00:00,76995323000124
 76995323000124-1-000077/2026,98769305900242026,90024,2026,O objeto da presente licitação é a implantação de REGISTRO DE PREÇOS para futura eventual aquisição ,2026-05-12T07:07:15,2026-05-12T08:00:00,76995323000124
@@ -4613,6 +4732,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76995422000106-1-000065/2026,98787105900342026,90034,2026,Registro de Preços para futura e eventual aquisição de ração extrusada de categoria Premium para cãe,2026-05-08T07:10:11,2026-05-08T08:00:00,76995422000106
 76995422000106-1-000069/2026,98787105900372026,90037,2026,Registro de Preços para futura e eventual contratação de empresa especializada na prestação de servi,2026-05-18T07:10:44,2026-05-18T08:00:00,76995422000106
 76995422000106-1-000074/2026,98787105900392026,90039,2026,Contratação de empresa especializada para prestação de serviços técnicos continuados de assessoramen,2026-05-26T07:19:36,2026-05-26T08:00:00,76995422000106
+76995430000152-1-000080/2026,45437005900232026,90023,2026,Contratação de empresa especializada no fornecimento e instalação de luminárias de LED a serem insta,2026-05-12T07:03:47,2026-05-26T08:00:00,76995430000152
 76995430000152-1-000081/2026,45437005900242026,90024,2026,Contratação de empresa especializada na comercialização e instalação de grupo gerador a serem instal,2026-05-12T07:03:49,2026-05-12T08:00:00,76995430000152
 76995430000152-1-000082/2026,45437005900252026,90025,2026,Contratação de empresa especializada na comercialização de mesas digitais interativas destinadas aos,2026-05-12T07:03:51,2026-05-12T08:00:00,76995430000152
 76995430000152-1-000083/2026,45437005900262026,90026,2026,Contratação de empresa especializada na comercialização de kits de Chromebooks e Headsets destinados,2026-05-12T07:04:22,2026-05-12T08:00:00,76995430000152
@@ -4641,6 +4761,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 77816510000166-1-000150/2026,98756505900402026,90040,2026,Aquisição de gêneros alimentícios não perecíveis para a alimentação escolar de alunos regularmente m,2026-05-28T07:22:33,2026-05-28T08:00:00,77816510000166
 77817476000144-1-000018/2026,98991505900162026,90016,2026,Contratação de empresa especializada para futuro e eventual fornecimento de combustíveis (gasolina c,2026-05-22T07:37:27,2026-05-22T09:00:00,77817476000144
 77817476000144-1-000019/2026,98991505900172026,90017,2026,Contratação de serviços de profissional capacitado para desenvolver as atividades da oficina de Gait,2026-05-29T07:00:31,2026-05-29T08:00:00,77817476000144
+77821841000194-1-000086/2026,92641505900092026,90009,2026,"Registro de preços para eventual aquisição, entrega e instalação de mobiliário padrão, conjunto de m",2026-05-07T07:17:37,2026-05-07T08:00:00,77821841000194
 77821841000194-1-000087/2026,92641505900122026,90012,2026,"Contratação de empresa especializada na prestação de serviços continuados de limpeza, conservação, a",2026-05-08T07:17:18,2026-05-28T08:00:00,77821841000194
 77902914000172-1-000300/2026,92971505904802026,90480,2026,"Aquisição de persianas, com instalação, para a Direção do Câmpus Santa Cruz da Unicentro, com recurs",2026-05-22T07:35:03,2026-05-22T08:00:00,77902914000172
 77964393000188-1-000016/2026,93297005900182026,90018,2026,Aquisição de produtos químicos.,2026-05-05T07:02:36,2026-05-05T08:00:00,77964393000188
@@ -4763,6 +4884,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 82777301000190-1-000091/2026,98818305901352026,90135,2026,Registro de preços para eventual e futura aquisição de Ferramentas e Correlatos para diversos órgãos,2026-05-07T07:15:47,2026-05-07T08:00:00,82777301000190
 82777301000190-1-000093/2026,98818305900422026,90042,2026,"Registro de preços para aquisição eventual e futura de materiais de Madeiras, para diversos órgãos e",2026-05-08T07:12:55,2026-05-08T08:00:00,82777301000190
 82777301000190-1-000094/2026,98818305900442026,90044,2026,"Aquisição de treliças de alumínio padrão Q-30 (torres, corner block 5 faces, sapatas, parafusos e de",2026-05-08T07:16:57,2026-05-08T08:00:00,82777301000190
+82777301000190-1-000095/2026,98818305900402026,90040,2026,"Aquisição de dois conjuntos motobombas associadas em paralelo que atenda a pressão de 102,81 mca e v",2026-05-11T07:16:06,2026-05-25T08:00:00,82777301000190
 82777301000190-1-000098/2026,98818305900412026,90041,2026,Registro de Preços de empresa especializada para o fornecimento e instalação de contentores de resíd,2026-05-12T07:17:44,2026-05-12T08:00:00,82777301000190
 82777301000190-1-000105/2026,98818305900642026,90064,2026,Registro de Preços para aquisição de camisas e suéteres personalizados para os servidores da Secreta,2026-05-19T07:04:27,2026-05-19T08:00:00,82777301000190
 82777301000190-1-000107/2026,98818305900352026,90035,2026,Registro de preços para eventual e futura aquisição de Materiais Descartáveis e Embalagens para dive,2026-05-19T07:10:56,2026-05-19T08:00:00,82777301000190
@@ -4774,6 +4896,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 83024240000153-1-000079/2026,98815705900242026,90024,2026,Contratação de empresa/pessoa física para prestação de serviços operacionais contínuos de apoio ao f,2026-05-05T07:13:45,2026-05-05T08:00:00,83024240000153
 83024240000153-1-000081/2026,98815705900252026,90025,2026,"Aquisição de equipamentos de sinalização e extintores, para manutenção de prédios públicos do municí",2026-05-11T07:15:25,2026-05-11T08:00:00,83024240000153
 83024240000153-1-000084/2026,98815705900262026,90026,2026,"Contratação, por meio de unidade móvel de castração ou clínica veterinária devidamente registradas n",2026-05-19T07:04:12,2026-05-19T08:00:00,83024240000153
+83024240000153-1-000085/2026,98815705900272026,90027,2026,"Contratação de empresa especializada para locação, montagem, operação, manutenção e desmontagem de p",2026-05-19T07:09:13,2026-05-19T08:00:00,83024240000153
 83102285000107-1-000271/2026,98803905900582026,90058,2026,"Registro de preços para contratação de empresa especializada em serviços de Comunicação Visual, conf",2026-05-26T07:04:29,2026-05-26T08:01:00,83102285000107
 83102285000107-1-000275/2026,98803905900602026,90060,2026,Contratação de empresa especializada para realização de serviços de processamento de roupa hospitala,2026-05-28T07:13:09,2026-05-28T08:00:00,83102285000107
 83169623000110-1-000156/2026,45323005900962026,90096,2026,Contratação de empresa prestadora de serviço de avaliação de imóveis urbanos e rurais da Secretaria ,2026-05-06T07:10:21,2026-05-06T08:00:00,83169623000110
@@ -4781,6 +4904,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 83169623000110-1-000158/2026,45323005902042026,90204,2026,Contratação de empresa especializada na prestação de serviço de locação de veículos sem motorista/co,2026-05-08T07:04:28,2026-05-08T08:00:00,83169623000110
 83169623000110-1-000165/2026,45323005900292026,90029,2026,Aquisição de instrumentos musicais para atender as necessidades das unidades da Secretaria de Assist,2026-05-12T07:05:05,2026-05-12T08:00:00,83169623000110
 83169623000110-1-000166/2026,45323005900732026,90073,2026,Aquisição de insumo e ferramentas para hortas.,2026-05-12T07:06:19,2026-07-07T08:00:00,83169623000110
+83169623000110-1-000168/2026,45323005900432026,90043,2026,Contratação de empresa especializada no serviço de manutenção preventiva e corretiva de equipamentos,2026-05-13T07:03:17,2026-05-13T08:00:00,83169623000110
 83169623000110-1-000172/2026,45323005901602026,90160,2026,Contratação de empresa especializada para execução de implantação de sinalização horizontal em tinta,2026-05-18T07:00:35,2026-05-18T08:00:00,83169623000110
 83169623000110-1-000173/2026,45323005902102026,90210,2026,"Contratação de serviço de transporte de documentos e materiais, a serem executados com apoio de moto",2026-05-19T07:00:16,2026-07-29T08:00:00,83169623000110
 83169623000110-1-000174/2026,45323005900552026,90055,2026,Locação de Equipamentos de Topografia,2026-05-19T07:04:21,2026-05-19T08:00:00,83169623000110
@@ -4877,6 +5001,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 95583571000102-1-000051/2026,98548705900202026,90020,2026,Aquisição de sacos de ráfia destinados à distribuição gratuita aos munícipes da área urbana do Munic,2026-05-08T07:13:12,2026-05-08T08:00:00,95583571000102
 95583571000102-1-000053/2026,98548705900212026,90021,2026,"Aquisição de dietas enterais, leites especiais e fórmulas lácteas para suprir a demanda das secretar",2026-05-18T07:14:20,2026-05-27T08:00:00,95583571000102
 95583571000102-1-000054/2026,98548705900222026,90022,2026,"Contratação dos serviços de rebaixamento, remoção e trituração mecanizada de tocos e raízes superfic",2026-05-19T07:12:21,2026-05-19T08:00:00,95583571000102
+95583571000102-1-000060/2026,98548705900232026,90023,2026,"Prestação de serviços de consultas clínicas ocupacionais, emissão de Atestado de Saúde Ocupacional (",2026-05-26T07:20:21,2026-05-26T08:00:00,95583571000102
 95585444000142-1-000053/2026,98998105900092026,90009,2026,"Aquisição de equipamentos de refrigeração, sendo 01 freezer horizontal e 02 geladeiras duplex, desti",2026-05-11T07:03:45,2026-05-11T08:00:00,95585444000142
 95585444000142-1-000056/2026,98998105900102026,90010,2026,"Aquisição de 01 (um) veículo automotor, zero quilômetro, destinado ao atendimento das demandas insti",2026-05-12T07:07:17,2026-05-12T08:00:00,95585444000142
 95585444000142-1-000060/2026,98998105900112026,90011,2026,"Registro de Preço para aquisição de uniformes esportivos e agasalhos, destinados às equipes que repr",2026-05-19T07:03:53,2026-05-19T08:00:00,95585444000142
@@ -4885,6 +5010,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 95589230000144-1-000071/2026,98547305900322026,90032,2026,Registro de preços para contratação de empresa especializada em prestação de serviços de recapagem e,2026-05-07T07:16:23,2026-05-07T08:00:00,95589230000144
 95589230000144-1-000072/2026,98547305900332026,90033,2026,Contratação de empresa que forneça a prestação de serviços de eletricistas para prédios e logradouro,2026-05-11T07:17:02,2026-05-11T08:00:00,95589230000144
 95589230000144-1-000073/2026,98547305900342026,90034,2026,"Registro de Preço, para aquisição de adubo cama de frango. Visando atender as necessidades da secret",2026-05-12T07:11:31,2026-05-25T08:00:00,95589230000144
+95589230000144-1-000075/2026,98547305900362026,90036,2026,Registro de preço para aquisição de bandeiras oficiais para departamentos públicos e escolas.,2026-05-18T07:11:30,2026-05-18T08:00:00,95589230000144
 95589230000144-1-000076/2026,98547305900372026,90037,2026,"REGISTRO DE PREÇOS para futura e eventual aquisição de areia branca natural, areia branca fina e ped",2026-05-19T07:13:11,2026-05-25T08:00:00,95589230000144
 95589271000130-1-000049/2026,98547505900272026,90027,2026,Registro de preços para futura e eventual contratação de empresa para prestação de serviços de trans,2026-05-11T07:13:02,2026-05-11T08:00:00,95589271000130
 95589289000132-1-000051/2026,98547705900192026,90019,2026,"Registro de preços para eventual e parcelada aquisição de pneus novos para os veículos, máquinas pes",2026-05-13T07:04:22,2026-05-13T08:00:00,95589289000132
@@ -4910,6 +5036,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 95684478000194-1-000056/2026,98549905900332026,90033,2026,"Registro de preços flores, gramas, fertilizantes/adubos, vasos e formicida, destinados a manutenção ",2026-05-20T07:14:26,2026-05-20T08:00:00,95684478000194
 95684478000194-1-000057/2026,98549905900342026,90034,2026,Contratação de empresa especializada para a prestação de serviços contínuos de fornecimento de licen,2026-05-21T07:17:11,2026-05-21T08:00:00,95684478000194
 95684478000194-1-000058/2026,00030105000352026,35,2026,Registro de preços de maquinários agrícolas novos (itens declarados fracassados no Pregão Eletrônico,2026-05-21T07:17:14,2026-05-21T00:00:00,95684478000194
+95684478000194-1-000059/2026,98549905900362026,90036,2026,Registro de preços de oficinas pedagógicas destinadas aos alunos da escola municipal professora tere,2026-05-22T07:21:00,2026-05-22T08:00:00,95684478000194
 95684478000194-1-000060/2026,00030105000372026,37,2026,"Registro de preços de Fertilizante Mineral Simples, destinado ao Incentivo de Produção Agrícola do M",2026-05-22T07:41:33,2026-05-22T00:00:00,95684478000194
 95684478000194-1-000061/2026,98549905900382026,90038,2026,Registro de preços de flores e serviços de ornamentação em espaços públicos com fornecimento de mate,2026-05-22T07:43:04,2026-05-22T08:00:00,95684478000194
 95684478000194-1-000063/2026,98549905900402026,90040,2026,"Aquisição de plantadeira agrícola (item declarado fracassado no Pregão Eletrônico nº 90.014/2026), c",2026-05-25T07:04:58,2026-05-25T08:00:00,95684478000194
@@ -5052,7 +5179,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 96291141000180-1-002950/2026,38027705900042026,90004,2026,"Aquisição de Gêneros Alimentícios (Hortifrutigranjeiros), para consumo nesta Unidade Prisional, dura",2026-05-18T07:04:25,2026-05-18T08:00:00,96291141000180
 96291141000180-1-002951/2026,38011605900072026,90007,2026,Aquisição de Kit de Higiene para atender as PPLs (Conforme descrição TR),2026-05-18T07:05:06,2026-05-18T08:00:00,96291141000180
 96291141000180-1-002952/2026,38028005900122026,90012,2026,Aquisição de Materiais para Automação do Sistema Hídrico dos Pavilhões,2026-05-18T07:06:12,2026-05-18T08:00:00,96291141000180
+96291141000180-1-002953/2026,38027705900052026,90005,2026,"Aquisição de Gêneros Alimentícios (Perecíveis), para consumo nesta Unidade Prisional, durante o perí",2026-05-18T07:08:03,2026-05-18T08:00:00,96291141000180
 96291141000180-1-002954/2026,38026505900132026,90013,2026,"Contratação da prestação dos serviços de impressão corporativa por meio de outsourcing, pelo período",2026-05-18T07:11:11,2026-05-18T08:00:00,96291141000180
+96291141000180-1-002955/2026,38026405900082026,90008,2026,Aquisição de gêneros alimentícios pereciveis com entrega parcelada para maio a agosto de 2026.,2026-05-18T07:11:28,2026-05-18T08:00:00,96291141000180
 96291141000180-1-002956/2026,38016505900072026,90007,2026,"Aquisição de Materiais de Consumo, Material de Uso Veterinário, Informática e de Outros Materiais de",2026-05-18T07:11:40,2026-05-18T08:00:00,96291141000180
 96291141000180-1-002957/2026,38020805900072026,90007,2026,Aquisição de itens esportivos e culturais para os pacientes deste HCTP II de Franco da Rocha.,2026-05-18T07:12:32,2026-05-18T08:00:00,96291141000180
 96291141000180-1-002958/2026,38010105900272026,90027,2026,Aquisição de aparelho celular e Acessórios.,2026-05-18T07:13:33,2026-05-19T08:00:00,96291141000180
