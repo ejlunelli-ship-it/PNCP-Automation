@@ -1,2 +1,5 @@
 numeroControlePNCP,idCompra,usuario,data_hora,passada,situacao,motivo,itens_cobertos,itens,sha256,publicados,candidatos,outros_guardados,erros
 13864377000130-1-000383/2023,92500305002472023,james,2026-11-20T20:28:48,manual,completo,zip baixado (auto),1,1,9bb55b5774745f308e79fd2794f7374c706be7a58f341891ef99bad708085cfd,,,0,
+03507415000144-1-000038/2023,92694705000092023,james,2026-12-08T17:44:01,manual,,zip sem termos,0,,,,,0,
+15126437000143-1-000669/2023,15590105000252023,james,2026-12-08T17:44:48,manual,,sem a opção no site,0,,,,,0,
+10882594000165-1-000068/2023,15815405025282023,james,2026-12-08T17:46:08,manual,,zip não recebido,0,,,,,0,

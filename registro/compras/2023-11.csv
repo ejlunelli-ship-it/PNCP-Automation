@@ -1,6 +1,7 @@
 numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicacaoPncp,dataAberturaPropostaPncp,orgaoEntidadeCnpj
 00038166000105-1-000054/2023,92513305001652023,00165,2023,"Contratação de empresa especializada para prestação de serviços de manutenção preventiva, corretiva,",2023-10-10T07:01:13,2023-10-10T09:00:00,00038166000105
 00038166000105-1-000062/2023,92513305001712023,00171,2023,Aquisição de insumos necessários para manutenção preventiva e corretiva do edifício do Banco Central,2023-10-20T07:06:26,2023-10-20T08:00:00,00038166000105
+00043711000143-1-000041/2023,19300205000242023,00024,2023,Contratação de empresa para prestação de serviços técnicos especializados na área de Tecnologia da I,2023-11-03T07:01:40,2023-11-23T08:00:00,00043711000143
 00059311000126-1-000385/2023,19400805000022023,00002,2023,"Registro de Preços para aquisição de materiais diversos, máquinas, equipamentos, ferramentas, embarc",2023-10-09T07:00:32,2023-10-09T08:00:00,00059311000126
 00059311000126-1-000411/2023,19400505000062023,00006,2023,Contratação de serviços transporte aéreo - horas voo de Helicóptero - para subsidiar a logística de ,2023-10-20T07:00:54,2023-10-20T10:00:00,00059311000126
 00059311000126-1-000426/2023,19404705000032023,00003,2023,"Contratação da prestação de serviço de motorista, conforme condições, quantidades e exigências estab",2023-10-27T07:06:44,2023-10-27T08:00:00,00059311000126
@@ -19,6 +20,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394411000109-1-000179/2023,11000105000422023,00042,2023,"Registro de preços, para aquisição de materiais de acondicionamento e embalagens",2023-10-31T07:03:22,2023-10-31T09:00:00,00394411000109
 00394411000109-1-000183/2023,11000105000512023,00051,2023,"Contratação de solução de análise de dados para apoio à tomada decisão do tipo Self-Service BI, a fe",2023-11-03T07:01:04,2023-11-03T09:00:00,00394411000109
 00394411000109-1-000190/2023,11000105000432023,00043,2023,Aquisição de estantes em aço,2023-11-09T07:05:41,2023-11-09T09:00:00,00394411000109
+00394411000109-1-000201/2023,11000105000492023,00049,2023,Aquisição de aparelhos de ar condicionado portátil,2023-11-16T07:06:06,2023-11-16T09:00:00,00394411000109
 00394429000100-1-000644/2023,12001605000612023,00061,2023,Aquisição de Materiais de Limpeza,2023-07-13T07:02:06,2023-07-20T08:00:00,00394429000100
 00394429000100-1-000689/2023,12002505000222023,00022,2023,Registro de preço para eventual contratação de SERVIÇOS DE MANUTENÇÃO PREDIAL EM GERAL (REVESTIMENTO,2023-07-19T07:04:17,2023-08-02T09:00:00,00394429000100
 00394429000100-1-000766/2023,12063805000182023,00018,2023,"Registro de preços para aquisição de Equipamentos de Proteção Individual e Ferramentas, com a finali",2023-07-31T07:00:32,2023-07-31T09:00:00,00394429000100
@@ -76,10 +78,17 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394429000100-1-001787/2023,12063205000712023,00071,2023,"Registro de precos para aquisicao de materiais de consumo para seguranca eletronica, visando atender",2023-10-27T07:00:02,2023-10-27T08:00:00,00394429000100
 00394429000100-1-001810/2023,12001605000902023,00090,2023,Eventual aquisição de aparelhos telefônicos,2023-10-31T07:00:56,2023-10-31T08:00:00,00394429000100
 00394429000100-1-001811/2023,12001605001302023,00130,2023,Aquisição de Equipamentos de Proteção Individual – EPIs e Coletiva - EPCs,2023-10-31T07:01:01,2023-10-31T08:00:00,00394429000100
+00394429000100-1-001826/2023,12062405000632023,00063,2023,"Registro de Preços para eventual aquisição e instalação de carrocerias de carga seca, fabricadas em ",2023-11-01T07:06:14,2023-11-01T09:00:00,00394429000100
+00394429000100-1-001828/2023,12064505000662023,00066,2023,Registro de precos para aquisicao de generos alimenticios.,2023-11-01T07:06:24,2023-11-01T08:00:00,00394429000100
 00394429000100-1-001841/2023,12063005000862023,00086,2023,Contratacao de servicos de Transporte e Bagagem,2023-11-03T07:00:51,2023-11-03T09:30:00,00394429000100
 00394429000100-1-001870/2023,12062905001092023,00109,2023,"Prestação do serviço de transporte de bagagem e automóveis, desacompanhada de militar, no sistema po",2023-11-08T07:06:41,2023-11-08T08:00:00,00394429000100
 00394429000100-1-001901/2023,12062905001082023,00108,2023,"Aquisicao de MATERIAL MEDICO-HOSPITALAR – CANULAS, SONDAS E TUBO, em proveito do Grupamento de Apoio",2023-11-10T07:00:07,2023-11-10T09:00:00,00394429000100
 00394429000100-1-001902/2023,12001605001362023,00136,2023,"Serviço comum de engenharia para readequação do sistema de drenagem pluvial do IFI, conforme condiçõ",2023-11-10T07:00:45,2023-11-10T08:00:00,00394429000100
+00394429000100-1-001919/2023,12063005000932023,00093,2023,Serviços continuados de vigilância desarmada na Estação de Apoio ao Controle do Espaço Aéreo de Barc,2023-11-13T07:05:20,2023-11-13T08:00:00,00394429000100
+00394429000100-1-001984/2023,12019505002342023,00234,2023,"Contratação de serviço de leitura de dosimetria radiológica pessoal, para monitoramento individual (",2023-11-21T07:00:53,2023-11-21T08:00:00,00394429000100
+00394429000100-1-002045/2023,12003905001072023,00107,2023,Registro de Preços para a contratação de serviços de auto escola para o GAP-RJ e Unidades Apoiadas.,2023-11-28T07:03:28,2023-11-28T08:00:00,00394429000100
+00394429000100-1-002048/2023,12003905000582023,00058,2023,Contratação de provedor de serviços de telecomunicações para conectividade e acesso da central telef,2023-11-28T07:06:36,2023-11-28T08:00:00,00394429000100
+00394429000100-1-002049/2023,12002505000642023,00064,2023,Contratação de empresa Especializada em Prestação de Serviço Telefônico Fixo Comutado (STFC) nas mod,2023-11-28T07:06:57,2023-11-28T09:00:00,00394429000100
 00394445000101-1-000082/2023,15856505000082023,00008,2023,"Contratação de serviços de transporte de passageiros, materiais diversos e equipamentos em viagens i",2023-09-26T07:03:22,2023-09-26T08:30:00,00394445000101
 00394452000103-1-005701/2023,16016105000042023,00004,2023,Aquisição de Material de Manobra e Patrulhamento para o 2º BIS e demais participantes (GCALC).,2023-07-03T07:03:13,2023-07-19T08:00:00,00394452000103
 00394452000103-1-007404/2023,16035305000192023,00019,2023,Aquisição de materiais permanentes de Tecnologia da Informação (TI).,2023-07-28T07:02:54,2023-07-28T08:00:00,00394452000103
@@ -186,6 +195,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394452000103-1-012501/2023,16030405000102023,00010,2023,Aquisição de maquinário pesado para atender a Oficina de Manutenção e os Depósitos de Armamento do B,2023-11-01T07:06:13,2023-11-01T09:00:00,00394452000103
 00394452000103-1-012598/2023,16043805000072023,00007,2023,"Aquisição de materiais de construção, materiais para cercamento da área entorno da 2ª Brigada de Cav",2023-11-03T07:00:32,2023-11-03T09:00:00,00394452000103
 00394452000103-1-012601/2023,16043805000142023,00014,2023,Prestação de serviço de engenharia para manutenção de Próprio Nacional Residencial Funcional sob a j,2023-11-03T07:01:06,2023-11-03T08:00:00,00394452000103
+00394452000103-1-012603/2023,16051505000292023,00029,2023,"Eventual contratação de empresa especializada em serviço de dedetização, desratização e desinsetizaç",2023-11-03T07:01:27,2023-11-03T08:00:00,00394452000103
 00394452000103-1-012607/2023,16044105000122023,00012,2023,"Locação de Impressora Multifuncional, para até 3.000 cópias por mês, incluindo na locação, instalaçã",2023-11-03T07:03:35,2023-11-03T08:00:00,00394452000103
 00394452000103-1-012608/2023,16013005000182023,00018,2023,"Contratação de Empresa Especializada na Prestação de Serviços de Controle de Pragas, Limpeza de Caix",2023-11-03T07:04:07,2023-11-03T08:00:00,00394452000103
 00394452000103-1-012617/2023,16011105000202023,00020,2023,Serviço de Manutenção do Posto de Abastecimento do 4º Grupo de Artilharia de Campanha Leve de Montan,2023-11-06T07:03:52,2023-11-07T08:00:00,00394452000103
@@ -196,10 +206,18 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394452000103-1-012737/2023,16036805000162023,00016,2023,Aquisição de material permanente (prensa elétrica hidráulica com capacidade para 150 toneladas).,2023-11-08T07:04:09,2023-11-08T08:00:00,00394452000103
 00394452000103-1-012738/2023,16051805000522023,00052,2023,Aquisição de materiais permanentes e de consumo de interesse do Almoxarifado da Base de Aviação de T,2023-11-08T07:04:11,2023-11-08T09:30:00,00394452000103
 00394452000103-1-012786/2023,16017505000312023,00031,2023,Contratação de serviço de Emissão de Passagens Aéreas e Rodoviárias para atender as necessidades do ,2023-11-09T07:00:59,2023-11-09T09:00:00,00394452000103
+00394452000103-1-012802/2023,16003805000152023,00015,2023,Aquisição de colchões em proveito do 6º Depósito de Suprimento.,2023-11-09T07:07:42,2023-11-09T08:00:00,00394452000103
 00394452000103-1-012848/2023,16020205000322023,00032,2023,Aquisição de material ferramental de consumo e permanente,2023-11-10T07:00:51,2023-11-13T08:00:00,00394452000103
 00394452000103-1-012849/2023,16010005000122023,00012,2023,O objeto da presente licitação é a aquisição de gás liquefeito de petróleo (GLP) para uso em aliment,2023-11-10T07:00:56,2023-11-10T10:00:00,00394452000103
 00394452000103-1-012855/2023,16043805000092023,00009,2023,"Escolha da proposta mais vantajosa para a CESSÃO DE USO, a título oneroso, de parte da benfeitoria u",2023-11-10T07:03:39,2023-11-10T09:00:00,00394452000103
 00394452000103-1-012891/2023,16007205000142023,00014,2023,Aquisição de bens para verticalização de armazéns da classe II (material de intendência).,2023-11-13T07:03:31,2023-11-13T08:00:00,00394452000103
+00394452000103-1-012948/2023,16024605000172023,00017,2023,Contratação de serviço de manutenção de ar condicionado,2023-11-14T07:02:49,2023-11-14T08:00:00,00394452000103
+00394452000103-1-012953/2023,16043505000192023,00019,2023,"Contratação de Serviço Telefônico Fixo Comutado (STFC), nas modalidades (Local) e (Longa Distância N",2023-11-14T07:06:23,2023-11-14T08:00:00,00394452000103
+00394452000103-1-013003/2023,16020605000082023,00008,2023,Aquisição de materiais hospitalares e de atendimento pré-hospitalar para atender as necessidades do ,2023-11-16T07:05:23,2023-11-16T09:30:00,00394452000103
+00394452000103-1-013130/2023,16045405000162023,00016,2023,"Aquisição de prótese trantibial modular em titânio, com liner em anéis, pé em fibra de carbono, enca",2023-11-20T07:00:40,2023-11-20T09:00:00,00394452000103
+00394452000103-1-013370/2023,16041305000492023,00049,2023,Prestação do serviço de engenharia para Construção de Medição Agrupada para 03 (três) unidades consu,2023-11-23T12:38:16,2023-11-23T10:00:00,00394452000103
+00394452000103-1-013647/2023,16014805000092023,00009,2023,Contratação de serviço continuado de Limpeza e Conservação bem como postos de trabalho para as depen,2023-11-29T07:06:15,2023-11-29T09:30:00,00394452000103
+00394452000103-1-013706/2023,16032205000642023,00064,2023,Contratação de serviços continuados de manutenção preventiva e corretiva de elevadores e monta carga,2023-11-30T07:03:56,2023-12-01T08:00:00,00394452000103
 00394460000141-1-001085/2023,17013105000112023,00011,2023,Contratação de pessoa jurídica para execução de Reforma Geral do Complexo denominado Depósito da Vil,2023-10-10T07:03:13,2023-10-10T09:00:00,00394460000141
 00394460000141-1-001109/2023,17002505000072023,00007,2023,Contratação de pessoa jurídica para prestação de serviços continuados de vigilância e segurança patr,2023-10-16T07:05:15,2023-10-16T08:30:00,00394460000141
 00394460000141-1-001142/2023,17026205000022023,00002,2023,"Contratação de serviços comuns de engenharia de manutenção predial preventiva, corretiva e sob deman",2023-10-19T07:04:33,2023-10-19T08:00:00,00394460000141
@@ -223,6 +241,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394494000136-1-000692/2023,20036405000072023,00007,2023,"Republicação de Edital, tendo em vista o resultado FRACASSADO do Pregão Eletrônico n. 04/2023-SR/PF/",2023-10-26T07:05:34,2023-10-26T09:00:00,00394494000136
 00394494000136-1-000717/2023,20037205000192023,00019,2023,Aquisição de Móveis para a FICCO/DRPJ/SR/PF/RS,2023-11-03T07:02:43,2023-11-03T09:00:00,00394494000136
 00394494000136-1-000718/2023,20037205000092023,00009,2023,Execução de nova rede de dados para a Delegacia de Polícia Federal em Rio Grande/RS,2023-11-03T07:04:00,2023-11-03T09:00:00,00394494000136
+00394494000136-1-000728/2023,20040605000152023,00015,2023,Contratação de Serviços de buffet para realização de eventos corporativos de interesse da Diretoria ,2023-11-08T07:00:52,2023-11-08T08:00:00,00394494000136
 00394494010441-1-000238/2023,20012605000012023,00001,2023,Contratação de empresa especializada de engenharia ou arquitetura para execução dos serviços de manu,2023-08-04T07:01:01,2023-08-04T08:00:00,00394494010441
 00394494010441-1-000317/2023,20012105000112023,00011,2023,"Aquisição de água mineral, gás GLP, café, açúcar e adoçante para a sede da SPRF-GO, 07 (sete) delega",2023-09-25T07:00:55,2023-09-25T08:00:00,00394494010441
 00394494010441-1-000350/2023,20012505000042023,00004,2023,Objeto da presente licitação é a prestação do serviço de Tratador de Animais para atender a demanda ,2023-10-16T07:01:40,2023-10-16T08:00:00,00394494010441
@@ -270,6 +289,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394502000144-1-011019/2023,78933005000042023,00004,2023,Aquisição de aparelhos de ar condicionado,2023-11-14T07:00:05,2023-11-14T09:30:00,00394502000144
 00394502000144-1-011020/2023,78470005000092023,00009,2023,"Contratação de empresa para execução dos serviços de coleta, transporte e destinação final de Resídu",2023-11-14T07:00:43,2023-11-14T09:00:00,00394502000144
 00394502000144-1-011028/2023,76574105000472023,00047,2023,Aquisição de Encapsuladora semiautomática com polidora e selecionadora de cápsulas.,2023-11-14T07:10:22,2023-11-14T09:00:00,00394502000144
+00394502000144-1-011469/2023,79150005000022023,00002,2023,Contratação do serviço que consiste na manutenção e reparo em ELLSS (Emergency Life Support Store) P,2023-11-20T07:05:14,2023-11-20T09:30:00,00394502000144
 00394544000185-1-000222/2023,25703305000122023,00012,2023,O objeto do presente instrumento é a contratação de empresa especializada na prestação serviços cont,2023-05-08T07:02:55,2023-05-08T08:00:00,00394544000185
 00394544000185-1-000401/2023,25005705001512023,00151,2023,"Contratação de Serviços de Alimentação e Nutrição Hospitalar a Pacientes, Acompanhantes, Residentes,",2023-06-30T07:04:28,2023-07-14T08:00:00,00394544000185
 00394544000185-1-000713/2023,25700305000432023,00043,2023,Aquisição de sistema de identificação automatizada por espectrometria de massa MALDI-TOF,2023-09-08T07:01:06,2023-09-08T08:00:00,00394544000185
@@ -289,9 +309,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00394544000185-1-001032/2023,25005705001862023,00186,2023,Aquisição de MEDICAMENTOS PADRONIZADOS,2023-10-31T07:06:57,2023-10-31T08:30:00,00394544000185
 00394544000185-1-001073/2023,25704105000152023,00015,2023,"Registro de preços para a eventual aquisição de fórmulas infantis e suplementos nutricionais, para a",2023-11-08T07:09:04,2023-11-08T08:30:00,00394544000185
 00394544000185-1-001079/2023,25704505000172023,00017,2023,Contratação de empresa especializada para prestação de serviço de vigilância e segurança armada a se,2023-11-09T07:07:53,2023-11-09T08:00:00,00394544000185
+00394544000185-1-001103/2023,25006105000392023,00039,2023,Prestação de serviço de monitorização individual aos servidores profissionalmente expostos à radiaçã,2023-11-14T07:05:35,2024-03-06T09:00:00,00394544000185
+00394544000185-1-001114/2023,25700305000622023,00062,2023,Aquisição de insumos para uso laboratorial,2023-11-16T07:07:35,2023-11-16T08:00:00,00394544000185
 00394684000153-1-000173/2023,39300305003392023,00339,2023,"Contratação de serviços contínuos de condução veicular, na função de motorista, a serem executados c",2023-08-07T07:03:02,2023-09-08T08:00:00,00394684000153
 00394684000153-1-000308/2023,92624105000132023,00013,2023,"Registro de Preços para eventual aquisição de Alimentos Para Animais, Sementes, Mudas de Plantas e I",2023-10-02T07:04:22,2023-10-11T08:00:00,00394684000153
 00394684000153-1-000361/2023,92631405000182023,00018,2023,"Aquisição de eletrodomésticos (refrigerador e frigobar), mediante Sistema de Registro de Preços, con",2023-10-27T07:07:53,2023-10-27T08:00:00,00394684000153
+00394684000153-1-000375/2023,92624105000162023,00016,2023,Aquisição de vidraria destinados à implantação do laboratório de aquicultura.,2023-11-06T07:05:53,2023-11-06T08:30:00,00394684000153
 00396895000125-1-000196/2023,13010305000022023,00002,2023,Contratação de empresa para prestação de serviços continuados de Gerenciamento de Frota para forneci,2023-08-14T07:03:31,2023-10-19T08:30:00,00396895000125
 00396895000125-1-000231/2023,13001105000062023,00006,2023,"Contratação de empresa especializada, cujo objeto é a prestação de serviço continuado de vigilância ",2023-09-01T07:05:45,2023-09-01T08:00:00,00396895000125
 00396895000125-1-000239/2023,13010205000062023,00006,2023,Aquisição de Kits e Insumos de Biologia Molecular em Proveito da SELAB/LFDA-SP - IRP 00007/2023,2023-09-05T07:00:20,2023-09-05T09:00:00,00396895000125
@@ -302,6 +325,8 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00402552000126-1-000399/2023,11321105000022023,00002,2023,"Contratação de prestação de serviços de manutenção preventiva, qualificação e manutenção corretiva e",2023-10-27T07:03:55,2023-10-27T08:00:00,00402552000126
 00418993000116-1-000036/2023,30300105000102023,00010,2023,Contratação de serviços continuados de transporte terrestre de passageiros em Representação do Conse,2023-10-20T07:04:48,2023-10-20T09:00:00,00418993000116
 00418993000116-1-000037/2023,30300105000112023,00011,2023,Contratação de empresa especializada na prestação de serviços de hospedagem (agência de turismo) - c,2023-11-03T07:02:15,2023-11-06T09:00:00,00418993000116
+00418993000116-1-000038/2023,30300105000122023,00012,2023,"Contratação de empresa especializada em serviços gráficos, sob demanda, para o fornecimento de impre",2023-11-03T07:02:21,2023-11-03T09:00:00,00418993000116
+00418993000116-1-000042/2023,30300105000132023,00013,2023,"Contratação de empresa especializada em serviços gráficos, sob demanda, para o fornecimento de impre",2023-11-22T07:07:46,2023-11-22T09:00:00,00418993000116
 00444232000139-1-000095/2023,16800705000182023,00018,2023,Contratação de empresa especializada para prestação de serviços de controle de vetores e pragas urba,2023-09-15T07:00:02,2023-09-15T08:00:00,00444232000139
 00488478000102-1-000084/2023,05000105000522023,00052,2023,Aquisição de acessórios para crachá e suprimentos para impressão,2023-08-31T07:00:51,2023-08-31T09:00:00,00488478000102
 00488478000102-1-000090/2023,05000105000752023,00075,2023,"Contratação de subscrições do banco de dados SingleStore, incluindo atualizações e suporte técnico p",2023-09-06T09:10:52,2023-09-06T09:00:00,00488478000102
@@ -316,7 +341,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00488478000102-1-000155/2023,05000105001142023,00114,2023,"Aquisição de mapotecas, armário do tipo corta-fogo e multiferramenta oscilante",2023-10-24T07:03:36,2023-10-24T09:00:00,00488478000102
 00488478000102-1-000156/2023,05000105001102023,00110,2023,Contratação de empresa especializada para fornecimento de solução de Web Application Firewall (WAF) ,2023-10-24T07:04:40,2023-10-24T09:00:00,00488478000102
 00488478000102-1-000162/2023,05000105001282023,00128,2023,Aquisição de material de expediente - canetas esferográficas,2023-10-31T07:01:59,2023-10-31T08:00:00,00488478000102
+00488478000102-1-000166/2023,05000105001162023,00116,2023,Aquisição de fogão a gás para o Superior Tribunal de Justiça,2023-11-06T07:06:31,2023-11-06T08:00:00,00488478000102
 00489828000155-1-000094/2023,17060705000192023,00019,2023,"Contratação de serviços continuados de Assistente Administrativo (escritório), a serem executados co",2023-10-10T07:07:07,2023-10-10T08:00:00,00489828000155
+00489828000155-1-000128/2023,17060705000232023,00023,2023,Serviços de clipping para monitoramento de publicações de interesse do Ministério da Gestão e Inovaç,2023-11-27T07:06:07,2023-11-27T08:00:00,00489828000155
 00508903000188-1-000979/2023,09002005000292023,00029,2023,Registro de Preços para aquisição de Materiais de Informática (Toners) para a Seção Judiciária do Ri,2023-09-15T07:01:16,2023-09-15T09:00:00,00508903000188
 00508903000188-1-001039/2023,09005905000032023,00003,2023,Aquisição de 40 (quarenta) estações de alta performance - workstations,2023-09-25T07:06:25,2023-10-17T08:00:00,00508903000188
 00508903000188-1-001092/2023,09001005000082023,00008,2023,Registro de preço para aquisição e instalação de servidores de rack para o datacenter da Justiça Fed,2023-09-29T07:02:11,2023-09-29T08:00:00,00508903000188
@@ -342,6 +369,10 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00508903000188-1-001332/2023,09003905000152023,00015,2023,"Registro de preços, visando aquisição futura e eventual de material permanente para a Seção Judiciár",2023-10-31T07:08:48,2023-10-31T08:00:00,00508903000188
 00508903000188-1-001345/2023,09000605000262023,00026,2023,"Registro de preços para eventual aquisição de certificações digitais, visitas técnicas e tokens.",2023-11-01T07:05:02,2023-11-01T09:00:00,00508903000188
 00508903000188-1-001372/2023,09003905000162023,00016,2023,Contratação de empresa especializada em serviços de engenharia para reforma e ampliação do refeitóri,2023-11-07T07:05:26,2023-11-07T08:00:00,00508903000188
+00508903000188-1-001388/2023,09005905000132023,00013,2023,Contratação exclusiva de Microempresa/Empresa de Pequeno Porte (ME/EPP) para fornecimento de 40 (qua,2023-11-09T07:08:07,2023-11-09T08:00:00,00508903000188
+00508903000188-1-001422/2023,09001205000562023,00056,2023,"Contratação de empresa para prestação de serviços contínuos de fornecimento de caixas estacionárias,",2023-11-16T07:06:53,2023-11-16T08:00:00,00508903000188
+00508903000188-1-001440/2023,09001305000162023,00016,2023,"Contratação exclusiva de Microempresa/Empresa de Pequeno Porte (ME/EPP), de empresa especializada pa",2023-11-20T07:06:04,2023-11-20T08:00:00,00508903000188
+00508903000188-1-001484/2023,09001405000282023,00028,2023,Contratação de empresa para prestação de serviços continuados de manutenção preventiva e corretiva e,2023-11-28T07:02:32,2023-11-28T08:00:00,00508903000188
 00509018000113-1-000595/2023,07000105000312023,00031,2023,"Aquisição de Solução de Backup em Disco, Solução de Backup em Fita, Cartuchos de fita magnética LTO-",2023-07-07T07:00:57,2023-09-01T08:00:00,00509018000113
 00509018000113-1-000773/2023,07001405000322023,00032,2023,Aquisição materiais de higiene e limpeza,2023-07-31T07:03:57,2023-07-31T08:00:00,00509018000113
 00509018000113-1-000969/2023,07002105000182023,00018,2023,"Aquisição de mobiliário, sob demanda, para fornecimento contínuo.",2023-08-23T07:03:57,2023-08-23T12:00:00,00509018000113
@@ -396,8 +427,15 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00509018000113-1-001599/2023,07002005000672023,00067,2023,Aquisição de envelopes personalizados para as Eleições de 2024,2023-10-27T07:01:57,2023-10-27T08:00:00,00509018000113
 00509018000113-1-001620/2023,07000105000482023,00048,2023,Aquisição e assinatura de ferramenta de pesquisa de preços para 10 (dez) usuários e 3 (três) acessos,2023-10-30T07:02:11,2023-10-30T08:00:00,00509018000113
 00509018000113-1-001644/2023,07000805000652023,00065,2023,A contratação de serviços de lavagem e limpeza de fachadas externas do edifício-sede do Tribunal Reg,2023-11-01T07:04:35,2023-11-01T08:00:00,00509018000113
+00509018000113-1-001645/2023,07001405000552023,00055,2023,Prestação de serviços de implantação e operacionalização de sistema informatizado para permitir que ,2023-11-01T07:05:48,2023-11-01T08:00:00,00509018000113
+00509018000113-1-001660/2023,07000405000392023,00039,2023,Registro de Preços de material permanente (urnas em lona),2023-11-07T07:00:11,2023-11-07T08:00:00,00509018000113
 00509018000113-1-001678/2023,07000805000662023,00066,2023,"A contratação de serviços continuados de avaliação clínica, emissão de atestados de saúde ocupaciona",2023-11-09T07:05:58,2023-11-09T08:00:00,00509018000113
 00509018000113-1-001687/2023,07002105000322023,00032,2023,Aquisição de eletrodomésticos.,2023-11-10T07:01:27,2023-11-10T12:00:00,00509018000113
+00509018000113-1-001689/2023,07001605000412023,00041,2023,Contratação de empresa para o fornecimento de licenças da VMware para implantação do site backup do ,2023-11-10T07:04:33,2023-11-10T08:00:00,00509018000113
+00509018000113-1-001725/2023,07000805000672023,00067,2023,"Escolha da proposta mais vantajosa para a contratação de serviços continuados de instalação, desinst",2023-11-14T07:07:49,2023-11-14T08:00:00,00509018000113
+00509018000113-1-001745/2023,07001705000352023,00035,2023,Aquisição de condicionadores de ar de janela.,2023-11-16T07:07:02,2023-11-16T08:00:00,00509018000113
+00509018000113-1-001803/2023,07001705000392023,00039,2023,Aquisição de veículos.,2023-11-22T07:05:47,2023-11-22T08:00:00,00509018000113
+00509018000113-1-001877/2023,07001705000432023,00043,2023,Aquisição de base de sustentação com distribuição de tomadas elétricas para preparo e inseminação de,2023-11-29T07:05:14,2023-11-29T08:00:00,00509018000113
 00509968000148-1-000958/2023,08000705000202023,00020,2023,"Contratação de empresa especializada para prestação de serviços de monitoramento, catalogação e disp",2023-07-13T07:02:26,2023-08-09T08:00:00,00509968000148
 00509968000148-1-001320/2023,08001005000612023,00061,2023,"Aquisição de dispensadores (de papel toalha, papel higiênico cai-cai, papel higiênico rolão e sabone",2023-08-22T07:05:21,2023-08-22T08:00:00,00509968000148
 00509968000148-1-001400/2023,08001005000622023,00062,2023,Contratação de pessoa jurídica para a prestação de serviços técnicos de manutenção preventiva e corr,2023-08-29T07:04:12,2023-08-29T08:00:00,00509968000148
@@ -417,9 +455,13 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 00530279000115-1-000120/2023,02000105000972023,00097,2023,Contratação de empresa especializada para a prestação de serviços de manutenção preventiva trimestra,2023-11-06T07:01:08,2023-11-07T08:00:00,00530279000115
 00530279000115-1-000121/2023,02000105000982023,00098,2023,"Aquisição de 1 (um) Sistema de Transmissão de Rádio FM (36kW) com fornecimento, instalação, configur",2023-11-08T07:04:19,2023-11-08T08:00:00,00530279000115
 00662270000168-1-000037/2023,18302305000142023,00014,2023,"Contratação de serviços de despacho aduaneiro e de desembaraço, englobando os serviços de assessoram",2023-09-25T07:03:11,2023-09-25T08:00:00,00662270000168
+00662270000168-1-000051/2023,18303905000092023,00009,2023,"Aquisição de Balança eletrônica, capacidade igual ou maior que 220g, d = 0,0001 g",2023-11-09T07:07:10,2023-11-09T08:00:00,00662270000168
 00662270000168-1-000054/2023,18302305000312023,00031,2023,O objeto da presente licitação é a contratação de empresa para prestação dos serviços de locação de ,2023-11-13T07:07:17,2023-11-13T08:00:00,00662270000168
 01263896000164-1-000712/2023,24013705000102023,00010,2023,Aquisição de 01(um) Compressor de Ar Parafuso do tipo Industrial para o Centro de Tecnologias Estrat,2023-10-16T07:03:03,2023-10-16T08:00:00,01263896000164
+01263896000164-1-000843/2023,24013705000132023,00013,2023,"Aquisição de equipamento de Pontos de Acesso Wireless, incluído suporte técnico e garantia para todo",2023-11-13T07:05:10,2023-11-13T08:00:00,01263896000164
+01263896000164-1-000863/2023,24013705000142023,00014,2023,"Aquisição de Nobreaks UPS nas especificações, quantidades, condições e exigências estabelecidas no E",2023-11-16T07:11:37,2023-11-16T08:00:00,01263896000164
 01263896000164-1-000871/2023,24013705000092023,00009,2023,Registro de preços para eventual aquisição de Aparelhos de Ar Condicionado modelo Split Hi Wall Dual,2023-11-17T07:03:22,2023-11-17T08:00:00,01263896000164
+01264266000104-1-000004/2023,38913805000042023,00004,2023,Contratação de empresa para atuar como Operadora de Plano de Saúde ou Seguradora de Assistência à Sa,2023-11-17T07:08:26,2023-11-17T08:00:00,01264266000104
 02030715000112-1-000139/2023,41301005000032023,00003,2023,"Contratação de serviços continuados de limpeza, conservação e higienização predial, com fornecimento",2023-09-29T07:05:53,2023-09-29T08:00:00,02030715000112
 02030715000112-1-000143/2023,41300105000142023,00014,2023,Prestação de serviços de exames médicos periódicos.,2023-10-10T07:00:24,2023-10-10T08:00:00,02030715000112
 02030715000112-1-000145/2023,41300105000152023,00015,2023,Aquisição de 239 (duzentos e trinta e nove) baterias recarregáveis que estão no fim de sua vida útil,2023-10-11T07:00:25,2023-10-11T08:00:00,02030715000112
@@ -458,6 +500,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 03659166001931-1-000172/2023,19311205000032023,00003,2023,Contratação de empresa especializada para prestação de serviços de assistência técnica em aparelhos ,2023-10-30T07:08:11,2023-10-30T08:00:00,03659166001931
 03659166001931-1-000181/2023,19312405000052023,00005,2023,"Serviços de mão de obra exclusiva para o cargo de Tratador de Animal (CBO-6230-20). Diurno, jornada ",2023-11-08T07:08:54,2023-11-08T10:00:00,03659166001931
 03659166001931-1-000184/2023,19311205000042023,00004,2023,"Contratação de empresa de especializada para prestar, sob demanda, serviços de manutenção predial co",2023-11-09T07:05:03,2023-11-09T08:00:00,03659166001931
+03659166001931-1-000203/2023,19309905000232023,00023,2023,Registro de preços para eventual aquisição de materiais e equipamentos diversos (linha branca) visan,2023-11-21T07:06:56,2023-11-21T08:00:00,03659166001931
+03659166001931-1-000208/2023,19309905000252023,00025,2023,Registro de preços para eventual aquisição de materiais e equipamentos diversos (linha branca) visan,2023-11-23T12:37:13,2023-11-23T08:00:00,03659166001931
+03983541000175-1-000062/2023,45386005000082023,00008,2023,O objeto desta licitação consiste na seleção da proposta apta a gerar o resultado de contratação mai,2023-11-17T07:09:29,2023-12-06T13:00:00,03983541000175
 04312369000190-1-000038/2023,92643005000242023,00024,2023,Contratação de empresa especializada para a prestação de serviços de controle de vetores e pragas ur,2023-10-10T07:00:41,2023-10-10T08:00:00,04312369000190
 04667846000130-1-000017/2023,92623505000152023,00015,2023,Registro de preços para aquisição de móveis para atender as necessidades do Conselho Regional de Enf,2023-09-27T07:01:35,2023-09-27T09:00:00,04667846000130
 04892707000100-1-000313/2023,39301105004672023,00467,2023,Contratação de empresa especializada para a execução dos serviços da reforma da Unidade Local de Uru,2023-10-18T07:00:32,2023-10-18T08:30:00,04892707000100
@@ -496,10 +541,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 05245375000135-1-000054/2023,92607905000352023,00035,2023,"Contratação dos serviços de troca de telhamento, impermeabilização, estruturas; serralheria. automat",2023-09-05T07:03:13,2023-09-05T08:00:00,05245375000135
 05245375000135-1-000057/2023,92607905000382023,00038,2023,Aquisição de equipamentos de vídeo para a Divisão de Inteligência (DINT) subordinada ao Subcomando d,2023-09-20T07:04:22,2023-09-20T08:00:00,05245375000135
 05245375000135-1-000064/2023,92607905000402023,00040,2023,"Aquisição de 10 (dez) aeronaves remotamente pilotadas (drones), de acordo com as especificações técn",2023-10-11T07:04:10,2023-10-11T08:00:00,05245375000135
+05245375000135-1-000080/2023,92607905000502023,00050,2023,Constituição de Ata de Registro de Preços para aquisição de materiais de escritório,2023-11-10T07:06:53,2023-11-10T08:00:00,05245375000135
 05288790000176-1-000123/2023,92512505000362023,00036,2023,Aquisição de Medicamentos,2023-09-12T07:00:16,2023-09-12T08:00:00,05288790000176
 05288790000176-1-000135/2023,92512505000382023,00038,2023,Aquisição de equipamentos audiovisuais para a Assessoria de Comunicação da Presidência do Tribunal d,2023-09-19T07:00:17,2023-09-19T08:00:00,05288790000176
 05288790000176-1-000149/2023,92512505000412023,00041,2023,"Aquisição de aparelho celular tipo smartphone para uso de Desembargadores, Magistrados e Secretarias",2023-10-03T07:02:17,2023-10-03T08:00:00,05288790000176
 05288790000176-1-000191/2023,92512505000452023,00045,2023,Aquisição e montagem de mobília fabricada (sob medida) para os Gabinetes dos Desembargadores Louriva,2023-10-23T07:00:28,2023-10-23T08:00:00,05288790000176
+05288790000176-1-000229/2023,92512505000512023,00051,2023,Registro de preços para eventual prestação de serviços de transporte terrestre ou agenciamento/inter,2023-11-24T07:00:39,2023-11-24T08:00:00,05288790000176
 05465986000199-1-000013/2023,56001005000042023,00004,2023,Contratação de serviços de limpeza e conservação predial que compreenderá o fornecimento de uniforme,2023-08-23T07:01:00,2023-08-23T08:00:00,05465986000199
 05526783000165-1-000038/2023,55000505000142023,00014,2023,"O objeto da presente licitação é o registro de preços para aquisição de cestas de alimentos, voltado",2023-08-02T07:04:45,2023-08-02T09:00:00,05526783000165
 05526783000165-1-000055/2023,55000505000192023,00019,2023,"O objeto da presente licitação é a prestação do serviço de almoxarifes, carregadores e montadores pa",2023-10-11T07:07:14,2023-10-11T09:00:00,05526783000165
@@ -516,6 +563,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 06981344000105-1-000097/2023,92645405000592023,00059,2023,Formação de Registro de Preços para aquisição de 92 (noventa e dois) módulos porta pallet's com divi,2023-09-21T07:07:13,2023-09-21T08:00:00,06981344000105
 06981344000105-1-000102/2023,92645405000602023,00060,2023,Formação de Registro de Preços para eventual aquisição de alimentação preparada e semipreparada – re,2023-09-28T07:04:07,2023-09-28T08:00:00,06981344000105
 06981344000105-1-000104/2023,92645405000612023,00061,2023,"Formação de Registro de Preços para aquisição de material permanente (caixas organizadoras, empilhad",2023-09-29T07:07:46,2023-09-29T08:00:00,06981344000105
+06981344000105-1-000114/2023,92645405000652023,00065,2023,Formação de Registro de Preços com vistas à eventual contratação de empresa especializada para prest,2023-11-01T07:02:24,2023-11-01T08:00:00,06981344000105
+07135601000150-1-000012/2023,38942105000142023,00014,2023,Aquisição de veículos para atender às demandas do Conselho Regional de Engenharia e Agronomia do Cea,2023-11-09T07:00:55,2023-11-09T08:00:00,07135601000150
+07135601000150-1-000013/2023,38942105000132023,00013,2023,"Contratação de empresa especializada na prestação de serviços de comunicação de dados, através do fo",2023-11-09T07:00:57,2023-11-28T08:00:00,07135601000150
 07272636000131-1-000026/2023,15304505000442023,00044,2023,"O registro de preços para aquisição de acessórios eletrônicos para a Biblioteca Universitária, a qua",2023-09-11T07:01:27,2023-09-11T08:00:00,07272636000131
 07954480000179-1-000419/2023,94300105008212023,00821,2023,O objeto da presente licitação é o Registro de Preços para futuras e eventuais aquisições de Reagent,2023-07-10T07:00:26,2023-07-11T08:00:00,07954480000179
 07954480000179-1-000442/2023,94300105009512023,00951,2023,"Registro de Preços para futuras e eventuais aquisições de Material Médico Hospitalar, nas condições ",2023-07-12T07:00:15,2023-07-13T08:00:00,07954480000179
@@ -558,15 +608,22 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 07954480000179-1-002205/2023,92648405000462023,00046,2023,Registro de preços para futuras contratações de empresas para confecção e fornecimento de artigos de,2023-10-18T07:05:09,2023-10-18T08:00:00,07954480000179
 07954480000179-1-002231/2023,94300105012372023,01237,2023,O objeto da presente licitação é o Registro de Preços para futuras e eventuais aquisições de Insumos,2023-10-19T07:02:46,2023-10-20T08:00:00,07954480000179
 07954480000179-1-002260/2023,92648405000472023,00047,2023,"Registro de preços para futuro fornecimento e instalação de toldos, tipo sombreador, para estacionam",2023-10-20T07:05:14,2023-10-20T08:00:00,07954480000179
+07954480000179-1-002643/2023,94300105015092023,01509,2023,"Aquisição de Extratos Alergênicos para testes cutâneos e imunoterapia subcutânea, nas condições esta",2023-11-23T07:00:29,2023-11-24T08:00:00,07954480000179
+07954480000179-1-002683/2023,94300105015102023,01510,2023,O objeto da presente licitação é o Registro de Preços para futuras e eventuais aquisições de Materia,2023-11-30T07:00:33,2024-01-18T08:00:00,07954480000179
 08027948000142-1-000003/2023,92660305000042023,00004,2023,"Locação VEÍCULO(s) do tipo MINIVAN, com 04 (quatro) portas e 07 (sete) lugares, sem motorista e sem ",2023-08-07T07:00:35,2023-08-07T08:00:00,08027948000142
+08027948000142-1-000005/2023,92660305000052023,00005,2023,A presente licitação tem por objetivo a escolha da proposta mais vantajosa para a Contratação de emp,2023-11-24T07:04:20,2023-11-24T08:00:00,08027948000142
 08241739000105-1-000028/2023,92554305000092023,00009,2023,Aquisição de itens de limpeza urgentes,2023-09-28T07:08:19,2023-09-28T08:00:00,08241739000105
 08241739000105-1-000039/2023,92554305000052023,00005,2023,"Contratação de empresa para prestação de serviços de fornecimento de material bibliográfico, com ent",2023-11-03T07:03:22,2023-11-03T08:00:00,08241739000105
+08241739000105-1-000040/2023,92554305000122023,00012,2023,Registro de preços das propostas mais vantajosas para aquisição de materiais de limpeza.,2023-11-08T07:09:02,2023-11-08T08:00:00,08241739000105
+08241739000105-1-000041/2023,92554305000102023,00010,2023,"Contratação de empresa especializada na prestação de serviço continuado de coleta, transporte, trata",2023-11-09T07:09:39,2023-11-09T08:00:00,08241739000105
 08434600000170-1-000008/2023,92964705000092023,00009,2023,"Contratação de empresa especializada em locação de computadores, locação de impressoras, outsourcing",2023-10-27T07:08:54,2023-10-27T08:00:00,08434600000170
 08434600000170-1-000011/2023,92964705000102023,00010,2023,Aquisição de gêneros alimentícios.,2023-11-07T07:07:00,2023-11-07T08:00:00,08434600000170
+08434600000170-1-000013/2023,92964705000112023,00011,2023,Aquisição de material de copa e cozinha.,2023-11-10T07:03:55,2023-11-10T08:00:00,08434600000170
 08761124000100-1-000455/2023,98198105001182023,00118,2023,Contratação de pessoa jurídica para o fornecimento de refeição tipo café da manhã para os garis da S,2023-08-29T07:04:08,2023-08-29T08:00:00,08761124000100
 08761124000100-1-000589/2023,98198105001282023,00128,2023,Fornecimento de fardamentos para os servidores da Secretaria de Serviços Urbanos e Meio Ambiente da ,2023-09-28T07:07:05,2023-09-28T08:00:00,08761124000100
 08829974000194-1-000049/2023,44303305000132023,00013,2023,Contratação de serviços de porteiro/vigia nas dependências da sede do Instituto Chico Mendes de Cons,2023-10-09T07:05:57,2023-10-09T08:00:00,08829974000194
 08829974000194-1-000057/2023,44304805000022023,00002,2023,Contratação de empresa especializada na prestação de serviços de garageamento náutico incluindo serv,2023-10-31T07:05:44,2023-10-31T08:45:00,08829974000194
+08829974000194-1-000064/2023,44303605000072023,00007,2023,Contratação de serviços contínuos com regime de dedicação exclusiva de mão de obra nas categorias de,2023-11-10T07:06:40,2023-11-10T08:00:00,08829974000194
 09341233000122-1-000134/2023,15435905000422023,00042,2023,"Pregão Eletrônico para aquisição de Material de Consumo: Proteção e Segurança, conforme condições, q",2023-10-19T07:03:30,2023-10-19T08:00:00,09341233000122
 09341233000122-1-000136/2023,15435905000402023,00040,2023,Pregão eletrônico para a aquisição de Materiais de consumo - MATERIAIS DE LIMPEZA E PRODUTOS DE HIGI,2023-10-23T07:03:30,2023-10-23T08:00:00,09341233000122
 09341233000122-1-000147/2023,15435905000262023,00026,2023,Pregão eletrônico é a escolha da proposta mais vantajosa para a contratação de Equipamentos de rede ,2023-10-31T07:01:26,2023-10-31T08:00:00,09341233000122
@@ -593,6 +650,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 10662072000158-1-000024/2023,15812705000422023,00042,2023,Registro de preço para eventual aquisição de materiais químicos para o Curso de Estética do IFFar Ca,2023-09-28T07:00:10,2023-09-28T08:00:00,10662072000158
 10662072000158-1-000033/2023,15812705000492023,00049,2023,Contratação de pessoa jurídica para a prestação de Serviço de Telefonia Fixa Comutada – STFC (fixo -,2023-10-31T07:06:47,2023-11-10T08:00:00,10662072000158
 10673078000120-1-000052/2023,15813205000192023,00019,2023,"Contratação de prestação do serviço, sob demanda, de capina, roçagem manual e mecanizada em solo nat",2023-10-19T07:00:22,2023-10-19T08:00:00,10673078000120
+10673078000120-1-000066/2023,15813205000272023,00027,2023,"Contratação de serviços comuns de engenharia sob demanda, para assistência técnica e manutenção em c",2023-11-20T07:06:07,2024-03-26T08:00:00,10673078000120
 10723648000140-1-000134/2023,15812305000162023,00016,2023,Aquisição de material de expediente para as unidades do IF Sudeste MG.,2023-10-20T07:03:31,2023-10-20T09:00:00,10723648000140
 10724903000179-1-000153/2023,15843505000052023,00005,2023,Aquisição de materiais odontológicos para suprir as necessidades do consultório odontológico do IF B,2023-10-24T07:01:07,2023-10-24T08:00:00,10724903000179
 10724903000179-1-000159/2023,15589105000042023,00004,2023,"Aquisição de trator de 25cv e implemento agrícolas para o IF Baiano – campus Alagoinhas, nos termos ",2023-11-07T07:03:51,2023-11-07T08:00:00,10724903000179
@@ -607,21 +665,26 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 10744098000145-1-000056/2023,15832005000132023,00013,2023,"Contratação de serviços terceirizados, a serem executados com regime de dedicação exclusiva de mão d",2023-10-16T07:04:12,2023-10-16T08:00:00,10744098000145
 10763998000130-1-000053/2023,15851205000032023,00003,2023,"Contratação de empresa especializada nos serviços de Engenharia e Arquitetura, para a elaboração de ",2023-11-08T07:09:06,2023-11-08T08:00:00,10763998000130
 10763998000130-1-000055/2023,15851205000022023,00002,2023,Aquisição de materiais permanentes de TI (Tecnologia da Informação),2023-11-13T07:05:31,2023-11-13T08:00:00,10763998000130
+10764033000161-1-000004/2023,38918405000042023,00004,2023,"Aquisição de veículo, SUV, para atendimento das atividades de fiscalização do Conselho Regional de M",2023-11-06T07:03:49,2023-11-06T08:00:00,10764033000161
 10784782000150-1-000293/2023,15814405000292023,00029,2023,O objeto da presente licitação é a escolha da proposta mais vantajosa para a aquisição de materiais ,2023-08-18T07:02:34,2023-08-18T08:00:00,10784782000150
 10784782000150-1-000381/2023,15814405000312023,00031,2023,Aquisição de vidrarias e insumos para laboratório. Processo: 23181.001740.2023-12,2023-10-11T07:07:05,2023-10-11T08:30:00,10784782000150
 10784782000150-1-000407/2023,15814405000762023,00076,2023,Aquisição de Gás Liquefeito de Petróleo (GLP),2023-11-01T07:03:24,2023-11-01T08:00:00,10784782000150
 10806496000149-1-000013/2023,15814605000412023,00041,2023,Registro de Preços para contratação de empresa especializada para fornecimento de materiais (element,2023-07-24T07:03:22,2023-10-26T08:00:00,10806496000149
 10806496000149-1-000060/2023,15814605000732023,00073,2023,"Aquisição de equipamentos de comunicação, multimídia, áudio, vídeo, som, conforme condições e exigên",2023-11-06T07:05:37,2023-11-06T08:00:00,10806496000149
 10817343000105-1-000042/2023,15814805000552023,00055,2023,"Prestação de serviços de limpeza e conservação, a serem executados com regime de dedicação exclusiva",2023-09-27T07:01:38,2023-10-17T08:00:00,10817343000105
+10838653000106-1-000792/2023,15842505000212023,00021,2023,"Registro de preços para eventual aquisição de insumos para as unidades do campo (vacinas, medicament",2023-11-20T07:06:15,2023-11-20T08:00:00,10838653000106
 10882594000165-1-000270/2023,15815405195832023,19583,2023,"Aquisição de peças para upgrade de computadores do Instituto Federal de Educação, Ciência e Tecnolog",2023-10-03T07:07:14,2023-10-02T10:00:00,10882594000165
 10882594000165-1-000327/2023,15815405187112023,18711,2023,Aquisição Access Point Wireless,2023-10-31T07:02:29,2023-10-31T08:00:00,10882594000165
 10882594000165-1-000344/2023,15815405207112023,20711,2023,Prestação de serviços continuados de manutenção predial,2023-11-10T07:00:54,2023-11-10T08:00:00,10882594000165
+10882594000165-1-000371/2023,15815405227112023,22711,2023,Aquisição de 10 mil unidades de nectar de frutas - tangerina.,2023-11-27T07:09:07,2023-11-27T08:00:00,10882594000165
 10898596000142-1-000118/2023,34302005000032023,00003,2023,Contratação de serviços de execução de proj. de instal. de CHILLER - Resfriador de Líquido com compr,2023-10-03T07:12:39,2023-10-03T10:00:00,10898596000142
 10898596000142-1-000144/2023,42303305000082023,00008,2023,Contratação de empresa com vistas à instalação de cortinas nas galerias do circuito de exposições de,2023-11-03T07:04:37,2023-11-03T08:00:00,10898596000142
+10898596000142-1-000156/2023,42300205000112023,00011,2023,Contratação de pessoa jurídica especializada para prestação de serviços continuados de manutenção pr,2023-11-10T07:04:05,2023-11-10T08:00:00,10898596000142
 11402887000160-1-000086/2023,15851605111052023,11105,2023,Aquisição de insumos alimentícios a para execução das aulas práticas do curso técnico em alimentos d,2023-09-13T07:01:23,2023-10-23T08:00:00,11402887000160
 11402887000160-1-000102/2023,15851605211152023,21115,2023,CONTRATAÇÃO DE SERVIÇO DE OUTSOURCING DE IMPRESSÃO - LOCAÇÃO DE EQUIPAMENTO MAIS PÁGINA IMPRESSA par,2023-10-05T07:02:50,2023-10-05T08:00:00,11402887000160
 11806275000133-1-000042/2023,15865805000122023,00012,2023,"Aquisição de solução de rede sem fio, incluindo Controladora Wireless virtual, licenças para Access ",2023-10-11T07:03:49,2023-10-11T08:00:00,11806275000133
 11806275000133-1-000047/2023,15865805000132023,00013,2023,"Registro de preço para aquisição de Glicerina Bi-destilada e Álcool Etílico Absoluto, para técnica d",2023-10-30T07:01:47,2023-10-30T08:00:00,11806275000133
+12200176000176-1-000168/2023,92846905100162023,10016,2023,Registro de preços para futura e eventual contratação de empresa especializada no desenvolvimento de,2023-11-29T07:06:57,2023-11-30T08:00:00,12200176000176
 13031547000104-1-000014/2023,15405005000512023,00051,2023,Registro de preço para aquisição de equipamentos de laboratório para atender os diversos departament,2023-08-30T07:02:06,2023-08-30T08:00:00,13031547000104
 13031547000104-1-000015/2023,15405005000702023,00070,2023,Contratação de pessoa jurídica especializada na prestação de serviços terceirizados continuados de m,2023-09-13T07:00:45,2023-09-13T08:00:00,13031547000104
 13031547000104-1-000019/2023,15405005000652023,00065,2023,Registro de preço para aquisição de mobiliário para suprir as demandas da Universidade Federal de Se,2023-09-22T07:03:03,2023-09-22T08:00:00,13031547000104
@@ -691,12 +754,29 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 13864377000130-1-001579/2023,92500305007852023,00785,2023,Contratação De Empresa Para Manutenção Contínua De Forma Preventiva E Corretiva Dos Sistemas De Cent,2023-10-27T07:04:28,2023-10-27T08:00:00,13864377000130
 13864377000130-1-001588/2023,92500305007862023,00786,2023,REGISTRO DE PREÇOS PARA O FORNECIMENTO DE CLOBAZAM; LORAZEPAM; AMOXICILINA; CLORANFENICOL e PERÓXIDO,2023-10-31T07:03:36,2023-10-31T08:00:00,13864377000130
 13864377000130-1-001591/2023,92521205000292023,00029,2023,CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM REMOÇÃO e AQUISIÇÃO E INSTALAÇÃO DE APARELHOS DE AR CONDICIO,2023-10-31T07:07:47,2023-10-31T08:00:00,13864377000130
+13864377000130-1-001602/2023,92500305007882023,00788,2023,Contratação de empresa de engenharia para adequação e instalação de sistema de proteção contra desca,2023-11-01T07:03:43,2023-11-01T08:00:00,13864377000130
+13864377000130-1-001603/2023,92500305007912023,00791,2023,CONTRATAÇÃO de EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE HEMODIAFILTRAÇÃO (HDF) – ATENDIMENT,2023-11-01T07:05:12,2023-11-01T08:00:00,13864377000130
 13864377000130-1-001619/2023,92500305007972023,00797,2023,CONTRATAÇÃO de EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA,2023-11-08T07:04:50,2023-11-08T08:00:00,13864377000130
+13864377000130-1-001620/2023,92500305007592023,00759,2023,Registro DE PREÇOS PARA O FORNECIMENTO DE FLUORESCEÍNA SÓDICA E INDOCIANINA VERDE (CORANTE),2023-11-08T07:04:52,2023-11-08T08:00:00,13864377000130
+13864377000130-1-001621/2023,92500305007962023,00796,2023,"REGISTRO de PREÇOS PARA O FORNECIMENTO DE RAÇÃO PARA EQUINOS, RAÇÃO PARA SÚINOS ADULTOS e SAL MINERA",2023-11-08T07:04:59,2023-11-08T08:00:00,13864377000130
+13864377000130-1-001668/2023,92500305008062023,00806,2023,"Registro DE PREÇOS PARA O FORNECIMENTO DE MATERIAL ODONTOLÓGICO: ÓCULOS DE PROTEÇÃO, AMÁLGAMA 1 POR_",2023-11-14T07:05:42,2023-11-14T08:00:00,13864377000130
 13864377000130-1-001679/2023,92500305008122023,00812,2023,AQUISIÇÃO de REAGENTES,2023-11-16T07:02:53,2023-11-16T08:00:00,13864377000130
+13864377000130-1-001710/2023,92521205000402023,00040,2023,"AQUISIÇÃO E INSTALAÇÃO DE EQUIPAMENTO DE AR CONDICIONADO, conforme descrição e condições do Edital d",2023-11-22T07:06:43,2023-11-22T08:00:00,13864377000130
+13864377000130-1-001731/2023,92500305008432023,00843,2023,"Registro De Preços Para O Fornecimento De Reanimador Manual, Com Reservatorio, Infantil / Pulmão Tes",2023-11-23T07:03:39,2024-01-04T08:00:00,13864377000130
+13864377000130-1-001749/2023,92500305008482023,00848,2023,Registro De Preços Para Fornecimento De Cuba Ultrassônica E Aparelho De Ultrassom Com Jato De Bicarb,2023-11-27T07:08:04,2023-12-20T08:00:00,13864377000130
+13864377000130-1-001752/2023,92500305008382023,00838,2023,REGISTRO de PREÇOS PARA O FORNECIMENTO SISTEMA DE TERAPIA COMPRESSIVA MULTICOMPONENTES – 18-25 CM E ,2023-11-27T07:08:56,2023-12-28T08:00:00,13864377000130
+13864377000130-1-001772/2023,92500305008362023,00836,2023,"REGISTRO de PREÇOS PARA O FORNECIMENTO DE LANTERNA DE MÃO E DE CABEÇA, LAMPADAS DE LED, RECARREGÁVEL",2023-11-29T07:06:08,2023-11-29T08:00:00,13864377000130
+13864377000130-1-001773/2023,92500305008522023,00852,2023,REGISTRO DE PREÇOS PARA FORNECIMENTO DE MEDICAMENTOS - DEFERASIROX - IMATINIBE - AÇÃO JUDICIAL da SE,2023-11-29T07:06:40,2023-11-29T08:00:00,13864377000130
+13864377000130-1-001784/2023,92500305008622023,00862,2023,Contratação De Empresa Especializada Na Prestação De Serviço De Assistência À Saúde Para Pacientes A,2023-11-30T07:03:55,2023-11-30T08:00:00,13864377000130
+13864377000130-1-001787/2023,92500305008632023,00863,2023,REGISTRO de PREÇOS PARA O FORNECIMENTO DE DETERGENTE DESINCRUSTANTE ENZIMATICO,2023-11-30T07:04:28,2023-12-13T08:00:00,13864377000130
+13864377000130-1-001788/2023,92500305008652023,00865,2023,REGISTRO DE PREÇOS PARA O FORNECIMENTO DE SONDA NASOGASTRICA LONGA E CURTA (TIPO LEVINE) - tipo Levi,2023-11-30T07:05:02,2023-12-18T08:00:00,13864377000130
 13937032000160-1-000229/2023,92939305000022023,00002,2023,Contratação de exames de avaliação psicológica e expedição de laudo para porte e manuseio de arma de,2023-09-06T09:16:26,2023-09-06T08:00:00,13937032000160
 13937032000160-1-000263/2023,98329305000432023,00043,2023,Aquisição de Pneus sob Sistema de Registro de Preços para Futuras e Eventuais Contratações.,2023-10-24T07:06:15,2023-10-24T08:00:00,13937032000160
+13937032000160-1-000279/2023,92939305000032023,00003,2023,Contratação de empresa especializada para prestação de serviços de locação de cerca de 100 (cem) mic,2023-11-14T07:12:31,2023-11-14T08:00:00,13937032000160
+13937032000160-1-000282/2023,92939305000042023,00004,2023,"Contratação de empresa especializada para fornecimento de 10.000 (dez mil) kits lanche, para atender",2023-11-20T07:07:35,2023-11-20T08:00:00,13937032000160
 14674402000186-1-000005/2023,92641205000112023,00011,2023,Contratação de serviço para adequação e modernização dos serviços de transmissão de áudio e vídeo (s,2023-09-05T07:04:17,2023-10-24T09:00:00,14674402000186
 14804099000199-1-000022/2023,92825705000092023,00009,2023,Contratação de empresa(s) na prestação de serviços especializados de: (A) - Fornecimento de link de ,2023-10-31T07:03:01,2023-11-01T09:00:00,14804099000199
+14892247000174-1-000028/2023,92644205000042023,00004,2023,Contratação de pessoa jurídica especializada na prestação de serviços de outsourcing de impressão.,2023-11-30T07:09:01,2023-11-30T08:00:00,14892247000174
 14921092000157-1-000087/2023,92662505000592023,00059,2023,CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE SERVIÇOS DE COMUNI-CAÇÃO DE DADOS NA MODALID,2023-09-04T07:05:25,2023-09-04T08:00:00,14921092000157
 14921092000157-1-000090/2023,92662505000622023,00062,2023,"REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E COPA, COZINHA E HIG",2023-09-11T07:03:53,2023-09-21T08:00:00,14921092000157
 14921092000157-1-000120/2023,92662505000692023,00069,2023,"REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE BENS ELETRODOMÉSTICOS, PARA FINS DE SE ESTRUT",2023-10-05T07:05:53,2023-10-05T08:00:00,14921092000157
@@ -708,6 +788,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 14921282000174-1-000009/2023,92970705000092023,00009,2023,Compra de produtos de informática.,2023-10-03T07:17:34,2023-10-03T08:00:00,14921282000174
 14921282000174-1-000012/2023,92970705000112023,00011,2023,Aquisição carros,2023-10-25T07:09:22,2023-10-25T08:00:00,14921282000174
 14921282000174-1-000013/2023,92970705000122023,00012,2023,Aquisição de itens de informática para o CRECI/MT,2023-10-27T07:09:13,2023-10-27T08:00:00,14921282000174
+14921282000174-1-000014/2023,92970705000132023,00013,2023,"Registro de preços para Aquisição de garrafões de água (Vasilhame – 20Litros), água (20Litros) e açu",2023-11-13T07:09:20,2023-11-13T08:00:00,14921282000174
 14921282000174-1-000015/2023,92970705000142023,00014,2023,"Segundo Pregão. Registro de preços para compras eventuais de diversos materiais de expediente, confo",2023-11-13T07:09:27,2023-11-13T08:00:00,14921282000174
 15126437000143-1-000585/2023,15590805000242023,00024,2023,"Aquisição de Algodão ortopédico, Ataduras, Campo Operatório, Apósitos, Gaze, Malha tubular e Talas M",2023-05-16T07:00:52,2023-05-16T08:00:00,15126437000143
 15126437000143-1-000714/2023,15518005000202023,00020,2023,"Aquisição de MATERIAL MÉDICO HOSPITALAR, visando suprir as demandas dos serviços realizados no Hospi",2023-05-25T07:02:59,2023-05-25T08:00:00,15126437000143
@@ -837,11 +918,22 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 15126437000143-1-002556/2023,15502205001102023,00110,2023,Registro de preços visando eventual aquisição de Reagentes para Imunohematologia I para atender dema,2023-10-30T07:03:21,2023-10-30T08:00:00,15126437000143
 15126437000143-1-002589/2023,15590405001282023,00128,2023,"Registro de Preços para eventual aquisição de Material médico-hospitalar (OPME - Trauma), a fim de a",2023-11-01T07:02:29,2023-11-01T08:00:00,15126437000143
 15126437000143-1-002607/2023,15502005001052023,00105,2023,"Aquisição de medicamentos da portaria 344/98 e anestésicos 2023.1, a fim de abastecer o Complexo Hos",2023-11-03T07:01:22,2023-11-03T08:00:00,15126437000143
+15126437000143-1-002610/2023,15502205001112023,00111,2023,Registro de preços visando eventual aquisição de Equipamentos Hospitalares para atender demanda do H,2023-11-03T07:02:17,2023-11-03T08:00:00,15126437000143
 15126437000143-1-002618/2023,15590805000512023,00051,2023,Aquisição Regionalizada de Contrastes Radiológicos para o HU-Furg e HE-UFPel,2023-11-06T07:02:05,2023-11-06T08:00:00,15126437000143
 15126437000143-1-002639/2023,15665405001242023,00124,2023,"Aquisição de OPME (ÓRTESE, PRÓTESE E MATERIAIS ESPECIAIS) - Prótese Total de Quadril e Placa Bloquea",2023-11-07T07:06:45,2023-11-07T08:00:00,15126437000143
+15126437000143-1-002643/2023,15512605000622023,00062,2023,Aquisição de EQUIPOS DE BOMBA E SERINGAS PERFUSORAS COM CESSÃO EM COMODATO DE BOMBA LINEAR DE SERING,2023-11-08T07:00:27,2023-11-08T08:00:00,15126437000143
+15126437000143-1-002646/2023,15502205001122023,00112,2023,Registro de preços visando eventual aquisição de Fármacos para o Serviço de Medicina Nuclear para at,2023-11-08T07:02:31,2023-11-08T08:00:00,15126437000143
 15126437000143-1-002647/2023,15500805001242023,00124,2023,Objeto deste Termo de Referência a aquisição de aquisição de equipamentos médico-hospitalares para a,2023-11-08T07:02:52,2023-11-08T08:30:00,15126437000143
+15126437000143-1-002682/2023,15502005001082023,00108,2023,"Aquisição de soluções e insumos para hemodiálise, a fim de abastecer o Complexo Hospitalar da Univer",2023-11-09T07:08:37,2023-11-09T08:00:00,15126437000143
+15126437000143-1-002715/2023,15590505000222023,00022,2023,"Contratação de Serviço Técnico Especializado na área da Engenharia Clínica, com dedicação exclusiva ",2023-11-13T07:08:31,2023-11-24T08:00:00,15126437000143
+15126437000143-1-002777/2023,15591205000262023,00026,2023,Aquisição de materiais de consumo essenciais para a assistência integral de pacientes atendidos pela,2023-11-21T07:00:10,2023-11-21T08:00:00,15126437000143
+15126437000143-1-002788/2023,15500805001342023,00134,2023,"Registro de Preço, consignado em ata, pelo prazo de 12 (doze) meses, para eventual aquisição de MATE",2023-11-21T07:06:29,2023-11-21T08:30:00,15126437000143
+15126437000143-1-002832/2023,15590805000552023,00055,2023,Fornecimento de insumos para realização de exames de microbiologia com equipamento em comodato.,2023-11-24T07:03:37,2023-11-30T08:00:00,15126437000143
+15126437000143-1-002870/2023,15502005001162023,00116,2023,Aquisição de pás comutadas internas para uso em cardioversor a fim de abastecer o Complexo Hospitala,2023-11-27T07:09:32,2023-11-27T08:00:00,15126437000143
+15126437000143-1-002904/2023,15590105000862023,00086,2023,Aquisição de Reanimadores,2023-11-30T07:04:11,2023-11-30T08:00:00,15126437000143
 15180714000104-1-000056/2023,15303805000382023,00038,2023,Aquisição de aparelhos de ar condicionado para atender às necessidades das unidades /órgãos da UFBA.,2023-08-29T07:01:43,2023-08-29T08:00:00,15180714000104
 15180714000104-1-000070/2023,15303805000372023,00037,2023,"PR 37/2023 - Aquisição de Material Elétrico (baterias, pilhas e extensão) para UFBA.",2023-10-20T07:00:42,2023-10-20T08:00:00,15180714000104
+15180714000104-1-000110/2023,15303805000422023,00042,2023,Pregão nº 42/2023 - Aquisição de bebidas não alcoólicas e conservas para o desenvolvimento dos compo,2023-11-22T07:07:41,2023-11-22T08:00:00,15180714000104
 15412257000128-1-000137/2023,92660505000082023,00008,2023,Aquisição de mobiliário para compor o enxoval da Escola Superior da Defensoria Pública de Mato Gross,2023-08-28T07:04:18,2023-08-28T08:00:00,15412257000128
 17217985000104-1-000322/2023,15326705000062023,00006,2023,"Aquisição de materiais de segurança do trabalho, equipamentos de proteção individual e uniformes",2023-09-25T07:04:34,2023-09-25T09:00:00,17217985000104
 17217985000104-1-000323/2023,15326705000122023,00012,2023,Aquisição de bombas e válvulas,2023-09-25T07:04:40,2023-09-25T09:00:00,17217985000104
@@ -851,11 +943,13 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 17270702000198-1-000034/2023,08000705000382023,00038,2023,Contratação de empresa especializada no serviço de fornecimento de coffee break durante a realização,2023-10-20T07:03:09,2023-10-20T08:00:00,17270702000198
 17270702000198-1-000036/2023,08001005000842023,00084,2023,"Contratação de pessoa jurídica para a prestação de serviços de suporte, assistência técnica e garant",2023-10-20T07:04:25,2023-10-20T08:00:00,17270702000198
 17270702000198-1-000039/2023,08001605000722023,00072,2023,"Contratação de empresa especializada na prestação de serviços de manutenção preventiva e corretiva, ",2023-10-20T07:07:13,2023-10-20T08:00:00,17270702000198
+17270702000198-1-000159/2023,08001805000192023,00019,2023,Escolha da proposta mais vantajosa para a prestação dos serviços de manutenção predial a serem execu,2023-11-01T07:03:44,2023-11-01T08:00:00,17270702000198
 17270702000198-1-000161/2023,08002505000232023,00023,2023,"Contratação de serviços de organização de eventos e solenidades públicas, compreendendo: serviços de",2023-11-01T07:07:13,2023-11-01T08:00:00,17270702000198
 17270702000198-1-000202/2023,08001605000822023,00082,2023,SRP para aquisição de scanners,2023-11-10T07:05:59,2023-11-10T08:00:00,17270702000198
 17888082000155-1-000074/2023,98440305000392023,00039,2023,"Registro de preço para aquisições futuras e eventuais de materiais de limpeza, refeitório, cozinha, ",2023-10-18T07:08:16,2023-10-18T08:00:00,17888082000155
 17888082000155-1-000075/2023,98440305000402023,00040,2023,Registro de preço para aquisições futuras e eventuais de tubo de concreto (pré-moldado com armação m,2023-10-23T07:05:56,2023-10-23T08:00:00,17888082000155
 17888082000155-1-000076/2023,98440305000412023,00041,2023,Registro de preço para aquisições futuras e eventuais de madeira e congêneres para atender às necess,2023-10-27T07:05:14,2023-10-27T08:00:00,17888082000155
+17888082000155-1-000079/2023,98440305000422023,00042,2023,Registro de preço para contratação futura e eventual de serviços para manutenção em equipamentos ele,2023-11-10T07:07:21,2023-11-10T08:00:00,17888082000155
 18560547000107-1-000027/2023,15872005000042023,00004,2023,Contratação dos serviços de apoio administrativo e operacional.,2023-11-03T07:00:50,2023-11-03T08:00:00,18560547000107
 18641263000145-1-000038/2023,15871705000192023,00019,2023,"Aquisição de materiais de consumo laboratorial, farmacêutico, hospitalar e veterinário para atender ",2023-10-24T07:03:39,2023-10-24T08:30:00,18641263000145
 18641263000145-1-000039/2023,15871705000202023,00020,2023,"Aquisição de materiais químicos, biológicos e farmacológicos para atender necessidades do Centro das",2023-10-25T07:04:15,2023-10-25T08:30:00,18641263000145
@@ -863,6 +957,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 18641263000145-1-000042/2023,15871705000222023,00022,2023,Aquisição de material de consumo hospitalar e Equipamentos de Proteção Individual - EPI para atendim,2023-11-07T07:03:34,2023-11-07T08:30:00,18641263000145
 18657063000180-1-000008/2023,15871805000172023,00017,2023,Aquisição de equipamentos e mobiliários para atendimento das demandas das unidades acadêmicas do Ins,2023-09-01T07:06:17,2023-09-18T08:30:00,18657063000180
 18657063000180-1-000009/2023,15871805000182023,00018,2023,Registro de Preços para Aquisição de bens de natureza permanente para compor a infraestrutura do Ins,2023-09-06T07:01:10,2023-10-02T08:30:00,18657063000180
+18657063000180-1-000022/2023,15871805000242023,00024,2023,Aquisição de bancada para laboratório para atender demandas do Instituto de Estudos em Desenvolvimen,2023-11-23T12:34:58,2023-11-27T08:30:00,18657063000180
 18715383000140-1-000057/2023,98412305000062023,00006,2023,"Prestação de serviços de organização, planejamento, promoção e execução de eventos, para execução de",2023-10-05T07:00:16,2023-10-05T08:00:00,18715383000140
 18715383000140-1-000082/2023,98412305000482023,00048,2023,Prestação de serviços de confecção e distribuição de cestas de alimentos diretamente aos beneficiári,2023-10-20T07:08:18,2023-10-20T08:00:00,18715383000140
 18715615000160-1-000395/2023,92793605000382023,00038,2023,Contratação de empresa para a prestação de serviços especializados para fazer o levantamento mensal ,2023-05-30T07:03:38,2023-05-30T08:00:00,18715615000160
@@ -880,6 +975,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 18715615000160-1-001095/2023,92501005000232023,00023,2023,"Aquisição de veículo automotor, zero km, tipo SUV, ano e modelo 2023/2024.",2023-11-01T07:06:55,2023-11-01T08:00:00,18715615000160
 18715615000160-1-001116/2023,92793605000882023,00088,2023,Contratação de Empresa de Engenharia Elétrica para Manutenção do Sistema de Iluminação Pública em Le,2023-11-08T07:09:37,2023-11-08T08:00:00,18715615000160
 18715615000160-1-001117/2023,92501005000242023,00024,2023,"Contratação de empresa especializada na prestação de serviços técnicos de manutenção preventiva, pre",2023-11-08T07:09:46,2023-11-08T08:00:00,18715615000160
+18715615000160-1-001174/2023,98417305000562023,00056,2023,Aquisição de gás de cozinha para manutenção das atividades das secretarias municipais.,2023-11-21T07:06:52,2023-11-21T08:00:00,18715615000160
 21186804000105-1-000032/2023,15406905000422023,00042,2023,Fornecimento contínuo de água mineral acondicionada em garrafões de 20 litros,2023-10-23T07:03:25,2023-10-23T08:30:00,21186804000105
 22078679000174-1-000011/2023,15303205000412023,00041,2023,"Prestação do serviço de condução e manutenção de veículos automotores, com dedicação exclusiva de mã",2023-09-19T07:05:42,2023-09-19T08:00:00,22078679000174
 22078679000174-1-000013/2023,15303205000392023,00039,2023,Contratação de Link de internet para a Fazenda Palmital e para o Parque Científico e Tecnológico de ,2023-10-04T09:46:57,2023-10-04T08:00:00,22078679000174
@@ -905,6 +1001,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 25053190000136-1-000129/2023,92581405000542023,00054,2023,Registro de Preços para contratação de empresa para prestação de serviços de Buffet para organização,2023-10-03T07:13:35,2023-10-03T08:00:00,25053190000136
 25053190000136-1-000143/2023,92581405000562023,00056,2023,Contratação futura de empresa especializada na prestação de serviços de agenciamento de viagens.,2023-10-19T07:08:20,2023-10-19T08:00:00,25053190000136
 25053190000136-1-000146/2023,92581405000572023,00057,2023,Aquisição de equipamentos de bem comum que serão utilizados na composição dos consultórios médicos.,2023-10-23T07:06:28,2023-10-23T08:00:00,25053190000136
+25053190000136-1-000155/2023,92581405000582023,00058,2023,"Aquisição de Espargidores de Pimenta do tipo espuma e spray, a fim de atender as necessidades de seg",2023-11-14T07:02:09,2023-11-14T08:00:00,25053190000136
 25648387000118-1-000105/2023,15404305000302023,00030,2023,Contratação de mobiliário ao Almoxarifado Catálogo,2023-07-06T07:02:05,2023-07-12T08:00:00,25648387000118
 25648387000118-1-000218/2023,15404305000672023,00067,2023,Prestação de serviço de confecção de camisetas serigrafadas confeccionadas sob demanda.,2023-09-28T07:05:26,2023-09-28T08:00:00,25648387000118
 25648387000118-1-000227/2023,15404305000772023,00077,2023,Aquisição de materiais para compor o estoque do Almoxarifado da Divisão de Manutenção em Equipamento,2023-10-10T07:00:19,2023-10-10T08:00:00,25648387000118
@@ -913,6 +1010,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 25648387000118-1-000240/2023,15404305000852023,00085,2023,"Serviços de links (enlaces) - tecnologias: Fibra ótica apagada,GPON ( gigabit passive optical networ",2023-10-24T07:07:46,2023-10-24T08:00:00,25648387000118
 26474056000171-1-000374/2023,34301205000072023,00007,2023,"Contratação de Pessoa Jurídica para prestação de serviços de organização de eventos, contemplando pr",2023-10-27T07:06:27,2023-10-30T09:00:00,26474056000171
 26474056000171-1-000375/2023,34302305000082023,00008,2023,"Aquisição de material permanente, cadeiras de escritório para atender a Unidade Especial CCPPI, conf",2023-10-27T07:07:22,2023-10-27T10:00:00,26474056000171
+26474056000171-1-000409/2023,34301205000062023,00006,2023,Contratação de empresa prestadora de serviços comuns de engenharia/arquitetura para execução do proj,2023-11-03T07:01:56,2023-11-03T09:00:00,26474056000171
 26989715000102-1-000745/2023,20020705000042023,00004,2023,Registro de preços para aquisição de material elétrico e de manutenção predial.,2023-10-03T07:00:46,2023-10-03T10:00:00,26989715000102
 26989715000102-1-000746/2023,20005805000042023,00004,2023,"Contratação de serviços continuados de vigilância armada e desarmada, com dedicação exclusiva de mão",2023-10-03T07:01:24,2023-10-02T08:00:00,26989715000102
 26989715000102-1-000749/2023,20005805000052023,00005,2023,"Contratação de serviços continuados de limpeza e conservação, copeiragem, recepção, encarregado de n",2023-10-03T07:14:42,2023-10-03T08:00:00,26989715000102
@@ -929,6 +1027,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 26994558000123-1-000132/2023,11009605000202023,00020,2023,Contratação de serviços de manutenção preventiva e corretiva em aparelhos de ares condicionados e be,2023-09-29T07:02:17,2023-09-29T08:00:00,26994558000123
 26994558000123-1-000143/2023,11016105000242023,00024,2023,Prestação do serviço de locação de veículos com motoristas e combustível para transporte de servidor,2023-10-10T07:04:11,2023-10-10T08:00:00,26994558000123
 26994558000123-1-000158/2023,11016105000262023,00026,2023,"Contratação dos serviços continuados de limpeza, conservação, higienização e asseio, com forneciment",2023-10-27T07:07:17,2023-10-27T08:00:00,26994558000123
+26994558000123-1-000170/2023,11016105000292023,00029,2023,Contratação de empresa especializada para prestação de serviço continuado de operação e manutenção p,2023-11-14T07:01:54,2023-11-14T08:00:00,26994558000123
 27476100000145-1-000049/2023,92596805000862023,00086,2023,"RP de material de copa, cozinha e higiene",2023-08-30T07:05:30,2023-08-30T08:00:00,27476100000145
 27476100000145-1-000067/2023,92596805000932023,00093,2023,"Aquisição de veículo novo, zero quilômetro, tipo ônibus rodoviário, com instalação de equipamentos e",2023-10-19T07:06:56,2023-10-19T08:00:00,27476100000145
 28305936000140-1-000054/2023,92515305000372023,00037,2023,"Contratação de pessoa jurídica para a prestação de serviço de telefonista, de forma contínua, para a",2023-05-30T07:00:11,2023-05-30T10:00:00,28305936000140
@@ -943,14 +1042,18 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 28305936000140-1-000176/2023,92515305000652023,00065,2023,"Aquisição, por meio de registro de preços, de refrigeradores (residencial, frigobares médios e peque",2023-10-16T07:04:10,2023-10-16T10:00:00,28305936000140
 28305936000140-1-000186/2023,92515305000732023,00073,2023,"Contratação pessoa jurídica para prestação de serviços de tipagens genéticas de indivíduos, por inte",2023-10-24T07:00:54,2023-10-24T10:00:00,28305936000140
 28305936000140-1-000195/2023,92515305000762023,00076,2023,"Aquisição, por meio de registro de preços, de fornos de micro-ondas, conforme condições, quantidades",2023-11-06T07:01:36,2023-11-06T10:00:00,28305936000140
+28305936000140-1-000205/2023,92515305000812023,00081,2023,"Aquisição de materiais para isolamento térmico, conforme especificações constantes no Anexo I do Edi",2023-11-24T07:00:44,2023-11-24T08:00:00,28305936000140
 28483014000122-1-000087/2023,92539805000112023,00011,2023,"Aquisição de mobiliário sob medida, com instalação, conforme condições, quantidades e exigências est",2023-10-18T07:03:54,2023-10-18T08:00:00,28483014000122
 28483014000122-1-000089/2023,92539805000122023,00012,2023,"Aquisição de plantas ornamentais, vasos cerâmicos, vasos de polietileno e insumos, entregues de form",2023-10-23T07:01:08,2023-10-23T08:00:00,28483014000122
+28483014000122-1-000090/2023,92539805000132023,00013,2023,Contratação de empresa especializada na prestação de serviços de agenciamento e fornecimento de pass,2023-11-07T07:01:02,2023-11-07T08:00:00,28483014000122
 29406625000130-1-000081/2023,32310205000142023,00014,2023,"Contratação de empresa especializada na prestação dos serviços continuados de vigilância eletrônica,",2023-10-24T07:01:24,2023-10-24T09:00:00,29406625000130
 29406625000130-1-000084/2023,32310205000152023,00015,2023,O objeto da licitação é a aquisição de Equipamentos Fotográficos (composto por câmera fotográfica e ,2023-10-30T07:02:00,2023-10-30T09:00:00,29406625000130
 29406625000130-1-000088/2023,32310205000162023,00016,2023,"Contratação de empresa especializada em vigilância eletrônica para o edifício da ANM/MG, conforme co",2023-11-09T07:00:27,2023-11-09T09:00:00,29406625000130
 29979036000140-1-000057/2023,51018105000202023,00020,2023,"Trata-se de processo licitatório que tem por objeto a aquisição de água mineral natural, sem gás, ac",2023-11-06T07:05:35,2023-11-06T09:00:00,29979036000140
 30051023000196-1-000093/2023,92546405000332023,00033,2023,"Registro de Preços para o fornecimento de materiais de refrigeração e automação, de consumo, para o ",2023-09-13T07:07:25,2023-09-13T10:00:00,30051023000196
+30051023000196-1-000127/2023,92546405000382023,00038,2023,"Registro de Preços para a prestação de serviços de remoção em ambulância, Tipo D (UTI Móvel), para e",2023-11-10T07:08:45,2023-11-10T10:00:00,30051023000196
 30496004000173-1-000030/2023,12300105000032023,00003,2023,Contratação de empresa especializada em levantamento e análise de dados econômico - financeiros de p,2023-10-27T07:05:01,2023-10-27T08:00:00,30496004000173
+30496004000173-1-000036/2023,12300105000062023,00006,2023,O objeto da presente licitação é a solução de tecnologia da informação e comunicação realizando a co,2023-11-27T07:05:20,2023-11-27T08:00:00,30496004000173
 30871497000184-1-000017/2023,92716505000052023,00005,2023,"Contratação de empresa especializada para desenvolvimento, manutenção e sustentação de sistema infor",2023-09-12T07:04:56,2023-09-12T09:00:00,30871497000184
 33093248000101-1-000033/2023,92746105000212023,00021,2023,"Contratação de prestação de serviços de limpeza esporádica, com a disponibilização de saneantes domi",2023-09-19T07:01:48,2023-09-19T08:00:00,33093248000101
 33093248000101-1-000037/2023,92746105000232023,00023,2023,"Registro de preços para eventual, aquisição de materiais sustentáveis como copo, caneta e cadernos e",2023-09-28T07:00:18,2023-09-28T08:00:00,33093248000101
@@ -979,6 +1082,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 33781055000135-1-001345/2023,25443405000052023,00005,2023,"Aquisição de Mobiliário (conjunto escolar, cadeiras: de plástico, para canhoto e obeso) visando aten",2023-10-24T07:07:36,2023-10-24T08:00:00,33781055000135
 33781055000135-1-001360/2023,25446305000712023,00071,2023,"Contratação de solução integrada do antivírus (SAV – F-Secure), instaladas nas estações de trabalho ",2023-10-25T07:06:28,2023-10-26T09:00:00,33781055000135
 33781055000135-1-001412/2023,25442305000212023,00021,2023,Aquisição de Equipamentos de Laboratório para o IRR/Fiocruz.,2023-11-01T07:02:20,2023-11-01T09:00:00,33781055000135
+33781055000135-1-001413/2023,25444605000922023,00092,2023,Aquisição do material de embalagem Bula de Tracolimo,2023-11-01T07:06:41,2023-11-01T08:30:00,33781055000135
 33781055000135-1-001428/2023,25445205000032023,00003,2023,Registro de preços visando a contratação de empresa para prestação de serviços de acessibilidade à i,2023-11-03T07:00:19,2023-11-03T08:00:00,33781055000135
 33781055000135-1-001440/2023,25444605000932023,00093,2023,Aquisição de material de embalagem PVC/ACLAR BRANCO 200 180MM – Fabricante: Nova Nordeplast,2023-11-06T07:06:00,2023-11-06T08:30:00,33781055000135
 33781055000135-1-001441/2023,25444605000722023,00072,2023,Aquisição do Manitol M100 do fabricante MERCK,2023-11-06T07:06:36,2023-11-06T08:30:00,33781055000135
@@ -986,6 +1090,10 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 33781055000135-1-001452/2023,25449205000492023,00049,2023,Registro de Preço objetivando o fornecimento de Kits de reagentes para diagnóstico por imunoensaios ,2023-11-08T07:00:25,2023-11-08T08:00:00,33781055000135
 33781055000135-1-001459/2023,25449205000502023,00050,2023,Aquisição de Equipamento.,2023-11-09T07:02:13,2023-11-09T08:00:00,33781055000135
 33781055000135-1-001499/2023,25442305000282023,00028,2023,Aquisição de equipamentos laboratoriais,2023-11-16T07:02:31,2023-11-16T09:00:00,33781055000135
+33781055000135-1-001522/2023,25443405000082023,00008,2023,Aquisição e instalação de plataforma de acessibilidade vertical no Auditório da Escola Politécnica d,2023-11-21T07:01:49,2023-11-21T08:00:00,33781055000135
+33781055000135-1-001575/2023,25444605001062023,00106,2023,"Contratação de serviço de modernização para 2 (dois) equipamentos Bins Zanchetta para Canguro, inclu",2023-11-27T07:04:02,2023-11-27T08:00:00,33781055000135
+33781055000135-1-001579/2023,25444605000812023,00081,2023,Aquisição de Cabine de Pesagem,2023-11-27T07:08:39,2023-11-27T08:00:00,33781055000135
+33787094000140-1-000418/2023,11460105001062023,00106,2023,Contratação de “execução de serviços de engenharia necessários à execução de reforma do envelope do ,2023-11-21T07:02:20,2023-11-21T09:00:00,33787094000140
 33839275000172-1-000025/2023,38926005000072023,00007,2023,"Aquisição de Servidor padrão rack com alta capacidade de processamento, de licenças Windows Server S",2023-09-28T07:08:23,2023-09-28T09:00:00,33839275000172
 33839275000172-1-000028/2023,38926005000092023,00009,2023,Registro de preços para contratação de empresa especializada em prestação de serviços de planejament,2023-10-18T07:08:23,2023-10-18T09:00:00,33839275000172
 33839275000172-1-000029/2023,38926005000082023,00008,2023,Contratação de espaço e de todos os itens necessários à instrumentalização da ação: Encerramento das,2023-10-19T07:05:07,2023-10-19T09:00:00,33839275000172
@@ -993,11 +1101,14 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 34869354000199-1-000018/2023,92503705000372023,00037,2023,Registro de Preços para futuras e eventuais aquisições de Material de Consumo – Cartuchos de Toners ,2023-09-27T07:00:34,2023-09-27T08:00:00,34869354000199
 34870576000121-1-000015/2023,92530605000192023,00019,2023,Registro de preços para aquisição de materiais esportivos.,2023-07-21T07:09:52,2023-08-18T08:00:00,34870576000121
 34870576000121-1-000026/2023,92530605000242023,00024,2023,Registro de preços para prestação de serviços de projeto de infraestrutura de cabeamento estruturado,2023-10-04T07:01:12,2023-10-04T08:00:00,34870576000121
+34870576000121-1-000045/2023,92530605000272023,00027,2023,Registro de preços para prestação de serviço especializado em segurança da informação para execução ,2023-11-27T07:05:50,2023-11-27T08:00:00,34870576000121
 35438630000127-1-000009/2023,92790205000162023,00016,2023,"Repetição da sessão de disputa por lances, referente apenas ao LOTE 01, para a aquisição de material",2023-10-19T07:00:45,2023-10-19T08:00:00,35438630000127
 35438630000127-1-000011/2023,92790205000152023,00015,2023,"Fornecimento de café para as sedes do Conselho Federal dos Técnicos Agrícolas - CFTA, conforme descr",2023-10-20T07:02:21,2023-10-20T08:00:00,35438630000127
 35438630000127-1-000012/2023,92790205000142023,00014,2023,"Materiais e equipamentos de higiene e limpeza para as sedes do CFTA, localizadas em Porto Alegre/RS ",2023-11-10T07:00:43,2023-11-10T08:00:00,35438630000127
+35438630000127-1-000013/2023,92790205000172023,00017,2023,Contratação de empresa especializada na prestação de serviços de locação de veículo automotor para u,2023-11-27T07:06:48,2023-11-27T08:00:00,35438630000127
 35840659000130-1-000064/2023,15667805000132023,00013,2023,"O objeto da presente licitação é a aquisição de pneus para as máquinas e veículos da frota da UFJ, c",2023-10-23T07:01:44,2023-10-23T08:00:00,35840659000130
 37115367000160-1-000024/2023,26400105000182023,00018,2023,Contratação de link de internet dedicado para os Escritórios Avançados,2023-10-31T07:01:52,2023-10-31T08:30:00,37115367000160
+37115367000160-1-000029/2023,26400105000212023,00021,2023,"Contratação de serviços de limpeza, asseio e conservação com fornecimento de material necessário par",2023-11-23T12:35:43,2023-11-23T08:30:00,37115367000160
 37115383000153-1-000037/2023,32000405000112023,00011,2023,"Contratação de serviços, de forma contínua, de Assistente Técnico Administrativo (apoio) - nível sup",2023-10-04T09:47:06,2023-10-04T09:00:00,37115383000153
 37115383000153-1-000042/2023,32000405000122023,00012,2023,"Contratação de empresa especializada para execução de serviços de chaveiro, com fornecimento de mate",2023-11-07T07:04:32,2023-11-07T09:00:00,37115383000153
 42354068000119-1-000044/2023,17303905000122023,00012,2023,O objeto da presente licitação é a contratação de serviços de solução de TI para publicação de traba,2023-10-19T07:06:42,2023-11-13T10:00:00,42354068000119
@@ -1048,9 +1159,12 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 42498600000171-1-001553/2023,98600105008912023,00891,2023,"Aquisição de Peças e Acessórios Mercedes-Benz novos, originais ou genuínos, para manutenção preventi",2023-11-06T07:02:07,2023-11-06T08:00:00,42498600000171
 42498600000171-1-001562/2023,98600105008922023,00892,2023,Registro de Preços para Futura e Eventual Aquisição de Materiais Elétricos Durante o Período de 12 (,2023-11-07T07:07:41,2023-11-07T08:00:00,42498600000171
 42498600000171-1-001574/2023,98600105009062023,00906,2023,"Aquisição de material de construção para o conserto da base da 14ª IGM, conforme descrito, caracteri",2023-11-08T07:09:55,2023-11-08T08:00:00,42498600000171
+42498600000171-1-001588/2023,98600105009122023,00912,2023,"Prestação de Serviços de Lavagem, Limpeza e Higienização da Frota de ônibus operados pela Companhia ",2023-11-09T07:06:07,2023-11-22T08:00:00,42498600000171
+42498600000171-1-001705/2023,98600105009492023,00949,2023,"REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL PRESTAÇÃO DE SERVIÇO DE BUFFET, SOB DEMANDA, DURANTE O PER",2023-11-27T07:09:50,2023-11-27T08:00:00,42498600000171
 43076702000161-1-000012/2023,92509905070012023,07001,2023,"Aquisição de mobiliários, incluindo o fornecimento de materiais, todas as peças necessárias ao encai",2023-08-14T07:05:45,2023-08-14T08:00:00,43076702000161
 44413680000140-1-000047/2023,38934305000332023,00033,2023,Registro de Preços para aquisição de materiais de expediente e consumo para suprimento e reposição d,2023-09-29T07:07:11,2023-09-29T08:00:00,44413680000140
 45358058000140-1-000160/2023,15404905000202023,00020,2023,Registro de preços para eventual aquisição de equipamentos de áudio e vídeo,2023-10-11T07:06:29,2023-10-11T08:00:00,45358058000140
+45358058000140-1-000183/2023,15640305000022023,00002,2023,Serviços de Computação em Nuvem.,2023-11-01T07:00:50,2023-11-01T08:00:00,45358058000140
 46379400000150-1-002002/2023,98658905001752023,00175,2023,"Registro de preços para fornecimento de medicamentos – grupo 26, conforme condições, quantidades e e",2023-09-25T07:00:57,2023-10-11T08:00:00,46379400000150
 46379400000150-1-002046/2023,92924105000292023,00029,2023,Contratação de empresa para o fornecimento de Dispositivo de Armazenamento e servidor.,2023-10-02T07:00:54,2023-10-24T08:00:00,46379400000150
 46379400000150-1-002047/2023,92924105000262023,00026,2023,Contratação de empresa para fornecimento de materiais de informática e afins,2023-10-02T07:01:06,2023-10-02T08:00:00,46379400000150
@@ -1064,12 +1178,14 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 46379400000150-1-002295/2023,92664105000612023,00061,2023,"Publicação de avisos e extratos de licitação, bem como demais matérias de interesse do SAAE- Jacareí",2023-11-03T07:04:59,2023-11-03T08:00:00,46379400000150
 46392130000118-1-000021/2023,92501105000092023,00009,2023,"Contratação de serviços de VIGILÂNCIA/SEGURANÇA PATRIMONIAL, ARMADA E DESARMADA, DIURNA E NOTURNA pa",2023-08-16T07:03:23,2023-10-24T08:00:00,46392130000118
 46392130000118-1-000029/2023,92501105000132023,00013,2023,Contratação de serviço telefônico integrado ao Microsoft Teams por meio do fornecimento de uma soluç,2023-11-06T07:00:27,2023-11-06T08:00:00,46392130000118
+46392130000118-1-000030/2023,92501105000152023,00015,2023,Prestação de serviços de intermediação e preparação para eventual realização de Oferta Pública de Aq,2023-11-06T07:02:43,2023-11-06T08:00:00,46392130000118
 46392130000118-1-000031/2023,92501105000142023,00014,2023,Aquisição de 200 (duzentos) galões de cera antiestática conforme condições e exigências estabelecida,2023-11-06T07:02:51,2023-11-06T08:00:00,46392130000118
 46395000000139-1-000039/2023,92505605000152023,00015,2023,"Contratação de empresa especializada em locação de equipamentos profissionais de som, vídeo e ilumin",2023-08-11T07:05:11,2023-08-11T08:00:00,46395000000139
 46395000000139-1-000042/2023,92505605000162023,00016,2023,"Trata o presente de contratação de empresa especializada em Outsourcing de Impressão, a partir de im",2023-08-21T07:03:59,2023-09-18T09:00:00,46395000000139
 46395000000139-1-000043/2023,92505605000192023,00019,2023,"Aquisição de 250 (duzentos e cinquenta) kits de computadores novos e sem uso, com serviços de assist",2023-09-04T07:00:11,2023-09-14T09:00:00,46395000000139
 46395000000139-1-000052/2023,92505605000212023,00021,2023,"Aquisição de 25 (vinte e cinco) Tablets novos, conforme especificações do Termo de Referência anexo ",2023-10-23T07:05:18,2023-10-23T09:00:00,46395000000139
 46395000000139-1-000054/2023,92505605000222023,00022,2023,"Trata o presente da aquisição de materiais para Brigada de Incêndio - Ed. Matarazzo, conforme especi",2023-10-25T07:09:53,2023-10-25T08:00:00,46395000000139
+46395000000139-1-000058/2023,92505605000242023,00024,2023,Contratação de empresa especializada para a prestação de serviços de locação de aeronave com asa rot,2023-11-09T07:09:44,2023-11-09T08:00:00,46395000000139
 46634101000115-1-000042/2023,98624905001452023,00145,2023,Registro de preços para possível aquisição de medicamentos,2023-09-15T07:00:35,2023-09-15T08:00:00,46634101000115
 46634101000115-1-000055/2023,98624905001782023,00178,2023,Registro de preços para possível aquisição de materiais de limpeza,2023-09-21T07:07:20,2023-09-21T08:00:00,46634101000115
 46634101000115-1-000065/2023,98624905001982023,00198,2023,Registro de preços para possível aquisição de manteiga e nhoque para preparação da alimentação da me,2023-09-25T07:07:28,2023-09-25T08:00:00,46634101000115
@@ -1090,8 +1206,13 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 49269236000117-1-000838/2023,92508205000112023,00011,2023,Aquisição de materiais para pintura.,2023-10-16T07:04:45,2023-10-16T08:00:00,49269236000117
 49269236000117-1-000880/2023,92506805000262023,00026,2023,"Tintas, materiais de pintura e correlatos para uso em obras e reparos da subprefeitura Capela do Soc",2023-10-25T07:03:36,2023-10-25T09:00:00,49269236000117
 49269236000117-1-000887/2023,92506805000232023,00023,2023,Contratação de empresa para prestação de serviços de locação de 01 (um) veículo de representação do ,2023-10-26T07:05:20,2023-10-26T09:00:00,49269236000117
+49269236000117-1-000945/2023,92506805000272023,00027,2023,"Aquisição de Massa Asfáltica e Concreto pré misturado a seco, conforme especificações constantes do ",2023-11-16T07:10:43,2023-11-24T08:00:00,49269236000117
+49269236000117-1-000971/2023,92508205000132023,00013,2023,Contratação de empresa para a prestação de serviços de confecção e instalação de persianas verticais,2023-11-23T07:03:32,2023-11-23T08:00:00,49269236000117
+49269244000163-1-000130/2023,92505405000702023,00070,2023,Contratação de empresa especializada para fornecimento fracionado de material bibliográfico novo e n,2023-11-22T07:00:30,2023-11-22T08:00:00,49269244000163
 60453032000174-1-000158/2023,15303105000832023,00083,2023,Registro de Preços para contratação de serviços de empresa especializada para aquisição fracionada d,2023-10-17T07:00:16,2023-10-17T10:00:00,60453032000174
+60453032000174-1-000203/2023,15303105001402023,00140,2023,Contratação de pessoa jurídica especializada na prestação de serviços não contínuos de Engenharia de,2023-11-21T07:05:54,2023-11-21T09:00:00,60453032000174
 60746179000152-1-000089/2023,92675305000032023,00003,2023,Contratação de empresa especializada em telecomunicações para prestação de serviço continuado de man,2023-09-08T07:01:16,2023-09-25T08:00:00,60746179000152
+63002141000163-1-000023/2023,92517305000132023,00013,2023,Contratação de solução de acesso WiFi (Cadastro e gerenciamento de usuários para acesso a rede sem f,2023-11-27T07:10:19,2023-11-27T08:00:00,63002141000163
 75095679000149-1-000718/2023,15307905001082023,00108,2023,"Contratação de empresa especializada para a prestação de serviços continuados de marinheiros, visand",2023-10-18T07:07:48,2023-10-23T08:00:00,75095679000149
 75732057000184-1-000006/2023,98747105000482023,00048,2023,"Contratação de pessoa jurídica para o fornecimento de kits de material escolar, para atender as nece",2023-07-17T07:01:34,2023-07-28T08:30:00,75732057000184
 75732057000184-1-000040/2023,98747105000662023,00066,2023,Contratação de pessoa jurídica para fornecimento de equipamentos de proteção individual – EPI’s e eq,2023-09-18T07:00:09,2023-09-29T08:30:00,75732057000184
@@ -1104,9 +1225,11 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 75732057000184-1-000061/2023,98747105000792023,00079,2023,"Contratação de pessoa jurídica para fornecimento, de forma parcelada, de kits de higiene bucal infan",2023-10-24T07:02:12,2023-10-24T08:30:00,75732057000184
 75732057000184-1-000062/2023,98747105000802023,00080,2023,Contratação de pessoa jurídica para o fornecimento de uniformes e botinas para atender as necessidad,2023-10-25T07:01:11,2023-10-25T08:30:00,75732057000184
 75732057000184-1-000065/2023,98747105000812023,00081,2023,Contratação de pessoa jurídica para fornecimento de insumos e produtos para apoiar os participantes ,2023-10-31T07:02:59,2023-10-31T08:30:00,75732057000184
+75732057000184-1-000070/2023,98747105000852023,00085,2023,"Contratação de pessoa jurídica para o fornecimento de kits de material escolar, para atender as nece",2023-11-22T07:08:57,2023-11-22T08:30:00,75732057000184
 75825828000188-1-000025/2023,98751705000592023,00059,2023,Registro de preços para eventual aquisição de materiais de expediente para atender as necessidades d,2023-10-04T07:01:40,2023-10-04T08:00:00,75825828000188
 75825828000188-1-000027/2023,98751705000612023,00061,2023,"Aquisição de equipamentos de uso veterinário: um aparelho de ultrassom, um Botijão de Criogênico e u",2023-10-25T07:00:31,2023-10-25T08:00:00,75825828000188
 75825828000188-1-000030/2023,98751705000642023,00064,2023,Registro de Preços para a aquisição de materiais utilizados em recape asfáltico no Município de Cong,2023-10-25T07:00:40,2023-10-25T08:00:00,75825828000188
+75825828000188-1-000031/2023,98751705000652023,00065,2023,"Registro de preços para contratação de empresa especializada em serviços de engenharia elétrica, com",2023-11-24T07:00:25,2023-11-24T08:00:00,75825828000188
 75927582000155-1-000032/2023,98785705000682023,00068,2023,Aquisição de produtos alimentícios perecíveis e não perecíveis para a merenda da Rede Municipal de E,2023-11-10T07:08:35,2023-11-10T08:00:00,75927582000155
 76205681000196-1-000057/2023,98780905000982023,00098,2023,Registro de Preços para futura e eventual contratação de empresa para fornecimento de Gêneros Alimen,2023-10-17T07:03:50,2023-10-17T08:00:00,76205681000196
 76205681000196-1-000065/2023,98780905001052023,00105,2023,"Contratação de empresa especializada para fornecimento e instalação de persianas, adesivos jateados ",2023-11-08T07:02:51,2023-11-08T08:00:00,76205681000196
@@ -1122,6 +1245,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76245067000158-1-000020/2023,98745305000542023,00054,2023,"Registro de preço para Aquisição de mangueiras de LED e acessórios elétricos, de acordo com as condi",2023-11-07T07:07:19,2023-11-07T08:00:00,76245067000158
 76245067000158-1-000021/2023,98745305000552023,00055,2023,"Contratação de empresa para prestação de serviços instalação, manutenção e desmontagem das peças e m",2023-11-07T07:07:47,2023-11-07T08:00:00,76245067000158
 76282672000107-1-000029/2023,98772905000422023,00042,2023,Registro de preços para aquisição de fraldas geriátricas e infantil para pacientes atendidos pelo de,2023-10-23T07:07:37,2023-10-23T08:00:00,76282672000107
+76282672000107-1-000030/2023,98772905000432023,00043,2023,Contratação de empresa para fornecimento e instalação de luminárias solares para as pistas de caminh,2023-11-01T07:02:13,2023-11-01T08:00:00,76282672000107
 76416940000128-1-001715/2023,92603105000122023,00012,2023,Contratação de empresa especializada na prestação de serviços continuados terceirizados de servente ,2023-09-13T07:00:47,2023-09-27T08:00:00,76416940000128
 76416940000128-1-001755/2023,98786105000422023,00042,2023,Registro de preço para futura e eventual contratação de empresa especializada na prestação de serviç,2023-09-15T07:01:39,2023-09-15T08:00:00,76416940000128
 76416940000128-1-001756/2023,98786105000432023,00043,2023,Registro de preço para futura e eventual aquisição de kits de materiais escolares por meio da rede m,2023-09-15T07:01:57,2023-10-26T08:00:00,76416940000128
@@ -1130,6 +1254,7 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 76416940000128-1-002015/2023,98761905000502023,00050,2023,Contratação DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS COMUNS DE MANUTENÇÃO PREVENTIVA E CO,2023-10-05T07:05:28,2023-10-05T08:00:00,76416940000128
 76416940000128-1-002077/2023,93006805000032023,00003,2023,"Aquisição de 2 (dois) veículos 0 km para uso da Câmara de Vereadores de Pinhão/PR, conforme especifi",2023-10-10T07:08:12,2023-10-10T08:00:00,76416940000128
 76416940000128-1-002651/2023,98761905000572023,00057,2023,"Contratação DE EMPRESA ESPECIALIZADA EM VIAGEM DE TURISMO, PARA REALIZAR PASSEIOS COM GRUPOS DE IDOS",2023-11-10T07:05:19,2023-11-10T08:00:00,76416940000128
+76416940000128-1-002810/2023,98787305000602023,00060,2023,"Aquisição de 01 (um) veículo tipo ambulância simples remoção, destinado a atender as necessidades do",2023-11-14T07:12:25,2023-11-14T08:00:00,76416940000128
 76417005000186-1-000101/2023,92828505001082023,00108,2023,Registro de preços para futuro fornecimento de pulseira de identificação.,2023-10-11T07:00:58,2023-10-11T08:00:00,76417005000186
 76417005000186-1-000102/2023,92828505001092023,00109,2023,Registro de preços para futuro fornecimento de cadeira de rodas para obeso.,2023-10-11T07:01:33,2023-10-11T08:00:00,76417005000186
 76417005000186-1-000118/2023,92828505001172023,00117,2023,Registro de preços para aquisição de materiais de higiene.,2023-10-30T07:00:22,2023-10-30T08:00:00,76417005000186
@@ -1149,6 +1274,9 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 77003424000134-1-000167/2023,98779105001342023,00134,2023,"Aquisição de Hidrômetro Unijato, Vazão mínima 30L/H Vazão nominal 1,5M³/H, mais Kit de Conexões.",2023-10-26T07:03:27,2023-10-26T08:00:00,77003424000134
 77003424000134-1-000176/2023,98779105001362023,00136,2023,"Registro de preços para aquisição de itens (absorvente, sabonete líquido, desodorante, lenço umedeci",2023-11-09T07:03:08,2023-11-09T08:00:00,77003424000134
 77003424000134-1-000179/2023,98779105001372023,00137,2023,Registro de Preços para aquisição de cargas de gás liquefeito de petróleo (GLP) (gás de cozinha) com,2023-11-14T07:10:49,2023-11-14T08:00:00,77003424000134
+77003424000134-1-000194/2023,98779105001412023,00141,2023,Registro de preços para a contratação de empresa especializada em serviço de hospedagem (hotelaria) ,2023-11-24T07:03:18,2023-11-24T08:00:00,77003424000134
+77003424000134-1-000199/2023,98779105001442023,00144,2023,Aquisição de veículos novos que serão destinados ao transporte de usuários do sistema de saúde,2023-11-30T07:07:38,2023-11-30T08:00:00,77003424000134
+77816510000166-1-000003/2023,98756505001682023,00168,2023,Carol - Aquisição de ar condicionado,2023-11-28T07:05:41,2023-11-28T08:00:00,77816510000166
 77817054000179-1-000034/2023,98741705000702023,00070,2023,Contratação de empresa para futura e eventual aquisição de um micro-ônibus para transporte de passag,2023-10-23T07:04:09,2023-10-26T08:00:00,77817054000179
 77817054000179-1-000035/2023,98741705000712023,00071,2023,"Contratação de empresa para aquisição, conserto e manutenção de mangueiras hidráulicas.",2023-10-26T07:02:42,2023-10-26T08:00:00,77817054000179
 77877116000138-1-000014/2023,98799305000152023,00015,2023,Contratação de empresa especializada para a prestação de serviços de instalação de 04 (quatro) usina,2023-07-25T07:03:47,2023-08-28T08:00:00,77877116000138
@@ -1164,19 +1292,26 @@ numeroControlePNCP,idCompra,numeroCompra,anoCompraPncp,objetoCompra,dataPublicac
 82951229000176-1-000231/2023,98810505002522023,00252,2023,Contratação de empresa para o fornecimento de GÊNEROS ALIMENTÍCIOS MAIS PERECÍVEIS (carne congelada ,2023-07-17T07:02:06,2023-07-17T08:00:00,82951229000176
 82951229000176-1-000239/2023,98810505002512023,00251,2023,Contratação de empresa para fornecimento de Equipamentos de cozinha - Buffet/balcão tipo self-servic,2023-07-19T07:05:39,2023-07-19T08:00:00,82951229000176
 82951229000176-1-000257/2023,98810505002982023,00298,2023,"Aquisição de coleiras repelentes de flebotomíneos, para atender às necessidades da Vigilância em Con",2023-08-09T07:02:03,2023-08-09T08:00:00,82951229000176
+82951229000176-1-000349/2023,93054205000012023,00001,2023,"Contratação de prestação de serviços, futura e eventual, por intermédio de operadora ou agência de v",2023-11-17T07:10:23,2023-11-17T08:00:00,82951229000176
 84012012000126-1-000064/2023,45696105000422023,00042,2023,"Eventual AQUISIÇÃO DE MEDICAMENTOS DO GRUPO 1 - ANTI-INFECCIOSO I, PARA ATENDER AS UNIDADES DE SAÚDE",2023-08-09T07:05:00,2023-08-09T08:00:00,84012012000126
 84012012000126-1-000072/2023,45696105000472023,00047,2023,"Eventual aquisição de MEDICAMENTOS DO GRUPO 9 - TGI / METABOLISMO E NUTRIÇÃO, para atender as Unidad",2023-08-17T07:02:57,2023-08-17T08:00:00,84012012000126
 84012012000126-1-000091/2023,45696105000562023,00056,2023,"EVENTUAL Aquisição de Insumos do Grupo 7 - CME, para Atender as Unidades de Saúde do Estado de Rorai",2023-09-12T07:06:02,2023-09-12T08:00:00,84012012000126
 84012012000126-1-000093/2023,45696105000572023,00057,2023,"Aquisição por Sistema de Consignação de Materiais para Procedimentos de Hemodinâmica, Realizados no ",2023-09-13T07:06:24,2023-09-13T08:00:00,84012012000126
 84012012000126-1-000114/2023,45696105000722023,00072,2023,"Eventual aquisição de INSUMOS DO GRUPO 8 - DRENOS, para atender as Unidades de Saúde do Estado de Ro",2023-10-04T07:04:16,2023-10-04T08:00:00,84012012000126
 84012012000126-1-000115/2023,45696105000702023,00070,2023,"EVENTUAL AQUISIÇÃO DE MEDICAMENTOS - CONTROLADOS VIA ORAL I, PARA ATENDER AS UNIDADES de SAÚDE DO ES",2023-10-04T07:04:19,2023-10-04T08:00:00,84012012000126
+84012012000126-1-000148/2023,45696105000822023,00082,2023,Eventual Contratação de empresa especializada para a prestação de serviço de forma contínua de Recep,2023-11-10T07:08:19,2024-02-21T08:00:00,84012012000126
+84012012000126-1-000156/2023,45696105000912023,00091,2023,"EVENTUAL AQUISIÇÃO DE MOBILIÁRIO, PARA ATENDER ESTA SECRETARIA DE ESTADO DA SAÚDE DE RORAIMA – SESAU",2023-11-23T07:03:14,2023-11-23T08:00:00,84012012000126
 86900545000170-1-000069/2023,20300105000072023,00007,2023,"Contratação de empresa especializada para o fornecimento, preparo, transporte e distribuição de refe",2023-10-23T07:03:49,2023-10-23T08:00:00,86900545000170
 86900545000170-1-000070/2023,20300105000082023,00008,2023,"Contratação de empresa especializada na prestação de serviços contínuos com mão de obra exclusiva, d",2023-10-26T07:03:47,2023-10-26T08:00:00,86900545000170
 87088670000190-1-000030/2023,92737405000112023,00011,2023,Contratação de serviços de impressão de materiais gráficos institucionais e de divulgação diversos p,2023-09-25T07:00:07,2023-09-25T08:00:00,87088670000190
 87088670000190-1-000034/2023,92737405000122023,00012,2023,Contratação de empresa especializada e homologada pelo WhatsApp Business API para fornecimento de pl,2023-09-28T07:08:06,2023-09-28T08:00:00,87088670000190
+87934675000196-1-000194/2023,92656005000142023,00014,2023,"Contratar uma empresa especializada na prestação de serviços de Engenharia de Segurança, Medicina do",2023-11-28T07:03:25,2023-11-28T08:00:00,87934675000196
 92518737000119-1-000121/2023,09003005000192023,00019,2023,Prestação de serviços de agenciamento de viagens.,2023-10-03T07:06:31,2023-10-02T11:00:00,92518737000119
 92518737000119-1-000125/2023,09003005000202023,00020,2023,Prestação de serviços continuados de comunicação de dados visando à formação de uma rede de dados co,2023-10-11T07:04:46,2023-10-27T11:00:00,92518737000119
 92518737000119-1-000139/2023,09003005000232023,00023,2023,Aquisição de peças de reposição para o sistema de refrigeração central a serem utilizadas nos chille,2023-10-25T07:02:09,2023-10-25T11:00:00,92518737000119
 92518737000119-1-000140/2023,09003005000242023,00024,2023,"Contratação de empresa para execução dos serviços, com fornecimento de materiais, para ampliação de ",2023-10-25T07:02:17,2023-10-25T11:00:00,92518737000119
+92518737000119-1-000154/2023,09003005000262023,00026,2023,Aquisição de dispensers de papel interfolhado e de papel higiênico para utilização nos prédios Sede ,2023-11-14T07:10:15,2023-11-14T11:00:00,92518737000119
+92518737000119-1-000161/2023,09003005000282023,00028,2023,Contratação de empresa especializada para instalação e manutenção em rufos do tipo “capa” e suportes,2023-11-22T07:06:05,2023-11-22T11:00:00,92518737000119
 95591764000105-1-000083/2023,15316405001742023,00174,2023,Contratação de prestação contínua de serviços gráficos no Campus da Universidade federal de Santa Ma,2023-10-03T07:00:16,2023-10-02T08:00:00,95591764000105
 95591764000105-1-000098/2023,15316405001832023,00183,2023,PRESTAÇÃO DE SERVIÇOS DE APOIO DE ALIMENTAÇÃO (CAFETERIA) CUMULADA COM CONCESSÃO ONEROSA DE USO DE B,2023-10-19T07:00:09,2023-10-19T08:00:00,95591764000105
+95591764000105-1-000105/2023,15316405001882023,00188,2023,"Contratação de serviços de gerenciamento, controle, manutenção preventiva e corretiva, com fornecime",2023-11-14T07:01:18,2023-11-14T08:00:00,95591764000105
