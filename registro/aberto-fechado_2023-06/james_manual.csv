@@ -87,3 +87,4 @@ numeroControlePNCP,idCompra,usuario,data_hora,passada,situacao,motivo,itens_cobe
 93026771000139-1-000003/2023,38945605000042023,james,2026-12-08T18:14:35,manual,,zip sem termos,0,,,,,0,
 18715615000160-1-000433/2023,92793605000432023,james,2026-12-08T18:14:37,manual,,compra sem propostas no site,0,,,,,0,
 95591764000105-1-000035/2023,15316405000482023,james,2026-12-08T18:14:40,manual,,sem a opção no site,0,,,,,0,
+03507415000144-1-000055/2023,92694705000122023,james,2026-12-09T10:54:12,manual,completo,zip baixado (auto),1,1,c90aa18c273cd36fc0b2073fc82d651e8f1ce5f4148c3ad8c715059e57af988e,,,0,
