@@ -2,6 +2,17 @@
 
 Atualize este arquivo ao tomar uma decisão ou concluir um passo (com data).
 
+## Última tarefa — 16/12/2026
+
+Estudo de efeitos isolados de SRP, sigilo e licitantes sobre `pncp_v3.db`: execução concluída às 13h01,
+com ressalvas metodológicas. [Relatório](../analises/isolados_v3_20261214/relatorio.md),
+[conclusão](../analises/isolados_v3_20261214/conclusao.md) e
+[ampliação de fracasso](../analises/isolados_v3_20261214/fracasso.md).
+Mais licitantes se associam a preços relativos menores; SRP e sigilo não apresentam diferença significativa
+no preço relativo nos modelos principais. Resultados associativos, sem identificação causal.
+A ampliação de fracasso usa Holm sobre quatro testes CR1; bootstrap específico não calculado.
+Limitações da implementação e do registro reconstruído estão documentadas no relatório e em `desvios.md`.
+
 ## Decisões tomadas
 
 | Data | Decisão | Motivo |

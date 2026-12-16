@@ -1,0 +1,17 @@
+ms,etapa,itens,sigilosos,srp
+M,"itens dados_abertos, registro_principal = 1",6380378,1381691,4653210
+M,"com catálogo, sigilo, SRP, modo e data conhecidos",4472789,995958,3399252
+M,com licitantes (parser 2.1.0),2998129,703059,2356317
+M,"decididos (homologado, deserto ou fracassado)",4108329,913206,3127558
+M,"homologados, Menor preço",3448498,714977,2622659
+M,valor homologado > 0,3447676,714673,2622006
+M,preço com D2 (suporte do benchmark e corte),2252729,452131,1703939
+M,preço com D1 (estimado > 0 e corte),3406441,693455,2586954
+S,"itens dados_abertos, registro_principal = 1",6380378,1381691,4653210
+S,"com catálogo, sigilo, SRP, modo e data conhecidos",529541,72073,310509
+S,com licitantes (parser 2.1.0),168228,21993,100698
+S,"decididos (homologado, deserto ou fracassado)",490023,65640,289764
+S,"homologados, Menor preço",451730,60047,266221
+S,valor homologado > 0,451645,60047,266208
+S,preço com D2 (suporte do benchmark e corte),288698,34444,179109
+S,preço com D1 (estimado > 0 e corte),443599,58205,262052
