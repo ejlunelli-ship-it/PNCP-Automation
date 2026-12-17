@@ -451,6 +451,8 @@ def baixar(args, abrir, fila):
             destino = pasta_da_compra(c, DADOS / "filtrados" / f"{registro.MODO}_{mes}" / "relatorios")
             if resolvida(destino):
                 continue
+            if args.redividir and not reservar(controle, args.parte[0] if args.parte else 0):
+                continue
             linha = {"numeroControlePNCP": controle, "idCompra": c["idCompra"], "passada": "manual",
                      "situacao": "", "itens_cobertos": 0, "outros_guardados": 0}
             atrasado = ID_COMPRA.fullmatch(c["idCompra"] or "") and zip_atrasado(c["idCompra"])
@@ -458,7 +460,10 @@ def baixar(args, abrir, fila):
                 # chegou depois do tempo-limite numa rodada anterior ("zip não recebido"): usa sem reabrir
                 print(f"[{mes} {i}/{n}] {c['idCompra']}: zip atrasado já em Downloads, sem abrir o site")
                 destino.mkdir(parents=True, exist_ok=True)
-                shutil.move(str(atrasado), destino / f"relatorios-compra-{c['idCompra']}.zip")
+                try:
+                    shutil.move(str(atrasado), destino / f"relatorios-compra-{c['idCompra']}.zip")
+                except FileNotFoundError:
+                    continue  # outro processo pegou o zip
                 fila.submit(processar_zip, mes, destino, linha, args.auto)
                 continue
             if controle in historico.manuais and not args.repetir:
@@ -469,8 +474,6 @@ def baixar(args, abrir, fila):
                 # o site responde "compra não encontrada"; não vale abrir
                 print(f"[{mes} {i}/{n}] {c['idCompra']!r}: idCompra inválido, pulando")
                 anotar_manual(mes, {**linha, "motivo": "idCompra inválido"})
-                continue
-            if args.redividir and not reservar(controle, args.parte[0] if args.parte else 0):
                 continue
             print(f"[{mes} {i}/{n}] {c['idCompra']} - {(c['objetoCompra'] or '')[:60]}")
             url = URL_COMPRA.format(c["idCompra"])

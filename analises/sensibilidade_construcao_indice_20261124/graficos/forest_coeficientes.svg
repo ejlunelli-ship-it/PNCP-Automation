@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="524" viewBox="0 0 930 524">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="26" y="35" font-family="Arial" font-size="20" fill="#27364a">Coeficiente AF − Aberto (lp)</text>
+<line x1="704.1" x2="704.1" y1="55" y2="482" stroke="#a5b0bc" stroke-dasharray="4 4"/>
+<text x="25" y="74" font-family="Arial" font-size="13" fill="#27364a">A1</text>
+<line x1="494.2" x2="775.5" y1="70" y2="70" stroke="#2364aa" stroke-width="2"/>
+<circle cx="633.5" cy="70" r="4" fill="#d97732"/>
+<text x="135" y="74" font-family="Arial" font-size="11" fill="#27364a">-1.91</text>
+<text x="25" y="105" font-family="Arial" font-size="13" fill="#27364a">A2</text>
+<line x1="248.5" x2="773.5" y1="101" y2="101" stroke="#2364aa" stroke-width="2"/>
+<circle cx="516.0" cy="101" r="4" fill="#2364aa"/>
+<text x="135" y="105" font-family="Arial" font-size="11" fill="#27364a">-5.08</text>
+<text x="25" y="136" font-family="Arial" font-size="13" fill="#27364a">A3</text>
+<line x1="469.4" x2="741.8" y1="132" y2="132" stroke="#2364aa" stroke-width="2"/>
+<circle cx="602.6" cy="132" r="4" fill="#2364aa"/>
+<text x="135" y="136" font-family="Arial" font-size="11" fill="#27364a">-2.74</text>
+<text x="25" y="167" font-family="Arial" font-size="13" fill="#27364a">A4</text>
+<line x1="358.1" x2="738.6" y1="163" y2="163" stroke="#2364aa" stroke-width="2"/>
+<circle cx="545.4" cy="163" r="4" fill="#2364aa"/>
+<text x="135" y="167" font-family="Arial" font-size="11" fill="#27364a">-4.29</text>
+<text x="25" y="198" font-family="Arial" font-size="13" fill="#27364a">A5</text>
+<line x1="497.3" x2="768.8" y1="194" y2="194" stroke="#2364aa" stroke-width="2"/>
+<circle cx="631.1" cy="194" r="4" fill="#2364aa"/>
+<text x="135" y="198" font-family="Arial" font-size="11" fill="#27364a">-1.97</text>
+<text x="25" y="229" font-family="Arial" font-size="13" fill="#27364a">B1</text>
+<line x1="247.0" x2="795.0" y1="225" y2="225" stroke="#2364aa" stroke-width="2"/>
+<circle cx="527.2" cy="225" r="4" fill="#2364aa"/>
+<text x="135" y="229" font-family="Arial" font-size="11" fill="#27364a">-4.78</text>
+<text x="25" y="260" font-family="Arial" font-size="13" fill="#27364a">B2</text>
+<line x1="502.4" x2="802.3" y1="256" y2="256" stroke="#2364aa" stroke-width="2"/>
+<circle cx="649.3" cy="256" r="4" fill="#2364aa"/>
+<text x="135" y="260" font-family="Arial" font-size="11" fill="#27364a">-1.48</text>
+<text x="25" y="291" font-family="Arial" font-size="13" fill="#27364a">B3</text>
+<line x1="516.8" x2="840.6" y1="287" y2="287" stroke="#2364aa" stroke-width="2"/>
+<circle cx="675.1" cy="287" r="4" fill="#2364aa"/>
+<text x="135" y="291" font-family="Arial" font-size="11" fill="#27364a">-0.78</text>
+<text x="25" y="322" font-family="Arial" font-size="13" fill="#27364a">B4</text>
+<line x1="255.8" x2="790.2" y1="318" y2="318" stroke="#2364aa" stroke-width="2"/>
+<circle cx="528.8" cy="318" r="4" fill="#2364aa"/>
+<text x="135" y="322" font-family="Arial" font-size="11" fill="#27364a">-4.74</text>
+<text x="25" y="353" font-family="Arial" font-size="13" fill="#27364a">B5</text>
+<line x1="506.4" x2="808.6" y1="349" y2="349" stroke="#2364aa" stroke-width="2"/>
+<circle cx="654.4" cy="349" r="4" fill="#2364aa"/>
+<text x="135" y="353" font-family="Arial" font-size="11" fill="#27364a">-1.34</text>
+<text x="25" y="384" font-family="Arial" font-size="13" fill="#27364a">B6</text>
+<line x1="522.7" x2="848.1" y1="380" y2="380" stroke="#2364aa" stroke-width="2"/>
+<circle cx="681.3" cy="380" r="4" fill="#2364aa"/>
+<text x="135" y="384" font-family="Arial" font-size="11" fill="#27364a">-0.61</text>
+<text x="25" y="415" font-family="Arial" font-size="13" fill="#27364a">B7</text>
+<line x1="247.7" x2="794.4" y1="411" y2="411" stroke="#2364aa" stroke-width="2"/>
+<circle cx="526.9" cy="411" r="4" fill="#2364aa"/>
+<text x="135" y="415" font-family="Arial" font-size="11" fill="#27364a">-4.79</text>
+<text x="25" y="446" font-family="Arial" font-size="13" fill="#27364a">B8</text>
+<line x1="501.4" x2="804.3" y1="442" y2="442" stroke="#2364aa" stroke-width="2"/>
+<circle cx="649.8" cy="442" r="4" fill="#2364aa"/>
+<text x="135" y="446" font-family="Arial" font-size="11" fill="#27364a">-1.47</text>
+<text x="25" y="477" font-family="Arial" font-size="13" fill="#27364a">B9</text>
+<line x1="519.9" x2="853.0" y1="473" y2="473" stroke="#2364aa" stroke-width="2"/>
+<circle cx="682.9" cy="473" r="4" fill="#2364aa"/>
+<text x="135" y="477" font-family="Arial" font-size="11" fill="#27364a">-0.57</text>
+<text x="334.1" y="508" text-anchor="middle" font-family="Arial" font-size="11">-10</text>
+<text x="519.1" y="508" text-anchor="middle" font-family="Arial" font-size="11">-5</text>
+<text x="704.1" y="508" text-anchor="middle" font-family="Arial" font-size="11">0</text>
+<text x="889.0" y="508" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+</svg>

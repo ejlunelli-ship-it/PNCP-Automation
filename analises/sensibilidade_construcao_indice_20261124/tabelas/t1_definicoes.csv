@@ -1,0 +1,15 @@
+﻿variante,formula,peso_referencia,cobertura_minima,propriedade
+A1,exp(mean_j log(P_j)),igual por item,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,multiplicativa
+A2,mean_j P_j,igual por item,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,cauda alta pesa muito
+A3,median_j P_j,igual por item,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,robusta a caudas
+A4,mean_j P_j apos floor(0.1*n) por cauda,igual por item,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,aparada
+A5,exp(mean_j log(P_j) apos floor(0.1*n) por cauda),igual por item,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,aparada
+B1,aritmetica entre UASGs de aritmetica dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,cauda alta pesa muito
+B2,geometrica entre UASGs de aritmetica dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,multiplicativa
+B3,mediana entre UASGs de aritmetica dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,robusta a caudas
+B4,aritmetica entre UASGs de geometrica dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,cauda alta pesa muito
+B5,geometrica entre UASGs de geometrica dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,multiplicativa
+B6,mediana entre UASGs de geometrica dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,robusta a caudas
+B7,aritmetica entre UASGs de mediana dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,cauda alta pesa muito
+B8,geometrica entre UASGs de mediana dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,multiplicativa
+B9,mediana entre UASGs de mediana dentro da UASG,igual por UASG comparadora,5 itens; 3 outras UASGs; CATMAT x unidade normalizada x trimestre,robusta a caudas

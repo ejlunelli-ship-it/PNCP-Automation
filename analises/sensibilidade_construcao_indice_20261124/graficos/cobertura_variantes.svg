@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="510" viewBox="0 0 930 510">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="26" y="35" font-family="Arial" font-size="20" fill="#27364a">Cobertura de itens na amostra própria de cada referência</text>
+<text x="25" y="74" font-family="Arial" font-size="12">A1</text>
+<rect x="180" y="64" width="619.6" height="12" fill="#2364aa"/>
+<text x="809.6" y="74" font-family="Arial" font-size="11">1,519,972</text>
+<text x="25" y="104" font-family="Arial" font-size="12">A2</text>
+<rect x="180" y="94" width="592.0" height="12" fill="#2364aa"/>
+<text x="782.0" y="104" font-family="Arial" font-size="11">1,452,123</text>
+<text x="25" y="134" font-family="Arial" font-size="12">A3</text>
+<rect x="180" y="124" width="618.0" height="12" fill="#2364aa"/>
+<text x="808.0" y="134" font-family="Arial" font-size="11">1,515,889</text>
+<text x="25" y="164" font-family="Arial" font-size="12">A4</text>
+<rect x="180" y="154" width="608.5" height="12" fill="#2364aa"/>
+<text x="798.5" y="164" font-family="Arial" font-size="11">1,492,762</text>
+<text x="25" y="194" font-family="Arial" font-size="12">A5</text>
+<rect x="180" y="184" width="619.5" height="12" fill="#2364aa"/>
+<text x="809.5" y="194" font-family="Arial" font-size="11">1,519,556</text>
+<text x="25" y="224" font-family="Arial" font-size="12">B1</text>
+<rect x="180" y="214" width="590.9" height="12" fill="#2364aa"/>
+<text x="780.9" y="224" font-family="Arial" font-size="11">1,449,466</text>
+<text x="25" y="254" font-family="Arial" font-size="12">B2</text>
+<rect x="180" y="244" width="619.4" height="12" fill="#2364aa"/>
+<text x="809.4" y="254" font-family="Arial" font-size="11">1,519,507</text>
+<text x="25" y="284" font-family="Arial" font-size="12">B3</text>
+<rect x="180" y="274" width="619.1" height="12" fill="#2364aa"/>
+<text x="809.1" y="284" font-family="Arial" font-size="11">1,518,569</text>
+<text x="25" y="314" font-family="Arial" font-size="12">B4</text>
+<rect x="180" y="304" width="592.3" height="12" fill="#2364aa"/>
+<text x="782.3" y="314" font-family="Arial" font-size="11">1,453,018</text>
+<text x="25" y="344" font-family="Arial" font-size="12">B5</text>
+<rect x="180" y="334" width="620.0" height="12" fill="#2364aa"/>
+<text x="810.0" y="344" font-family="Arial" font-size="11">1,520,876</text>
+<text x="25" y="374" font-family="Arial" font-size="12">B6</text>
+<rect x="180" y="364" width="619.6" height="12" fill="#2364aa"/>
+<text x="809.6" y="374" font-family="Arial" font-size="11">1,519,966</text>
+<text x="25" y="404" font-family="Arial" font-size="12">B7</text>
+<rect x="180" y="394" width="591.6" height="12" fill="#2364aa"/>
+<text x="781.6" y="404" font-family="Arial" font-size="11">1,451,125</text>
+<text x="25" y="434" font-family="Arial" font-size="12">B8</text>
+<rect x="180" y="424" width="619.9" height="12" fill="#2364aa"/>
+<text x="809.9" y="434" font-family="Arial" font-size="11">1,520,695</text>
+<text x="25" y="464" font-family="Arial" font-size="12">B9</text>
+<rect x="180" y="454" width="619.4" height="12" fill="#2364aa"/>
+<text x="809.4" y="464" font-family="Arial" font-size="11">1,519,459</text>
+</svg>

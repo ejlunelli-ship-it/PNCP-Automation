@@ -186,3 +186,88 @@ padronizada, com protocolo fixado antes da estimação, comando único (`executa
 - **Conclusão:** não há identificação causal convincente.
 
 A amostra analítica fica fora do git (`D:\efeito_modos_trabalho\`). Os testes rodam num mundo sintético com efeito conhecido.
+
+**Validação técnica da cesta padronizada — 25/11/2026**
+
+[`validacao_tecnica_cesta_20261125/`](validacao_tecnica_cesta_20261125/relatorio.md) audita 100% das descrições dos produtos
+candidatos e prepara a revisão humana. Protocolo em [`protocolo_validacao.md`](validacao_tecnica_cesta_20261125/protocolo_validacao.md);
+o comando único é `scripts/executar.py` e há 39 testes. Nenhuma etapa lê preço, modo de disputa ou resultado econométrico.
+
+- **P1 (classe A ∩ cenário rigoroso):** 4.122 produtos, 8.324 descrições, 6.282 variantes normalizadas.
+- **Auditoria:** 96,5% sem divergência no texto do catálogo, 143 a examinar e 1 conflito objetivo (desmembrável).
+- **Formulários:** prontos para o piloto (100) e para todo o P1.
+- **Aprovação:** nenhum produto aprovado; a cesta validada só nasce de decisões humanas documentadas
+  (`concluir --exigir-dupla-revisao`).
+
+**Validação técnica automática da cesta P1 (validador 2.0.0) — 25/11/2026**
+
+[`validacao_tecnica_cesta_20261125/saidas/auto_P1_20261125/`](validacao_tecnica_cesta_20261125/saidas/auto_P1_20261125/relatorio.md)
+é um modo novo, sem revisores humanos. Método em
+[`metodologia_automatica.md`](validacao_tecnica_cesta_20261125/metodologia_automatica.md); comando
+`executar.py auto-executar --prioridade P1`.
+
+- **Fontes:** confronta as 6.282 variantes com as características oficiais do CATMAT (API pública de dados abertos)
+  e 400 termos de referência e editais do PNCP.
+- **Família:** S1 `AUTO_VALIDADO_CATALOGO` 3.065; S2 com ressalva 107; inconclusivos 949; desmembrado 1 (CP1860).
+- **Item:** `AUTO_VALIDADO_ITEM` 36 itens em 29 compras.
+- **Alcance:** S1 valida o catálogo, não cada contratação.
+- **Garantias:** sem preço nem modo de disputa; 78 testes.
+
+**Rodada exploratória A × AF na cesta P1 validada automaticamente (S1) — 25/11/2026**
+
+[`efeito_modos_cesta_auto_S1_20261125/`](efeito_modos_cesta_auto_S1_20261125/relatorio.md) reestima o estudo anterior
+sem modificar o código.
+
+- **Amostras:** S1 (3.065 produtos), S1+S2, P1 e a cesta.
+- **Protocolo:** congelamento antes de acessar preços; protocolo próprio. **Não é** a execução confirmatória do protocolo
+  anterior.
+- **Resultados na S1:**
+  - E3 −5,1 lp, contra −6,0 na cesta;
+  - E7 −2,2 lp, sem significância;
+  - dCDH −6,5 lp, IC95 [−14,9; 2,0], Holm 0,40;
+  - os placebos pré-troca continuam positivos e significativos (+11,7 lp);
+  - o HonestDiD inclui zero.
+- **Leitura:** a homogeneidade de catálogo não muda o quadro e não há identificação causal. Conclusão em
+  [`conclusao.md`](efeito_modos_cesta_auto_S1_20261125/conclusao.md).
+
+**Risk-set matching + DiD na cesta S1 — 25/11/2026**
+
+[`risk_set_matching_s1_20261125/`](risk_set_matching_s1_20261125/relatorio.md) pareia cada UASG que troca de modo com
+UASGs do mesmo trimestre e do mesmo modo de origem, depois estima um DiD com peso igual por evento.
+
+- **Comando:** `python executar.py`, com retomada por hashes.
+- **Protocolo:** Fase I (desenho, pares e placebos reservados) congelada antes de qualquer desfecho pós-tratamento.
+- **Resultado:** **sem suporte**. Dos 309 eventos inequívocos da janela, restam 4 pareados e 2 estimáveis, todos
+  adoções. As estimativas são descritivas.
+- **Leitura:** o matching não melhora a identificação. Conclusão em
+  [`conclusao.md`](risk_set_matching_s1_20261125/conclusao.md); 40 testes.
+
+**Associação A × AF na cesta S1 com efeitos fixos (M1–M5) — 25/11/2026**
+
+[`associacao_modos_s1_fe_20261125/`](associacao_modos_s1_fe_20261125/relatorio.md) estima a associação em 485 mil
+observações compra × produto S1, sem exigir referência A1.
+
+- **M1** (UF × produto × trimestre + CNPJ): −4,65 lp.
+- **M2** (+ CNPJ × produto): −4,96.
+- **M3** (CNPJ × produto × trimestre): −6,25, com 3,4 órgãos efetivos.
+- **M4** (+ UASG): −4,24, com p WCR = 0,19.
+- **M5** (UASG × produto × trimestre): +1,5, mas com 301 compras; na mesma amostra, M1 também dá cerca de 0.
+- **Inferência:** nenhum resultado é robusto pela regra predefinida (G* < 20).
+- **Leitura:** associação condicional, não causal. Conclusão em
+  [`conclusao.md`](associacao_modos_s1_fe_20261125/conclusao.md); 22 testes.
+
+**Efeito do orçamento sigiloso × aberto no resultado do pregão — 26/11/2026**
+
+[`efeito_sigilo_20261126/`](efeito_sigilo_20261126/relatorio.md) testa, em 3,9 milhões de itens homologados e 4,6 milhões
+decididos do Compras.gov.br (2023–2026, materiais), se o sigilo do orçamento muda o desconto, o preço relativo e o
+desfecho do item.
+
+- **Abordagens:** escada de efeitos fixos (M1–M5), WCR, CEM, IPW/DR, Oster, IV *leave-out* e estudo de eventos.
+- **Preço relativo (D2):** nulo; M3 −0,1 lp [−2,1; 1,9]; M4 +0,5 [−1,1; 2,0]; p de Holm = 1.
+- **Desconto sobre o estimado (D1):** +3,9 lp em M3, mas é artefato do estimado mais alto (placebo V1 +2,4; some em M4).
+- **Processo:** mais fracassados (+1,3 a +3,7 p.p.), menos desertos (≈ −1,2 p.p.), homol −2,6 p.p. em M4 (Holm
+  0,005); cerca de 20% mais fornecedores no AF (PDFs).
+- **Ressalvas:** concentração (um ente com 30% dos sigilosos; 12 a 17 clusters efetivos em M4); o estudo de eventos
+  rejeita as pré-tendências.
+- **Leitura:** associação condicional. Conclusão em [`conclusao.md`](efeito_sigilo_20261126/conclusao.md).
+

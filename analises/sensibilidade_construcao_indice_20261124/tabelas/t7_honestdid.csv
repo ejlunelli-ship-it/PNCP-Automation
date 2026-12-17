@@ -1,0 +1,6 @@
+﻿variante,status,intervalo_robusto_inf,intervalo_robusto_sup,restricao,motivo,limitacao
+A1,nao executado,,,Relative Magnitudes Mbar=1,pacote HonestDiD ausente no R local; requer covariancia propria por desfecho,apenas um trimestre pre-tratamento
+A2,nao executado,,,Relative Magnitudes Mbar=1,pacote HonestDiD ausente no R local; requer covariancia propria por desfecho,apenas um trimestre pre-tratamento
+A3,nao executado,,,Relative Magnitudes Mbar=1,pacote HonestDiD ausente no R local; requer covariancia propria por desfecho,apenas um trimestre pre-tratamento
+B2,nao executado,,,Relative Magnitudes Mbar=1,pacote HonestDiD ausente no R local; requer covariancia propria por desfecho,apenas um trimestre pre-tratamento
+B5,nao executado,,,Relative Magnitudes Mbar=1,pacote HonestDiD ausente no R local; requer covariancia propria por desfecho,apenas um trimestre pre-tratamento

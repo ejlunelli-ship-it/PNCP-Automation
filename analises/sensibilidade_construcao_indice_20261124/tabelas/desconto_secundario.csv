@@ -1,0 +1,2 @@
+﻿indicador,coef_pontos_percentuais,ic95_t_inf,ic95_t_sup,p_wcr,eventos,orgaos,nota
+100*(1-P/E),1.4733293918811414,0.14857900662610166,2.7980797771361807,0.0423042304230423,115,57,"desconto original exclui sigilosos e valores fora de [-100%,99%]; não equivale a preço relativo"
