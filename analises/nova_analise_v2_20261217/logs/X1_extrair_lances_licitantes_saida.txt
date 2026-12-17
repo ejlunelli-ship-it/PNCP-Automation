@@ -1,0 +1,152 @@
+[2026-12-17 11:02:55] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-17 11:02:55] licitantes: arquivo já existe; leitura pulada
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:07:47] lances: 10,000,000 linhas; 4.9 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:12:43] lances: 20,000,000 linhas; 9.8 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:17:34] lances: 30,000,000 linhas; 14.6 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:22:28] lances: 40,000,000 linhas; 19.5 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:27:19] lances: 50,000,000 linhas; 24.4 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:32:04] lances: 60,000,000 linhas; 29.1 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:36:54] lances: 70,000,000 linhas; 34.0 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:41:44] lances: 80,000,000 linhas; 38.8 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:46:35] lances: 90,000,000 linhas; 43.7 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:51:21] lances: 100,000,000 linhas; 48.4 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 11:56:11] lances: 110,000,000 linhas; 53.3 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:01:01] lances: 120,000,000 linhas; 58.1 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:05:56] lances: 130,000,000 linhas; 63.0 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:10:46] lances: 140,000,000 linhas; 67.8 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:15:34] lances: 150,000,000 linhas; 72.6 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:21:29] lances: 160,000,000 linhas; 78.6 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:27:25] lances: 170,000,000 linhas; 84.5 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:33:17] lances: 180,000,000 linhas; 90.4 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:39:07] lances: 190,000,000 linhas; 96.2 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-17 12:44:52] lances: 200,000,000 linhas; 101.9 min
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso em min(ts) :
+  nenhum argumento não faltante para min; retornando Inf
+          used (Mb) gc trigger  (Mb) max used (Mb)
+Ncells  967589 51.7    2845464 152.0  3556830  190
+Vcells 2656469 20.3   40952584 312.5 66047773  504
+[2026-12-17 12:46:56] impressão digital do banco conferida (tamanho e mtime iguais)
+           used  (Mb) gc trigger  (Mb)  max used  (Mb)
+Ncells  4314842 230.5    6640370 354.7   4318203 230.7
+Vcells 60057855 458.3  125712244 959.2 103017958 786.0
+[2026-12-17 12:47:09] lances: 203,601,073 linhas lidas; 4,519,694 itens × etapa; 0 com blocos não contíguos; 104.2 min
+[2026-12-17 12:47:12] trabalho: D:/nova analise segunda versao/trabalho/lances_item_etapa.fst (4519694 linhas, 155 MB)
+[2026-12-17 12:47:13] gravado D:/nova analise segunda versao/resultados/X1_extracao/extracao_lances_licitantes.json
+[2026-12-17 12:47:13] fim; duração 104.3 min; memória máx. R 1190 MB

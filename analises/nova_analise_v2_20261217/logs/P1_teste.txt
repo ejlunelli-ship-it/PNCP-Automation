@@ -1,0 +1,47 @@
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/A_estimativas_inferencias.csv (3 linhas)
+[2026-12-16 23:41:46] τ_AF = -2.43; EP CR1 1.90; EP IF (tratadas+controles) 1.97; EP boot conjunto 2.13
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_matriz_reutilizacao_evento_controle.csv (26837 linhas)
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_reutilizacao_por_cnpj_controle.csv (1097 linhas)
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_reutilizacao_resumo.csv (1 linhas)
+[2026-12-16 23:41:51] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/C_falsificacoes_diagnosticos.csv (4 linhas)
+[2026-12-16 23:41:56] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/C_desfechos_placebo.csv (7 linhas)
+[2026-12-16 23:41:57] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/D_roth2022_poder_vies.csv (23 linhas)
+[2026-12-16 23:41:57] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/D_roth2022_resumo.json
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em .ARP_computeCI(betahat = betahat, sigma = sigma, numPrePeriods = numPrePeriods,  :
+  CI is open at one of the endpoints; CI length may not be accurate
+Aviso em .ARP_computeCI(betahat = betahat, sigma = sigma, numPrePeriods = numPrePeriods,  :
+  CI is open at one of the endpoints; CI length may not be accurate
+Aviso em .ARP_computeCI(betahat = betahat, sigma = sigma, numPrePeriods = numPrePeriods,  :
+  CI is open at one of the endpoints; CI length may not be accurate
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+[2026-12-16 23:43:55] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/E_perfis_evento.csv (10 linhas)
+[2026-12-16 23:43:55] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/E_honestdid_W6_W12.csv (24 linhas)
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+NOTE: The fixed-effects are not regular, they cannot be straightforwardly interpreted.
+[2026-12-16 23:44:32] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/F_bjs_bootstrap_imputacao.csv (1 linhas)
+[2026-12-16 23:44:32] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/G_wald_reescala.json
+[2026-12-16 23:44:39] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/H_eventos_ficticios_replicas.csv (3 linhas)
+[2026-12-16 23:44:39] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/H_calibracao_resumo.csv (1 linhas)
+[2026-12-16 23:44:47] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/I_did_sintetico_solver.csv (4 linhas)
+[2026-12-16 23:44:48] fim; duração 3.4 min; memória máx. R 1439 MB

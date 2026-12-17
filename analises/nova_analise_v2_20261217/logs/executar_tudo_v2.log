@@ -1,0 +1,15 @@
+==== reinício 2026-12-17 09:52:42: P3 P2 X1 X2 P4 P6 P7 P8 P9
+2026-12-17 10:18:01  P3_validacao_dcdh_sdid           código 0  25.3 min
+2026-12-17 11:02:54  P2_validacao_inferencia          código 0  44.9 min
+2026-12-17 12:47:14  X1_extrair_lances_licitantes     código 0  104.3 min
+2026-12-17 12:53:08  X2_extrair_descricoes_pdf        código 0  5.9 min
+2026-12-17 13:05:17  P4_cesta_auditoria               código 1  12.2 min
+falhou:  P4_cesta_auditoria  (segue para o próximo)
+2026-12-17 13:05:53  P6_duracao_aleatoria             código 0  0.6 min
+2026-12-17 14:31:26  P7_heterogeneidade_formal        código 0  85.5 min
+2026-12-17 15:23:07  P8_A1_bootstrap_referencia       código 0  51.7 min
+2026-12-17 15:29:43  P9_fornecedores_redes            código 1  6.6 min
+falhou:  P9_fornecedores_redes  (segue para o próximo)
+==== relançamento 2026-12-17 15:30:21: P9 P4 (correções)
+2026-12-17 15:37:36  P9_fornecedores_redes            código 0  7.2 min
+2026-12-17 15:50:45  P4_cesta_auditoria               código 0  13.2 min

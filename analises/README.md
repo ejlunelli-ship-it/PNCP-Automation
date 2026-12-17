@@ -271,3 +271,23 @@ desfecho do item.
   rejeita as pré-tendências.
 - **Leitura:** associação condicional. Conclusão em [`conclusao.md`](efeito_sigilo_20261126/conclusao.md).
 
+
+**Nova análise em R, 2ª versão, após o parecer externo — 17/12/2026**
+
+[`nova_analise_v2_20261217/`](nova_analise_v2_20261217/relatorio_v2.md) revê a nova análise em R da 1ª versão
+(16/12/2026, `D:\nova analise\`) conforme o parecer externo de 16/12/2026. Começar por
+[`LEIA-ME.md`](nova_analise_v2_20261217/LEIA-ME.md); a resposta item a item está em
+[`00_resposta_ao_parecer.md`](nova_analise_v2_20261217/notas_metodologicas/00_resposta_ao_parecer.md).
+
+- **Leitura:** sem regra binária de causalidade; o resultado é uma faixa de efeitos compatíveis, com hipóteses
+  explícitas.
+- **C1 (troca de modo na UASG):** −2,4 lp; com a dependência dos controles tratada, IC até [−6,5; +2,1]. O pré-teste
+  tem pouco poder (Roth 2022). HonestDiD W = 6, M̄ = 0,5: [−11,3; +3,9].
+- **Painéis A2/A5:** placebos com dados reais rejeitam 10–20% a 5%. Calibrado, o A5 (−6,5 lp) continua fora da
+  distribuição placebo; o A2 (−4,5) fica com p de 0,017 a 0,08.
+- **Novos estudos:**
+  - homogeneidade da cesta pela descrição do PDF;
+  - endogeneidade da troca (calendário, órgão, efeito comprador);
+  - duração aleatória (inviável);
+  - painel comprador–fornecedor e sinais de coordenação (Conley–Decarolis), que não são prova de conluio.
+- **Fora do Git:** os arquivos de trabalho (`trabalho/*.fst`, lances e licitantes extraídos de `D:\pncp_v3.db`).

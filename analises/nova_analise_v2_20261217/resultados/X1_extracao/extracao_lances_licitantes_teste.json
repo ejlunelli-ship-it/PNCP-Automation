@@ -1,0 +1,11 @@
+{
+  "banco": {
+    "arquivo": "D:/pncp_v3.db",
+    "bytes": "123445673984",
+    "mtime": "2026-12-13 17:20:56.354"
+  },
+  "linhas_lances": 60000,
+  "itens_etapa": 171,
+  "dup": 0,
+  "fim": "2026-12-17 09:52:32"
+}

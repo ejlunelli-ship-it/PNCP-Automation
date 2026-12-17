@@ -1,0 +1,11 @@
+Aviso em `[.data.table`(dA2, , `:=`(ben, factor(beneficio))) :
+  Uma cópia rasa desta data.table foi feita de forma que := possa adicionar ou remover 1 colunas por referência. Anteriormente, esta data.table foi copiada pelo R (ou foi criado manualmente usando structure() ou similar). Evite names<- e attr<-, que no R atualmente (e estranhamente) podem copiar toda a data.table. Use em vez disso a sintaxe set* para evitar copiar: ?set, ?setnames e ?setattr. Também não é incomum que pacotes que desconhecem o data.table produzam tabelas afetadas por essa questão. Se esta mensagem não ajudar, por favor, relate isso no rastreador de problemas do data.table para que a causa raiz possa ser corrigida ou esta mensagem melhorada.
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1232345  65.9    3730804  199.3   2871770  153.4
+Vcells 80931639 617.5  554872534 4233.4 692982792 5287.1
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1232365  65.9    3730804  199.3   2871770  153.4
+Vcells 80931719 617.5  443898028 3386.7 692982792 5287.1
+[2026-12-17 00:19:28] gravado D:/nova analise segunda versao/resultados/P2_validacao_inferencia/1_wcr_classico_vs_escores.csv (2 linhas)
+[2026-12-17 00:20:32] lnP100 D1: 25 de 300
+[2026-12-17 00:21:29] lnP100 D1: 50 de 300

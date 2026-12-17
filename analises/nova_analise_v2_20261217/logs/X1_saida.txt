@@ -1,0 +1,49 @@
+[2026-12-16 23:33:08] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-16 23:34:41] licitantes: 10,000,000 linhas
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-16 23:36:14] licitantes: 20,000,000 linhas
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+[2026-12-16 23:37:50] licitantes: 30,000,000 linhas
+Aviso: Column `melhor_lance`: mixed type, first seen values of type real, coercing other values of type integer64
+Aviso: Column `valor_ofertado`: mixed type, first seen values of type real, coercing other values of type integer64
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   4974184  265.7    8474562  452.6   4993803  266.7
+Vcells 252465948 1926.2  582137044 4441.4 483385008 3688.0
+[2026-12-16 23:38:09] licitantes: 30,783,373 linhas em 5.0 min
+[2026-12-16 23:38:25] trabalho: D:/nova analise segunda versao/trabalho/licitantes.fst (30783373 linhas, 832 MB)
+          used (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  942688 50.4    6779650  362.1   4993803  266.7
+Vcells 5750825 43.9  465709636 3553.1 483385008 3688.0
+Aviso: Column `valor`: mixed type, first seen values of type real, coercing other values of type integer64
+Error in if (any(valido & ts <= t_ini_aberta + 900)) min(valor[valido &  : 
+  valor ausente onde TRUE/FALSE necessário
+Calls: agrega -> [ -> [.data.table
+Execução interrompida

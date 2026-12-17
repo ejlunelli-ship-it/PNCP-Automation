@@ -1,0 +1,14 @@
+{
+  "F1": 0.254807730827571,
+  "ep_F1": 3.71242618217947,
+  "tau": -2.43213255881641,
+  "ep_tau": 2.07032210902278,
+  "cov_F1_tau": -0.181618362758821,
+  "gamma_poder_50": 7.27594312371797,
+  "gamma_poder_80": 10.4008006582287,
+  "vies_tau_gamma50": 14.5518862474359,
+  "vies_tau_gamma80": 20.8016013164574,
+  "vies_cond_gamma50": 14.5128703264621,
+  "vies_cond_gamma80": 20.7331211419914,
+  "hipotese": "tendência linear relativa δ_ℓ = γ(ℓ+1), ℓ em trimestres, base ℓ = −1; E[F1] = −γ; viés de τ (meias janelas de 6 meses) = 2γ"
+}

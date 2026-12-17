@@ -1,0 +1,24 @@
+
+===== P7_heterogeneidade_formal — início 2026-12-17 13:05:54 =====
+[2026-12-17 13:12:01] A6 sigilo: D1 por modo
+[2026-12-17 13:22:44] A6 sigilo: D2 por modo
+[2026-12-17 13:26:52] A6 sigilo: D1 por esfera_c
+[2026-12-17 13:32:23] A6 sigilo: D2 por esfera_c
+[2026-12-17 13:35:45] A6 sigilo: D1 por terc_q
+[2026-12-17 13:42:58] A6 sigilo: D2 por terc_q
+[2026-12-17 13:47:55] A6 sigilo: D1 por ano_pub
+[2026-12-17 13:53:14] A6 sigilo: D2 por ano_pub
+[2026-12-17 13:54:49] A7 licitantes: D1 por modo
+[2026-12-17 13:58:33] A7 licitantes: D2 por modo
+[2026-12-17 14:01:25] A7 licitantes: V1 por modo
+[2026-12-17 14:03:56] A7 licitantes: D1 por esfera_c
+[2026-12-17 14:07:19] A7 licitantes: D2 por esfera_c
+[2026-12-17 14:09:17] A7 licitantes: V1 por esfera_c
+[2026-12-17 14:10:51] A7 licitantes: D1 por terc_q
+[2026-12-17 14:15:35] A7 licitantes: D2 por terc_q
+[2026-12-17 14:18:50] A7 licitantes: V1 por terc_q
+[2026-12-17 14:21:37] A7 licitantes: D1 por ano_pub
+[2026-12-17 14:25:34] A7 licitantes: D2 por ano_pub
+[2026-12-17 14:28:43] A7 licitantes: V1 por ano_pub
+[2026-12-17 14:31:25] gravado D:/nova analise segunda versao/resultados/P7_heterogeneidade_formal/heterogeneidade_testes_formais.csv (75 linhas)
+[2026-12-17 14:31:25] fim; duração 85.5 min; memória máx. R 4532 MB

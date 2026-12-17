@@ -1,0 +1,44 @@
+{
+  "eventos": 335,
+  "cnpjs_com_2_ou_mais_eventos": 45,
+  "eventos_nesses_cnpjs": 205,
+  "pct_eventos_com_outra_uasg_do_cnpj_a_2_meses": 44.390243902439,
+  "pct_esperado_meses_ao_acaso": 38.5721951219512,
+  "p_permutacao": 0.038961038961039,
+  "qui_quadrado_calendario": 100.116417910448,
+  "p_calendario": 3.43978008970087e-08,
+  "meses_com_mais_eventos": [
+    {
+      "mes": "2026-04",
+      "N": 24
+    },
+    {
+      "mes": "2024-07",
+      "N": 17
+    },
+    {
+      "mes": "2024-08",
+      "N": 16
+    },
+    {
+      "mes": "2025-02",
+      "N": 16
+    },
+    {
+      "mes": "2026-03",
+      "N": 16
+    },
+    {
+      "mes": "2025-01",
+      "N": 14
+    },
+    {
+      "mes": "2025-05",
+      "N": 14
+    },
+    {
+      "mes": "2025-07",
+      "N": 14
+    }
+  ]
+}

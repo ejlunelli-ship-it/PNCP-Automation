@@ -1,0 +1,17 @@
+           used  (Mb) gc trigger  (Mb) max used  (Mb)
+Ncells  1412122  75.5    3313295 177.0  1793805  95.8
+Vcells 23870915 182.2   78468314 598.7 70372921 537.0
+[2026-12-17 15:37:58] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/1_regra_v1_descricao_resumida.csv (1 linhas)
+           used  (Mb) gc trigger  (Mb)  max used  (Mb)
+Ncells  2105095 112.5    3313295 177.0   2324908 124.2
+Vcells 54942936 419.2  113170371 863.5 110214109 840.9
+           used  (Mb) gc trigger  (Mb)  max used  (Mb)
+Ncells  1210255  64.7    3313295 177.0   2324908 124.2
+Vcells 17972933 137.2   90536297 690.8 110214109 840.9
+[2026-12-17 15:50:21] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/2_familias_descricao_detalhada.csv (16914 linhas)
+[2026-12-17 15:50:21] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/2_resumo_por_classe.csv (3 linhas)
+[2026-12-17 15:50:21] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/2_cobertura.csv (1 linhas)
+[2026-12-17 15:50:25] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/3_cobertura_por_modo.csv (2 linhas)
+[2026-12-17 15:50:43] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/3_sensibilidade_associacao.csv (6 linhas)
+[2026-12-17 15:50:45] gravado D:/nova analise segunda versao/resultados/P4_cesta_auditoria/4_amostra_auditoria_externa_cega.csv (750 linhas)
+[2026-12-17 15:50:45] fim; duração 13.1 min; memória máx. R 1992 MB

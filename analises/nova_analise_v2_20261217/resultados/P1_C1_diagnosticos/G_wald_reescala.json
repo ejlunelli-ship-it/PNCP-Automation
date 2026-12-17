@@ -1,0 +1,6 @@
+{
+  "tau": -2.43213255881641,
+  "primeiro_estagio_dif_parcela_AF": 0.71521621051398,
+  "wald": -3.40055569639367,
+  "leitura": "Reescala τ pela variação média da parcela AF (com sinal). Só é efeito por 100 p.p. de AF se a troca afetar o preço apenas pela parcela AF (exclusão) e de forma monótona; não é variável instrumental exógena."
+}

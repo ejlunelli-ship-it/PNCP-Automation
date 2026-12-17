@@ -1,0 +1,4 @@
+[2026-12-17 12:52:51] impressão digital do banco conferida (tamanho e mtime iguais)
+[2026-12-17 12:52:51] descrições: 4018922; com texto: 4018922
+[2026-12-17 12:53:07] trabalho: D:/nova analise segunda versao/trabalho/descricoes_pdf.fst (4018922 linhas, 503 MB)
+[2026-12-17 12:53:07] fim; duração 5.9 min; memória máx. R 516 MB

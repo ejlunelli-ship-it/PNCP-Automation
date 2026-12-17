@@ -1,0 +1,86 @@
+
+===== X1_extrair_lances_licitantes — início 2026-12-16 23:32:40 =====
+[2026-12-16 23:32:40] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+
+===== X1_extrair_lances_licitantes — início 2026-12-16 23:32:47 =====
+[2026-12-16 23:32:47] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-16 23:32:47] licitantes: 35.000 linhas
+[2026-12-16 23:32:47] licitantes: 60.000 linhas em 0.0 min
+[2026-12-16 23:32:48] trabalho: D:/nova analise segunda versao/trabalho/licitantes_teste.fst (60000 linhas, 2 MB)
+
+===== X1_extrair_lances_licitantes — início 2026-12-16 23:33:00 =====
+[2026-12-16 23:33:00] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-16 23:33:00] licitantes: 35,000 linhas
+[2026-12-16 23:33:00] licitantes: 60,000 linhas em 0.0 min
+[2026-12-16 23:33:00] trabalho: D:/nova analise segunda versao/trabalho/licitantes_teste.fst (60000 linhas, 2 MB)
+[2026-12-16 23:33:02] impressão digital do banco conferida (tamanho e mtime iguais)
+[2026-12-16 23:33:02] lances: 60,000 linhas lidas; 171 itens × etapa; 0 com blocos não contíguos; 0.0 min
+[2026-12-16 23:33:02] trabalho: D:/nova analise segunda versao/trabalho/lances_item_etapa_teste.fst (171 linhas, 0 MB)
+[2026-12-16 23:33:02] gravado D:/nova analise segunda versao/resultados/X1_extracao/extracao_lances_licitantes_teste.json
+[2026-12-16 23:33:02] fim; duração 0.0 min; memória máx. R 144 MB
+
+===== X1_extrair_lances_licitantes — início 2026-12-16 23:33:08 =====
+[2026-12-16 23:33:08] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-16 23:34:41] licitantes: 10,000,000 linhas
+[2026-12-16 23:36:14] licitantes: 20,000,000 linhas
+[2026-12-16 23:37:50] licitantes: 30,000,000 linhas
+[2026-12-16 23:38:09] licitantes: 30,783,373 linhas em 5.0 min
+[2026-12-16 23:38:25] trabalho: D:/nova analise segunda versao/trabalho/licitantes.fst (30783373 linhas, 832 MB)
+
+===== X1_extrair_lances_licitantes — início 2026-12-16 23:40:44 =====
+[2026-12-16 23:40:44] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-16 23:40:45] licitantes: 35,000 linhas
+[2026-12-16 23:40:45] licitantes: 60,000 linhas em 0.0 min
+[2026-12-16 23:40:45] trabalho: D:/nova analise segunda versao/trabalho/licitantes_teste.fst (60000 linhas, 2 MB)
+[2026-12-16 23:40:47] impressão digital do banco conferida (tamanho e mtime iguais)
+[2026-12-16 23:40:47] lances: 60,000 linhas lidas; 171 itens × etapa; 0 com blocos não contíguos; 0.0 min
+[2026-12-16 23:40:47] trabalho: D:/nova analise segunda versao/trabalho/lances_item_etapa_teste.fst (171 linhas, 0 MB)
+[2026-12-16 23:40:48] gravado D:/nova analise segunda versao/resultados/X1_extracao/extracao_lances_licitantes_teste.json
+[2026-12-16 23:40:48] fim; duração 0.1 min; memória máx. R 144 MB
+
+===== X1_extrair_lances_licitantes — início 2026-12-16 23:40:53 =====
+[2026-12-16 23:40:53] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-16 23:40:53] licitantes: arquivo já existe; leitura pulada
+[2026-12-16 23:52:31] lances: 20,000,000 linhas; 11.6 min
+[2026-12-17 00:04:40] lances: 40,000,000 linhas; 23.8 min
+[2026-12-17 00:19:33] lances: 60,000,000 linhas; 38.7 min
+
+===== X1_extrair_lances_licitantes — início 2026-12-17 09:52:27 =====
+[2026-12-17 09:52:27] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-17 09:52:28] licitantes: 35,000 linhas
+[2026-12-17 09:52:29] licitantes: 60,000 linhas em 0.0 min
+[2026-12-17 09:52:29] trabalho: D:/nova analise segunda versao/trabalho/licitantes_teste.fst (60000 linhas, 2 MB)
+[2026-12-17 09:52:31] impressão digital do banco conferida (tamanho e mtime iguais)
+[2026-12-17 09:52:32] lances: 60,000 linhas lidas; 171 itens × etapa; 0 com blocos não contíguos; 0.0 min
+[2026-12-17 09:52:32] trabalho: D:/nova analise segunda versao/trabalho/lances_item_etapa_teste.fst (171 linhas, 0 MB)
+[2026-12-17 09:52:32] gravado D:/nova analise segunda versao/resultados/X1_extracao/extracao_lances_licitantes_teste.json
+[2026-12-17 09:52:32] fim; duração 0.1 min; memória máx. R 144 MB
+
+===== X1_extrair_lances_licitantes — início 2026-12-17 11:02:55 =====
+[2026-12-17 11:02:55] impressão digital igual à da leitura da 1ª versão: 123445673984 bytes, 2026-12-13 17:20:56.354
+[2026-12-17 11:02:55] licitantes: arquivo já existe; leitura pulada
+[2026-12-17 11:07:47] lances: 10,000,000 linhas; 4.9 min
+[2026-12-17 11:12:43] lances: 20,000,000 linhas; 9.8 min
+[2026-12-17 11:17:34] lances: 30,000,000 linhas; 14.6 min
+[2026-12-17 11:22:28] lances: 40,000,000 linhas; 19.5 min
+[2026-12-17 11:27:19] lances: 50,000,000 linhas; 24.4 min
+[2026-12-17 11:32:04] lances: 60,000,000 linhas; 29.1 min
+[2026-12-17 11:36:54] lances: 70,000,000 linhas; 34.0 min
+[2026-12-17 11:41:44] lances: 80,000,000 linhas; 38.8 min
+[2026-12-17 11:46:35] lances: 90,000,000 linhas; 43.7 min
+[2026-12-17 11:51:21] lances: 100,000,000 linhas; 48.4 min
+[2026-12-17 11:56:11] lances: 110,000,000 linhas; 53.3 min
+[2026-12-17 12:01:01] lances: 120,000,000 linhas; 58.1 min
+[2026-12-17 12:05:56] lances: 130,000,000 linhas; 63.0 min
+[2026-12-17 12:10:46] lances: 140,000,000 linhas; 67.8 min
+[2026-12-17 12:15:34] lances: 150,000,000 linhas; 72.6 min
+[2026-12-17 12:21:29] lances: 160,000,000 linhas; 78.6 min
+[2026-12-17 12:27:25] lances: 170,000,000 linhas; 84.5 min
+[2026-12-17 12:33:17] lances: 180,000,000 linhas; 90.4 min
+[2026-12-17 12:39:07] lances: 190,000,000 linhas; 96.2 min
+[2026-12-17 12:44:52] lances: 200,000,000 linhas; 101.9 min
+[2026-12-17 12:46:56] impressão digital do banco conferida (tamanho e mtime iguais)
+[2026-12-17 12:47:09] lances: 203,601,073 linhas lidas; 4,519,694 itens × etapa; 0 com blocos não contíguos; 104.2 min
+[2026-12-17 12:47:12] trabalho: D:/nova analise segunda versao/trabalho/lances_item_etapa.fst (4519694 linhas, 155 MB)
+[2026-12-17 12:47:13] gravado D:/nova analise segunda versao/resultados/X1_extracao/extracao_lances_licitantes.json
+[2026-12-17 12:47:13] fim; duração 104.3 min; memória máx. R 1190 MB

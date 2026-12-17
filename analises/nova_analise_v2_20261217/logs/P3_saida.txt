@@ -1,0 +1,3 @@
+[2026-12-16 23:57:22] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_dcdh_vs_callaway_santanna.csv (150 linhas)
+[2026-12-16 23:57:22] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_resumo.json
+[2026-12-16 23:57:22] dCDH × CS: diferença absoluta máxima 1.78e-15

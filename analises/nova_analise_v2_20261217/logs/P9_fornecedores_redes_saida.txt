@@ -1,0 +1,21 @@
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   5210435  278.3   11360478  606.8   5444807  290.8
+Vcells 198236353 1512.5  408101322 3113.6 383338308 2924.7
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   5065344  270.6   11360478  606.8   5964341  318.6
+Vcells 334774432 2554.2  602347120 4595.6 590169224 4502.7
+[2026-12-17 15:31:14] licitantes ligados a compras do Compras.gov.br: 29982278; itens: 3781860; empresas: 144785
+[2026-12-17 15:31:22] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/0_cobertura_licitantes.csv (12 linhas)
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   5071909  270.9   11360478  606.8   5964341  318.6
+Vcells 349781163 2668.7  896448351 6839.4 760292289 5800.6
+[2026-12-17 15:35:44] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/A_composicao_em_torno_das_trocas.csv (5 linhas)
+[2026-12-17 15:36:40] pares × item na amostra: 9696032
+[2026-12-17 15:37:00] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/B_pares_resumo.csv (1 linhas)
+[2026-12-17 15:37:00] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/B_pares_com_sinal_anonimizados.csv (280 linhas)
+[2026-12-17 15:37:04] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/B_prevalencia_por_modo.csv (2 linhas)
+[2026-12-17 15:37:17] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/B_associacao_preco_descritiva.csv (2 linhas)
+[2026-12-17 15:37:19] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/C_incumbencia_por_modo_ano.csv (13 linhas)
+[2026-12-17 15:37:32] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/C_incumbencia_associacao.csv (4 linhas)
+[2026-12-17 15:37:32] gravado D:/nova analise segunda versao/resultados/P9_fornecedores_redes/A_composicao_em_torno_das_trocas.csv (5 linhas)
+[2026-12-17 15:37:32] fim; duração 7.1 min; memória máx. R 7475 MB

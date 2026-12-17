@@ -1,0 +1,8 @@
+[2026-12-17 14:31:54] pares alvo × doador: 103412
+[2026-12-17 14:32:14] conferência da mediana ponderada com a da v1: 2654 células-alvo, diferença máxima 0.00e+00
+[2026-12-17 14:42:22] réplica 100
+[2026-12-17 14:52:37] réplica 200
+[2026-12-17 15:02:52] réplica 300
+[2026-12-17 15:13:05] réplica 400
+[2026-12-17 15:23:06] gravado D:/nova analise segunda versao/resultados/P8_A1_bootstrap_referencia/A1_C_bootstrap_M_fixo_vs_recalculado.csv (2 linhas)
+[2026-12-17 15:23:06] fim; duração 51.6 min; memória máx. R 5403 MB

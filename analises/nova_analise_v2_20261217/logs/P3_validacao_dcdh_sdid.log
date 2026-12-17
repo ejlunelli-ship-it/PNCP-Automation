@@ -1,0 +1,25 @@
+
+===== P3_validacao_dcdh_sdid — início 2026-12-16 23:38:44 =====
+[2026-12-16 23:38:53] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_dcdh_vs_callaway_santanna.csv (150 linhas)
+[2026-12-16 23:38:53] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_resumo.json
+[2026-12-16 23:38:53] dCDH × CS: diferença absoluta máxima 1.78e-15
+[2026-12-16 23:39:15] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/2_reversivel_replicas.csv (30 linhas)
+[2026-12-16 23:39:15] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/2_reversivel_resumo.csv (10 linhas)
+[2026-12-16 23:39:34] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/3_solver_fw_vs_quadprog.csv (100 linhas)
+[2026-12-16 23:40:21] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/4_montecarlo_fatores.csv (2 linhas)
+[2026-12-16 23:40:21] fim; duração 1.6 min; memória máx. R 328 MB
+
+===== P3_validacao_dcdh_sdid — início 2026-12-16 23:57:11 =====
+[2026-12-16 23:57:22] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_dcdh_vs_callaway_santanna.csv (150 linhas)
+[2026-12-16 23:57:22] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_resumo.json
+[2026-12-16 23:57:22] dCDH × CS: diferença absoluta máxima 1.78e-15
+
+===== P3_validacao_dcdh_sdid — início 2026-12-17 09:52:47 =====
+[2026-12-17 09:52:56] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_dcdh_vs_callaway_santanna.csv (150 linhas)
+[2026-12-17 09:52:57] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/1_resumo.json
+[2026-12-17 09:52:57] dCDH × CS: diferença absoluta máxima 1.78e-15
+[2026-12-17 10:16:51] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/2_reversivel_replicas.csv (2000 linhas)
+[2026-12-17 10:16:51] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/2_reversivel_resumo.csv (10 linhas)
+[2026-12-17 10:17:12] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/3_solver_fw_vs_quadprog.csv (100 linhas)
+[2026-12-17 10:18:00] gravado D:/nova analise segunda versao/resultados/P3_validacao_dcdh_sdid/4_montecarlo_fatores.csv (2 linhas)
+[2026-12-17 10:18:00] fim; duração 25.2 min; memória máx. R 351 MB

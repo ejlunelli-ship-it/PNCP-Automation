@@ -1,0 +1,48 @@
+
+===== P1_C1_diagnosticos — início 2026-12-16 23:41:26 =====
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/A_estimativas_inferencias.csv (3 linhas)
+[2026-12-16 23:41:46] τ_AF = -2.43; EP CR1 1.90; EP IF (tratadas+controles) 1.97; EP boot conjunto 2.13
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_matriz_reutilizacao_evento_controle.csv (26837 linhas)
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_reutilizacao_por_cnpj_controle.csv (1097 linhas)
+[2026-12-16 23:41:46] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_reutilizacao_resumo.csv (1 linhas)
+[2026-12-16 23:41:51] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/C_falsificacoes_diagnosticos.csv (4 linhas)
+[2026-12-16 23:41:56] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/C_desfechos_placebo.csv (7 linhas)
+[2026-12-16 23:41:57] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/D_roth2022_poder_vies.csv (23 linhas)
+[2026-12-16 23:41:57] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/D_roth2022_resumo.json
+[2026-12-16 23:43:55] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/E_perfis_evento.csv (10 linhas)
+[2026-12-16 23:43:55] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/E_honestdid_W6_W12.csv (24 linhas)
+[2026-12-16 23:44:32] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/F_bjs_bootstrap_imputacao.csv (1 linhas)
+[2026-12-16 23:44:32] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/G_wald_reescala.json
+[2026-12-16 23:44:39] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/H_eventos_ficticios_replicas.csv (3 linhas)
+[2026-12-16 23:44:39] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/H_calibracao_resumo.csv (1 linhas)
+[2026-12-16 23:44:47] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/I_did_sintetico_solver.csv (4 linhas)
+[2026-12-16 23:44:48] fim; duração 3.4 min; memória máx. R 1439 MB
+
+===== P1_C1_diagnosticos — início 2026-12-16 23:45:10 =====
+[2026-12-16 23:46:01] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/A_estimativas_inferencias.csv (3 linhas)
+[2026-12-16 23:46:01] τ_AF = -2.43; EP CR1 1.90; EP IF (tratadas+controles) 1.97; EP boot conjunto 2.13
+[2026-12-16 23:46:01] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_matriz_reutilizacao_evento_controle.csv (26837 linhas)
+[2026-12-16 23:46:01] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_reutilizacao_por_cnpj_controle.csv (1097 linhas)
+[2026-12-16 23:46:01] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/B_reutilizacao_resumo.csv (1 linhas)
+[2026-12-16 23:46:49] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/C_falsificacoes_diagnosticos.csv (4 linhas)
+[2026-12-16 23:46:54] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/C_desfechos_placebo.csv (7 linhas)
+[2026-12-16 23:47:19] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/D_roth2022_poder_vies.csv (23 linhas)
+[2026-12-16 23:47:19] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/D_roth2022_resumo.json
+[2026-12-16 23:50:58] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/E_perfis_evento.csv (10 linhas)
+[2026-12-16 23:50:58] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/E_honestdid_W6_W12.csv (24 linhas)
+[2026-12-17 00:02:32] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/F_bjs_bootstrap_imputacao.csv (1 linhas)
+[2026-12-17 00:02:32] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/G_wald_reescala.json
+[2026-12-17 00:03:24] eventos fictícios: 20 de 200
+[2026-12-17 00:04:14] eventos fictícios: 40 de 200
+[2026-12-17 00:05:04] eventos fictícios: 60 de 200
+[2026-12-17 00:05:55] eventos fictícios: 80 de 200
+[2026-12-17 00:06:45] eventos fictícios: 100 de 200
+[2026-12-17 00:07:35] eventos fictícios: 120 de 200
+[2026-12-17 00:08:25] eventos fictícios: 140 de 200
+[2026-12-17 00:09:15] eventos fictícios: 160 de 200
+[2026-12-17 00:10:05] eventos fictícios: 180 de 200
+[2026-12-17 00:10:55] eventos fictícios: 200 de 200
+[2026-12-17 00:10:56] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/H_eventos_ficticios_replicas.csv (200 linhas)
+[2026-12-17 00:10:56] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/H_calibracao_resumo.csv (1 linhas)
+[2026-12-17 00:11:07] gravado D:/nova analise segunda versao/resultados/P1_C1_diagnosticos/I_did_sintetico_solver.csv (4 linhas)
+[2026-12-17 00:11:07] fim; duração 26.0 min; memória máx. R 1431 MB
