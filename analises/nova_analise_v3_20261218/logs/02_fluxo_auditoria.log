@@ -1,0 +1,30 @@
+
+===== 02_fluxo_auditoria — início 2026-12-17 17:00:20 =====
+[2026-12-17 17:01:08] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_fluxo_por_modo_ano.csv (17 linhas)
+[2026-12-17 17:01:08] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_taxas_de_selecao_por_modo.csv (18 linhas)
+[2026-12-17 17:01:08] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_conferencia_fluxo_monotonico.csv (17 linhas)
+[2026-12-17 17:01:13] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/2_catmat_por_mes.csv (49 linhas)
+[2026-12-17 17:01:24] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_auditoria_valores.csv (3 linhas)
+[2026-12-17 17:01:24] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_unidades_base_preco.csv (60 linhas)
+[2026-12-17 17:01:27] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_extremos_por_modo_ano.csv (12 linhas)
+[2026-12-17 17:02:18] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_C1_com_sem_corte_extremos.csv (3 linhas)
+[2026-12-17 17:02:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_nas_janelas_C1.csv (1 linhas)
+[2026-12-17 17:02:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_C1_por_produto.csv (30 linhas)
+[2026-12-17 17:02:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_C1_por_cnpj.csv (30 linhas)
+[2026-12-17 17:02:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_eventos_que_movem_a_diferenca.csv (20 linhas)
+[2026-12-17 17:02:19] fim; duração 2.0 min; memória máx. R 6833 MB
+
+===== 02_fluxo_auditoria — início 2026-12-17 22:09:32 =====
+[2026-12-17 22:10:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_fluxo_por_modo_ano.csv (17 linhas)
+[2026-12-17 22:10:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_taxas_de_selecao_por_modo.csv (21 linhas)
+[2026-12-17 22:10:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_conferencia_fluxo_monotonico.csv (17 linhas)
+[2026-12-17 22:10:24] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/2_catmat_por_mes.csv (49 linhas)
+[2026-12-17 22:10:34] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_auditoria_valores.csv (3 linhas)
+[2026-12-17 22:10:35] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_unidades_base_preco.csv (60 linhas)
+[2026-12-17 22:10:38] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_extremos_por_modo_ano.csv (12 linhas)
+[2026-12-17 22:11:28] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_C1_com_sem_corte_extremos.csv (3 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_nas_janelas_C1.csv (1 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_C1_por_produto.csv (30 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_C1_por_cnpj.csv (30 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_eventos_que_movem_a_diferenca.csv (20 linhas)
+[2026-12-17 22:11:29] fim; duração 2.0 min; memória máx. R 6871 MB

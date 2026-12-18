@@ -1,0 +1,3 @@
+﻿modelo,termo,beta,ep,t,p,ic_inf,ic_sup,n,modo,medida,leitura
+R2,ln_lic_c,-5.07320393618012,0.255224508098319,-19.8774168436277,6.00226772502767e-82,-5.57366847592593,-4.57273939643431,1391596,AF,todos,mais licitantes ↔ queda PROPORCIONAL maior na etapa fechada (associação)
+R2,sig_c,3.11188001589385,0.547813067101856,5.68055090828138,0.0000000149232285448098,2.03768452997972,4.18607550180799,1391596,AF,todos,orçamento sigiloso ↔ queda proporcional MENOR (associação)

@@ -1,0 +1,10 @@
+[2026-12-17 17:02:26] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/1_eventos_inclusao_C1_P5.csv (335 linhas)
+[2026-12-17 17:02:26] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/1_conciliacao_C1_P5.csv (20 linhas)
+[2026-12-17 17:02:26] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/1_contagens.csv (2 linhas)
+[2026-12-17 17:02:39] amostras: cesta 1646388; com descrição 1266421; fixa 622491
+[2026-12-17 17:06:15] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/2_grade_amostra_produto_efeitos_fixos.csv (15 linhas)
+[2026-12-17 17:06:15] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/2_decomposicao.json
+[2026-12-17 17:06:19] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/3_selecao_descricao_regressoes.csv (10 linhas)
+[2026-12-17 17:06:19] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/3_contraste_com_sem_descricao.csv (4 linhas)
+[2026-12-17 17:06:22] gravado D:/nova analise terceira versao/resultados/03_amostra_fixa/3_associacao_com_sem_descricao.csv (4 linhas)
+[2026-12-17 17:06:22] fim; duração 4.0 min; memória máx. R 3069 MB

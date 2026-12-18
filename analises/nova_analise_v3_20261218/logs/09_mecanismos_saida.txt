@@ -1,0 +1,22 @@
+            used   (Mb) gc trigger (Mb)  max used   (Mb)
+Ncells   5213957  278.5   11122031  594   5448335  291.0
+Vcells 198499674 1514.5  408417308 3116 383601629 2926.7
+            used   (Mb) gc trigger (Mb)  max used   (Mb)
+Ncells   5212645  278.4   11122031  594   5967897  318.8
+Vcells 348347738 2657.7  602663102 4598 590424882 4504.6
+            used   (Mb) gc trigger (Mb)  max used   (Mb)
+Ncells   5068296  270.7   11122031  594   5967897  318.8
+Vcells 333068181 2541.2  602663102 4598 590424882 4504.6
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   5070803  270.9   11122031  594.0   5967897  318.8
+Vcells 348065404 2655.6  894389440 6823.7 758576530 5787.5
+[2026-12-17 17:51:42] gravado D:/nova analise terceira versao/resultados/09_mecanismos/1_composicao_desfechos.csv (13 linhas)
+[2026-12-17 17:51:43] gravado D:/nova analise terceira versao/resultados/09_mecanismos/1_jaccard_relevancia.json
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1311239  70.1    8897626  475.2  11122032  594.0
+Vcells 22535297 172.0  715511552 5459.0 894388945 6823.7
+[2026-12-17 17:51:44] gravado D:/nova analise terceira versao/resultados/09_mecanismos/2_D3_sinais_verificados.csv (2 linhas)
+[2026-12-17 17:51:44] gravado D:/nova analise terceira versao/resultados/09_mecanismos/2_D3_ganho_por_faixa_de_licitantes.csv (6 linhas)
+[2026-12-17 17:51:44] gravado D:/nova analise terceira versao/resultados/09_mecanismos/2_D3_leitura.json
+[2026-12-17 17:51:45] gravado D:/nova analise terceira versao/resultados/09_mecanismos/3_distincoes_de_leitura.json
+[2026-12-17 17:51:45] fim; duração 7.1 min; memória máx. R 7418 MB

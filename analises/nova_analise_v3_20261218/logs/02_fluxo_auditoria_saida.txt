@@ -1,0 +1,19 @@
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   1578645   84.4    4508047  240.8   3084106  164.8
+Vcells 154445401 1178.4  722819109 5514.7 851563584 6497.0
+            used   (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   1577900   84.3    4508047  240.8   3084106  164.8
+Vcells 157634335 1202.7  578255288 4411.8 851563584 6497.0
+[2026-12-17 22:10:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_fluxo_por_modo_ano.csv (17 linhas)
+[2026-12-17 22:10:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_taxas_de_selecao_por_modo.csv (21 linhas)
+[2026-12-17 22:10:19] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/1_conferencia_fluxo_monotonico.csv (17 linhas)
+[2026-12-17 22:10:24] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/2_catmat_por_mes.csv (49 linhas)
+[2026-12-17 22:10:34] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_auditoria_valores.csv (3 linhas)
+[2026-12-17 22:10:35] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_unidades_base_preco.csv (60 linhas)
+[2026-12-17 22:10:38] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/3_extremos_por_modo_ano.csv (12 linhas)
+[2026-12-17 22:11:28] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_C1_com_sem_corte_extremos.csv (3 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_nas_janelas_C1.csv (1 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_C1_por_produto.csv (30 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_extremos_C1_por_cnpj.csv (30 linhas)
+[2026-12-17 22:11:29] gravado D:/nova analise terceira versao/resultados/02_fluxo_auditoria/4_eventos_que_movem_a_diferenca.csv (20 linhas)
+[2026-12-17 22:11:29] fim; duração 2.0 min; memória máx. R 6871 MB

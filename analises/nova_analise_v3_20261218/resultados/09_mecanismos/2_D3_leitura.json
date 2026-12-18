@@ -1,0 +1,5 @@
+{
+  "media_dlog": -24.7854469992905,
+  "media_ganho_pp": 15.3489157964327,
+  "nota": "dlog mede a queda proporcional em relação ao melhor lance da aberta; ganho mede a queda em p.p. do ESTIMADO. Com mais licitantes o lance da aberta já é mais baixo, então as duas escalas podem divergir: em p.p. do estimado, o ganho da fechada é maior nas faixas intermediárias e menor acima de 20 licitantes (2_D3_ganho_por_faixa_de_licitantes.csv). Ambas são associações."
+}

@@ -1,0 +1,5 @@
+{
+  "ipw_aipw": "não executado para o C1: a observabilidade (homologação, P > 0) pode ser afetada pelo modo, ou seja, é pós-tratamento; não há variável que afete a observabilidade e não o preço (exclusão) nem sobreposição verificável no nível da compra para justificar IPW/AIPW como correção causal.",
+  "limites_lee": "não executados: o desenho é um DiD empilhado com controles reutilizados; o aparo de Lee pressupõe um único contraste tratado × controle com seleção monotônica no nível do indivíduo. Não há regra de aparo válida para Δ_tratada − média(Δ_controles) com populações selecionadas diferentes em quatro células (tratada/controle × pré/pós). Reporta-se o efeito sobre a observabilidade (item 2), que mostra o tamanho da seleção.",
+  "economia": "itens fracassados/desertos não têm preço; nenhum preço zero é imputado e nenhuma economia fiscal é inferida de preços condicionais à homologação."
+}

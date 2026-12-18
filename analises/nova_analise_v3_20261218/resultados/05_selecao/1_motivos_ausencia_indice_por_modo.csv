@@ -1,0 +1,22 @@
+﻿modo,motivo,N,pct
+A,referência insuficiente (< 5 itens ou < 3 UASGs),1073237,27.9006861325216
+A,com índice,1006405,26.1632705797512
+A,material sem CATMAT,633314,16.4641129008148
+A,serviço,475304,12.3563646440926
+A,fracassado,273882,7.12004498479579
+A,não decidido (em andamento/outro),232935,6.05555559888349
+A,deserto,85776,2.22989819928233
+A,índice extremo (|e| > 100 ln 10),47416,1.23266243491386
+A,critério diferente de menor preço,17481,0.454449384695655
+A,homologado sem P > 0,471,0.0122444745833564
+A,fora da base de preço (UASG/CNPJ/data/modo),412,0.0107106656652714
+AF,referência insuficiente (< 5 itens ou < 3 UASGs),723168,28.9282126957751
+AF,com índice,553590,22.1447426687217
+AF,material sem CATMAT,448020,17.9217247609977
+AF,serviço,342693,13.7084273548515
+AF,fracassado,195051,7.80244260603847
+AF,não decidido (em andamento/outro),125339,5.01381871304559
+AF,deserto,62191,2.48776836884783
+AF,índice extremo (|e| > 100 ln 10),25689,1.02761302483208
+AF,critério diferente de menor preço,23779,0.951209082388651
+AF,homologado sem P > 0,351,0.0140407245013843

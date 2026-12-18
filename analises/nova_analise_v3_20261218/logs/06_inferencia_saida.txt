@@ -1,0 +1,33 @@
+[2026-12-17 17:24:29] gravado D:/nova analise terceira versao/resultados/06_inferencia/1_inferencias_lado_a_lado.csv (3 linhas)
+[2026-12-17 17:24:42] gravado D:/nova analise terceira versao/resultados/06_inferencia/2_leave_one_cnpj_out.csv (1124 linhas)
+[2026-12-17 17:24:43] gravado D:/nova analise terceira versao/resultados/06_inferencia/2_leave_one_evento_out.csv (158 linhas)
+[2026-12-17 17:24:44] gravado D:/nova analise terceira versao/resultados/06_inferencia/2_leave_one_out_resumo.json
+[2026-12-17 17:24:44] figura D:/nova analise terceira versao/figuras/m5_leave_one_cnpj_out.png
+[2026-12-17 17:24:45] figura D:/nova analise terceira versao/figuras/m5_leave_one_evento_out.png
+[2026-12-17 17:24:45] gravado D:/nova analise terceira versao/resultados/06_inferencia/3_pesos_por_cnpj.csv (87 linhas)
+[2026-12-17 17:24:45] gravado D:/nova analise terceira versao/resultados/06_inferencia/3_concentracao_dependencia.json
+[2026-12-17 17:24:45] figura D:/nova analise terceira versao/figuras/m5_pesos_eventos.png
+[2026-12-17 17:25:37] eventos fictícios: 25 de 500
+[2026-12-17 17:26:28] eventos fictícios: 50 de 500
+[2026-12-17 17:27:19] eventos fictícios: 75 de 500
+[2026-12-17 17:28:11] eventos fictícios: 100 de 500
+[2026-12-17 17:29:03] eventos fictícios: 125 de 500
+[2026-12-17 17:29:54] eventos fictícios: 150 de 500
+[2026-12-17 17:30:45] eventos fictícios: 175 de 500
+[2026-12-17 17:31:37] eventos fictícios: 200 de 500
+[2026-12-17 17:32:28] eventos fictícios: 225 de 500
+[2026-12-17 17:33:19] eventos fictícios: 250 de 500
+[2026-12-17 17:34:10] eventos fictícios: 275 de 500
+[2026-12-17 17:35:01] eventos fictícios: 300 de 500
+[2026-12-17 17:35:53] eventos fictícios: 325 de 500
+[2026-12-17 17:36:44] eventos fictícios: 350 de 500
+[2026-12-17 17:37:35] eventos fictícios: 375 de 500
+[2026-12-17 17:38:26] eventos fictícios: 400 de 500
+[2026-12-17 17:39:18] eventos fictícios: 425 de 500
+[2026-12-17 17:40:09] eventos fictícios: 450 de 500
+[2026-12-17 17:41:00] eventos fictícios: 475 de 500
+[2026-12-17 17:41:51] eventos fictícios: 500 de 500
+[2026-12-17 17:41:51] checkpoint gravado: calibracao_m5
+[2026-12-17 17:41:51] gravado D:/nova analise terceira versao/resultados/06_inferencia/4_calibracao_replicas.csv (500 linhas)
+[2026-12-17 17:41:51] gravado D:/nova analise terceira versao/resultados/06_inferencia/4_calibracao_resumo.csv (7 linhas)
+[2026-12-17 17:41:51] fim; duração 17.9 min; memória máx. R 373 MB

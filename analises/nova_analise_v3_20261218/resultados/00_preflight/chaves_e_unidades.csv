@@ -1,0 +1,9 @@
+﻿teste,ok
+"preco: (compra, item) único",TRUE
+"itens_base: (compra, item) único",TRUE
+preco: P > 0 em todas as linhas,TRUE
+preco: lnP = log(P),TRUE
+preco: |e| ≤ 100 ln 10 quando não NA,TRUE
+preco: e = e_bruto quando e não NA,TRUE
+c1_base: compras únicas,TRUE
+c1_base: e da compra = média dos itens (amostra 2.000 compras),TRUE

@@ -1,0 +1,17 @@
+
+===== 01_reproducao — início 2026-12-17 16:28:53 =====
+[2026-12-17 16:28:55] eventos detectados 335; com janela 270; estimados 158
+[2026-12-17 16:29:28] gravado D:/nova analise terceira versao/resultados/01_reproducao/a_C1_reestimado.csv (3 linhas)
+[2026-12-17 16:39:21] gravado D:/nova analise terceira versao/resultados/01_reproducao/b_BJS_reestimado.csv (1 linhas)
+[2026-12-17 16:40:16] gravado D:/nova analise terceira versao/resultados/01_reproducao/c_A2_A5_reestimados.csv (2 linhas)
+[2026-12-17 16:41:01] lnP100 D1: 25 de 25
+[2026-12-17 16:41:45] lnP100 D2: 25 de 25
+[2026-12-17 16:42:45] e D1: 25 de 25
+[2026-12-17 16:43:45] e D2: 25 de 25
+[2026-12-17 16:43:45] gravado D:/nova analise terceira versao/resultados/01_reproducao/e_P2_25_replicas.csv (100 linhas)
+[2026-12-17 16:56:45] trabalho: D:/nova analise terceira versao/trabalho/p4_familias.fst (16914 linhas, 1 MB)
+[2026-12-17 16:56:53] trabalho: D:/nova analise terceira versao/trabalho/p4_itens.fst (1669382 linhas, 154 MB)
+[2026-12-17 16:57:10] gravado D:/nova analise terceira versao/resultados/01_reproducao/d_P4_reestimado.csv (6 linhas)
+[2026-12-17 16:57:10] gravado D:/nova analise terceira versao/resultados/01_reproducao/conciliacao.csv (61 linhas)
+[2026-12-17 16:57:10] conciliação: reproduzido 61
+[2026-12-17 16:57:10] fim; duração 28.3 min; memória máx. R 6627 MB

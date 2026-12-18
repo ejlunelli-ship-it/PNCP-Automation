@@ -1,0 +1,5 @@
+{
+  "justificativa_RM": "Mbar = razão entre a maior violação pós permitida e a maior variação observada entre períodos pré. 0: só a extrapolação observada; 0,5–1: violações pós da mesma ordem das pré; 1,5–2: maiores. Em W = 6 há um único período pré; a escala depende de um único ponto.",
+  "justificativa_SD": "M = mudança máxima da inclinação da tendência entre trimestres consecutivos (lp/trimestre²). M = 0: tendência linear extrapolada; 0,5–4 cobre de desvios pequenos a desvios da ordem do EP do perfil.",
+  "relacao_com_tau": "a largura dos intervalos robustos mostra quanto viés de tendência é compatível com os dados; comparar com o τ central e com o MDE."
+}

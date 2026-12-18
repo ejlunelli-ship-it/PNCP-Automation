@@ -1,0 +1,15 @@
+
+===== 00_preflight — início 2026-12-17 16:23:37 =====
+[2026-12-17 16:23:40] gravado D:/nova analise terceira versao/resultados/00_preflight/pacotes.csv (12 linhas)
+[2026-12-17 16:23:40] gravado D:/nova analise terceira versao/resultados/00_preflight/arquivos_trabalho.csv (12 linhas)
+[2026-12-17 16:23:40] gravado D:/nova analise terceira versao/resultados/00_preflight/inventario_resultados_v2.csv (55 linhas)
+[2026-12-17 16:23:40] gravado D:/nova analise terceira versao/resultados/00_preflight/permissoes.csv (3 linhas)
+[2026-12-17 16:26:44] gravado D:/nova analise terceira versao/resultados/00_preflight/sha256_insumos.csv (12 linhas)
+[2026-12-17 16:26:44] gravado D:/nova analise terceira versao/resultados/00_preflight/esquema_banco.csv (444 linhas)
+[2026-12-17 16:26:44] impressão digital do banco conferida (tamanho e mtime iguais)
+[2026-12-17 16:26:45] gravado D:/nova analise terceira versao/resultados/00_preflight/banco.json
+[2026-12-17 16:26:59] gravado D:/nova analise terceira versao/resultados/00_preflight/chaves_e_unidades.csv (8 linhas)
+[2026-12-17 16:26:59] gravado D:/nova analise terceira versao/resultados/00_preflight/unidades_mais_frequentes.csv (40 linhas)
+[2026-12-17 16:26:59] gravado D:/nova analise terceira versao/resultados/00_preflight/estrutura_objetos.json
+[2026-12-17 16:26:59] gravado D:/nova analise terceira versao/resultados/00_preflight/resumo.json
+[2026-12-17 16:26:59] fim; duração 3.4 min; memória máx. R 875 MB

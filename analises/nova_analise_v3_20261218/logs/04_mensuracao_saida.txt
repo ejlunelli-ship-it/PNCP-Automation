@@ -1,0 +1,19 @@
+[2026-12-17 21:02:36] checkpoint lido: indices_item
+[2026-12-17 21:02:50] gravado D:/nova analise terceira versao/resultados/04_mensuracao/1_cobertura_indices_itens.csv (1 linhas)
+[2026-12-17 21:02:53] gravado D:/nova analise terceira versao/resultados/04_mensuracao/1_correlacao_indices_itens.csv (9 linhas)
+[2026-12-17 21:03:25] índice e feito
+[2026-12-17 21:03:53] índice e_mes feito
+[2026-12-17 21:04:25] índice e_cnpj feito
+[2026-12-17 21:04:58] índice e_med feito
+[2026-12-17 21:05:30] índice e_semev feito
+[2026-12-17 21:06:03] índice e_bruto feito
+[2026-12-17 21:06:35] índice e_c5 feito
+[2026-12-17 21:07:07] índice e_tr feito
+[2026-12-17 21:07:40] índice e_win feito
+[2026-12-17 21:07:59] itens × pares nas janelas: 21200432
+[2026-12-17 21:50:38] gravado D:/nova analise terceira versao/resultados/04_mensuracao/2_suporte_referencia_pre.csv (1 linhas)
+[2026-12-17 22:08:37] gravado D:/nova analise terceira versao/resultados/04_mensuracao/3_C1_indices_alternativos.csv (20 linhas)
+[2026-12-17 22:08:37] conferência motor de pares: τ -2.4321 vs V2 -2.4321
+[2026-12-17 22:09:23] gravado D:/nova analise terceira versao/resultados/04_mensuracao/4_contaminacao_referencia_por_evento.csv (158 linhas)
+[2026-12-17 22:09:24] gravado D:/nova analise terceira versao/resultados/04_mensuracao/4_contaminacao_resumo.csv (1 linhas)
+[2026-12-17 22:09:24] fim; duração 66.9 min; memória máx. R 10449 MB

@@ -1,0 +1,131 @@
+
+===== 07_placebos — início 2026-12-17 17:51:49 =====
+[2026-12-17 17:54:38] gravado D:/nova analise terceira versao/resultados/07_placebos/0_observado_cluster_duplo.csv (2 linhas)
+[2026-12-17 17:58:41] checkpoint gravado: placebo_A2_D1_0001
+[2026-12-17 17:58:41] A2 D1: réplicas até 100
+[2026-12-17 18:02:40] checkpoint gravado: placebo_A2_D1_0101
+[2026-12-17 18:02:40] A2 D1: réplicas até 200
+[2026-12-17 18:06:41] checkpoint gravado: placebo_A2_D1_0201
+[2026-12-17 18:06:41] A2 D1: réplicas até 300
+[2026-12-17 18:10:40] checkpoint gravado: placebo_A2_D1_0301
+[2026-12-17 18:10:40] A2 D1: réplicas até 400
+[2026-12-17 18:14:40] checkpoint gravado: placebo_A2_D1_0401
+[2026-12-17 18:14:41] A2 D1: réplicas até 500
+[2026-12-17 18:18:45] checkpoint gravado: placebo_A2_D1_0501
+[2026-12-17 18:18:45] A2 D1: réplicas até 600
+[2026-12-17 18:22:49] checkpoint gravado: placebo_A2_D1_0601
+[2026-12-17 18:22:49] A2 D1: réplicas até 700
+[2026-12-17 18:26:53] checkpoint gravado: placebo_A2_D1_0701
+[2026-12-17 18:26:53] A2 D1: réplicas até 800
+[2026-12-17 18:30:57] checkpoint gravado: placebo_A2_D1_0801
+[2026-12-17 18:30:57] A2 D1: réplicas até 900
+[2026-12-17 18:35:04] checkpoint gravado: placebo_A2_D1_0901
+[2026-12-17 18:35:04] A2 D1: réplicas até 1000
+[2026-12-17 18:39:01] checkpoint gravado: placebo_A2_D2_0001
+[2026-12-17 18:39:01] A2 D2: réplicas até 100
+[2026-12-17 18:43:01] checkpoint gravado: placebo_A2_D2_0101
+[2026-12-17 18:43:01] A2 D2: réplicas até 200
+[2026-12-17 18:47:04] checkpoint gravado: placebo_A2_D2_0201
+[2026-12-17 18:47:04] A2 D2: réplicas até 300
+[2026-12-17 18:51:04] checkpoint gravado: placebo_A2_D2_0301
+[2026-12-17 18:51:04] A2 D2: réplicas até 400
+[2026-12-17 18:55:06] checkpoint gravado: placebo_A2_D2_0401
+[2026-12-17 18:55:06] A2 D2: réplicas até 500
+[2026-12-17 18:59:08] checkpoint gravado: placebo_A2_D2_0501
+[2026-12-17 18:59:08] A2 D2: réplicas até 600
+[2026-12-17 19:03:15] checkpoint gravado: placebo_A2_D2_0601
+[2026-12-17 19:03:15] A2 D2: réplicas até 700
+[2026-12-17 19:07:18] checkpoint gravado: placebo_A2_D2_0701
+[2026-12-17 19:07:18] A2 D2: réplicas até 800
+[2026-12-17 19:11:22] checkpoint gravado: placebo_A2_D2_0801
+[2026-12-17 19:11:22] A2 D2: réplicas até 900
+[2026-12-17 19:15:28] checkpoint gravado: placebo_A2_D2_0901
+[2026-12-17 19:15:28] A2 D2: réplicas até 1000
+
+===== 07_placebos — início 2026-12-17 19:43:25 =====
+[2026-12-17 19:46:25] gravado D:/nova analise terceira versao/resultados/07_placebos/0_observado_cluster_duplo.csv (2 linhas)
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0001
+[2026-12-17 19:46:25] A2 D1: réplicas até 100
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0101
+[2026-12-17 19:46:25] A2 D1: réplicas até 200
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0201
+[2026-12-17 19:46:25] A2 D1: réplicas até 300
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0301
+[2026-12-17 19:46:25] A2 D1: réplicas até 400
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0401
+[2026-12-17 19:46:25] A2 D1: réplicas até 500
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0501
+[2026-12-17 19:46:25] A2 D1: réplicas até 600
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0601
+[2026-12-17 19:46:25] A2 D1: réplicas até 700
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0701
+[2026-12-17 19:46:25] A2 D1: réplicas até 800
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0801
+[2026-12-17 19:46:25] A2 D1: réplicas até 900
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D1_0901
+[2026-12-17 19:46:25] A2 D1: réplicas até 1000
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D2_0001
+[2026-12-17 19:46:25] A2 D2: réplicas até 100
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D2_0101
+[2026-12-17 19:46:25] A2 D2: réplicas até 200
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D2_0201
+[2026-12-17 19:46:25] A2 D2: réplicas até 300
+[2026-12-17 19:46:25] checkpoint lido: placebo_A2_D2_0301
+[2026-12-17 19:46:25] A2 D2: réplicas até 400
+[2026-12-17 19:46:26] checkpoint lido: placebo_A2_D2_0401
+[2026-12-17 19:46:26] A2 D2: réplicas até 500
+[2026-12-17 19:46:26] checkpoint lido: placebo_A2_D2_0501
+[2026-12-17 19:46:26] A2 D2: réplicas até 600
+[2026-12-17 19:46:26] checkpoint lido: placebo_A2_D2_0601
+[2026-12-17 19:46:26] A2 D2: réplicas até 700
+[2026-12-17 19:46:26] checkpoint lido: placebo_A2_D2_0701
+[2026-12-17 19:46:26] A2 D2: réplicas até 800
+[2026-12-17 19:46:26] checkpoint lido: placebo_A2_D2_0801
+[2026-12-17 19:46:26] A2 D2: réplicas até 900
+[2026-12-17 19:46:26] checkpoint lido: placebo_A2_D2_0901
+[2026-12-17 19:46:26] A2 D2: réplicas até 1000
+[2026-12-17 19:49:59] checkpoint gravado: placebo_A5_D1_0001
+[2026-12-17 19:49:59] A5 D1: réplicas até 100
+[2026-12-17 19:53:33] checkpoint gravado: placebo_A5_D1_0101
+[2026-12-17 19:53:33] A5 D1: réplicas até 200
+[2026-12-17 19:57:09] checkpoint gravado: placebo_A5_D1_0201
+[2026-12-17 19:57:10] A5 D1: réplicas até 300
+[2026-12-17 20:00:45] checkpoint gravado: placebo_A5_D1_0301
+[2026-12-17 20:00:45] A5 D1: réplicas até 400
+[2026-12-17 20:04:24] checkpoint gravado: placebo_A5_D1_0401
+[2026-12-17 20:04:24] A5 D1: réplicas até 500
+[2026-12-17 20:08:05] checkpoint gravado: placebo_A5_D1_0501
+[2026-12-17 20:08:05] A5 D1: réplicas até 600
+[2026-12-17 20:11:47] checkpoint gravado: placebo_A5_D1_0601
+[2026-12-17 20:11:47] A5 D1: réplicas até 700
+[2026-12-17 20:15:33] checkpoint gravado: placebo_A5_D1_0701
+[2026-12-17 20:15:33] A5 D1: réplicas até 800
+[2026-12-17 20:19:19] checkpoint gravado: placebo_A5_D1_0801
+[2026-12-17 20:19:19] A5 D1: réplicas até 900
+[2026-12-17 20:23:08] checkpoint gravado: placebo_A5_D1_0901
+[2026-12-17 20:23:08] A5 D1: réplicas até 1000
+[2026-12-17 20:26:39] checkpoint gravado: placebo_A5_D2_0001
+[2026-12-17 20:26:40] A5 D2: réplicas até 100
+[2026-12-17 20:30:11] checkpoint gravado: placebo_A5_D2_0101
+[2026-12-17 20:30:11] A5 D2: réplicas até 200
+[2026-12-17 20:33:46] checkpoint gravado: placebo_A5_D2_0201
+[2026-12-17 20:33:46] A5 D2: réplicas até 300
+[2026-12-17 20:37:22] checkpoint gravado: placebo_A5_D2_0301
+[2026-12-17 20:37:22] A5 D2: réplicas até 400
+[2026-12-17 20:41:03] checkpoint gravado: placebo_A5_D2_0401
+[2026-12-17 20:41:03] A5 D2: réplicas até 500
+[2026-12-17 20:44:44] checkpoint gravado: placebo_A5_D2_0501
+[2026-12-17 20:44:44] A5 D2: réplicas até 600
+[2026-12-17 20:48:25] checkpoint gravado: placebo_A5_D2_0601
+[2026-12-17 20:48:25] A5 D2: réplicas até 700
+[2026-12-17 20:52:08] checkpoint gravado: placebo_A5_D2_0701
+[2026-12-17 20:52:08] A5 D2: réplicas até 800
+[2026-12-17 20:55:55] checkpoint gravado: placebo_A5_D2_0801
+[2026-12-17 20:55:55] A5 D2: réplicas até 900
+[2026-12-17 20:59:42] checkpoint gravado: placebo_A5_D2_0901
+[2026-12-17 20:59:42] A5 D2: réplicas até 1000
+[2026-12-17 20:59:42] gravado D:/nova analise terceira versao/resultados/07_placebos/1_placebos_replicas.csv (4000 linhas)
+[2026-12-17 20:59:42] gravado D:/nova analise terceira versao/resultados/07_placebos/2_tamanho_por_metodo.csv (4 linhas)
+[2026-12-17 20:59:42] gravado D:/nova analise terceira versao/resultados/07_placebos/3_calibracao_estatistica_observada.csv (4 linhas)
+[2026-12-17 20:59:43] figura D:/nova analise terceira versao/figuras/m6_placebos_t.png
+[2026-12-17 20:59:43] fim; duração 76.3 min; memória máx. R 5437 MB

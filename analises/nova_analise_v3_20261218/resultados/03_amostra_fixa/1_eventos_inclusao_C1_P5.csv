@@ -1,0 +1,336 @@
+﻿uasg6,cnpj,mes,s,estrito,janela_C1,tratada_cmin2,no_C1,motivo_fora_C1,p5_estavel,p5_regressores,no_P5,motivo_fora_P5
+926748,17577524000142,2025-07,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+120006,00394429000100,2024-05,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+158442,10724903000179,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+926658,16692121000181,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+135006,00348003000110,2026-03,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+155903,15126437000143,2023-10,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155016,15126437000143,2025-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+155016,15126437000143,2026-02,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155180,15126437000143,2023-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+989301,01505643000150,2025-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+155910,15126437000143,2023-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155008,15126437000143,2023-08,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155008,15126437000143,2024-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155014,15126437000143,2023-12,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155022,15126437000143,2026-02,-1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,regressor de preço ausente no pré
+183038,42521088000137,2024-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+183038,42521088000137,2024-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+762600,00394502000144,2026-02,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+925068,49269236000117,2023-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+389511,03447242000116,2025-04,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+200382,00394494000136,2025-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926079,05245375000135,2025-01,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+926079,05245375000135,2026-02,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925203,46392114000125,2024-04,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+150182,28523215000106,2023-11,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160017,00394452000103,2025-03,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+926367,33840043000134,2025-05,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+200247,00489828000155,2023-12,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+200247,00489828000155,2024-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+200247,00489828000155,2025-12,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090026,00508903000188,2024-12,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+120628,00394429000100,2026-03,1,TRUE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+929509,45000431000196,2026-03,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+785810,00394502000144,2025-09,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987531,75731034000155,2023-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+170217,00394460000141,2024-11,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+155900,15126437000305,2024-08,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+155900,15126437000305,2025-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+158092,07777800000162,2023-12,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+090039,00508903000188,2023-10,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+453714,15513690000150,2025-07,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+453714,15513690000150,2026-03,-1,TRUE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+782700,00394502000144,2025-05,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+080015,00509968000148,2024-10,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+080015,00509968000148,2025-04,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+080015,00509968000148,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+080013,00509968000148,2025-02,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925054,49269244000163,2023-06,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+240125,01263896000164,2024-12,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+927631,77636520000110,2023-08,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+927631,77636520000110,2025-09,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+711000,00394502000144,2025-10,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+985867,28606630000123,2025-03,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+987561,76208495000100,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,mês fora de 2023-05..2026-03
+257052,00394544000185,2023-09,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+393013,04892707000100,2024-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925802,04945341000190,2024-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925802,04945341000190,2024-11,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+929241,51327708000192,2023-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+160018,00394452000103,2024-06,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+158126,10729992000146,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,mês fora de 2023-05..2026-03
+257032,00394544000185,2023-11,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160537,00394452000103,2025-06,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926764,79151312000156,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+110792,26994558000123,2023-09,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+154044,04071106000137,2024-09,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+389180,79831566000115,2025-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+389180,79831566000115,2026-02,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+080022,00509968000148,2026-03,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+080002,00509968000148,2025-10,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+158411,10764307000112,2025-05,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+158131,10742006000198,2023-09,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+254463,33781055000135,2024-01,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+153173,00378257000181,2025-04,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+982333,10260222000105,2024-02,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+153029,75101873000190,2024-12,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+153029,75101873000190,2025-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+927843,35747782000101,2025-10,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925040,04381083000167,2025-05,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+200356,00394494000136,2024-01,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+200356,00394494000136,2024-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+200356,00394494000136,2025-01,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+254448,33781055000135,2024-03,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+254448,33781055000135,2024-11,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+254448,33781055000135,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,mês fora de 2023-05..2026-03
+925425,21238738000161,2024-04,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+925425,21238738000161,2024-10,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+988579,87613162000183,2024-02,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+926753,60746179000152,2024-08,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+925899,04034450000156,2023-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160297,00394452000103,2024-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+158658,11806275000133,2023-10,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+090014,00508903000188,2024-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+154502,07775847000197,2024-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+183023,00662270000168,2024-02,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+183023,00662270000168,2025-05,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+120633,00394429000100,2025-09,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+179087,00038166000105,2024-02,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+343026,26474056000171,2024-12,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+393029,04892707000100,2024-09,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+254488,33781055000135,2024-08,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+980637,23060866000193,2024-04,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160292,00394452000103,2025-05,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+158148,10817343000105,2023-11,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+158132,10673078000120,2024-06,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+393031,04892707000100,2024-12,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+240013,00394536000139,2024-08,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160234,00394452000103,2024-03,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160234,00394452000103,2026-03,-1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+170607,00489828000155,2026-04,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,mês fora de 2023-05..2026-03
+158317,10744098000145,2024-09,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+154045,33004540000100,2025-05,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160249,00394452000103,2026-03,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926196,38299379000155,2026-03,1,TRUE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+160343,00394452000103,2025-02,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+389428,04322541000197,2024-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925037,34869354000199,2023-10,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+925037,34869354000199,2024-04,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+153037,24464109000148,2023-12,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+987857,75927582000155,2023-12,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+987857,75927582000155,2024-06,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+926729,37115474000199,2024-04,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+926729,37115474000199,2024-10,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160116,00394452000103,2024-11,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160416,00394452000103,2023-09,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+160299,00394452000103,2026-04,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+160022,00394452000103,2024-03,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+130102,00396895000125,2026-01,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+257024,00394544000185,2025-06,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+925181,62624580000145,2026-02,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,regressor de preço ausente no pré
+510181,29979036000140,2025-11,-1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+110097,26994558000123,2024-11,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160046,00394452000103,2024-03,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+153079,75095679000149,2023-11,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+936001,84012012000126,2024-12,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+936001,84012012000126,2025-06,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+158142,10792928000100,2024-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+120060,00394429000100,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+135024,00348003000110,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+150247,15180714000104,2025-08,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160083,00394452000103,2024-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+930141,75234757000149,2024-09,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+114601,33787094000140,2024-08,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+114601,33787094000140,2025-04,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+070004,00509018000113,2024-01,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+070004,00509018000113,2024-10,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160136,00394452000103,2024-02,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160488,00394452000103,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,mês fora de 2023-05..2026-03
+160482,00394452000103,2023-11,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+925402,25053133000157,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+926363,27055235000137,2025-01,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+926393,08025934000190,2024-10,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160001,00394452000103,2026-03,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+168007,00444232000139,2024-02,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+158147,10825373000155,2024-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+786810,00394502000144,2024-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+158151,10838653000106,2024-04,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+120641,00394429000100,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+925404,05054903000179,2024-08,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+257045,00394544000185,2024-04,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925073,06108854000172,2024-10,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+925073,06108854000172,2025-04,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+795180,00394502000144,2025-05,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160466,00394452000103,2026-03,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,regressor de preço ausente no pré
+160014,00394452000103,2025-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+200360,00394494000136,2024-06,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160146,00394452000103,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160146,00394452000103,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160363,00394452000103,2024-03,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160363,00394452000103,2024-12,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+788820,00394502000144,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+987851,76205715000142,2024-01,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+927698,32533415000117,2025-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+153035,25437484000161,2024-03,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160531,00394452000103,2024-04,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160531,00394452000103,2025-08,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+160158,00394452000103,2024-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160423,00394452000103,2025-10,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160050,00394452000103,2024-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160050,00394452000103,2025-01,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+257031,00394544000185,2025-04,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160212,00394452000103,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+459651,08885100000154,2024-10,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+450996,76995448000154,2025-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160520,00394452000103,2025-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+929331,45386905000180,2025-07,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+257022,00394544000185,2026-03,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+510180,29979036000140,2025-06,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+154048,06517387000134,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+120013,00394429000100,2026-03,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+741000,00394502000144,2023-12,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+090012,00508903000188,2024-05,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+090012,00508903000188,2025-02,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+930310,41657081000184,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,mês fora de 2023-05..2026-03
+928116,02193721000190,2024-03,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987565,77816510000166,2024-04,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+788310,00394502000144,2025-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160307,00394452000103,2026-02,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+928657,05649898000147,2025-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+200384,00394494000136,2024-09,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+120001,00394429000100,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+512006,29979036000140,2025-09,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+257040,00394544000185,2025-01,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+389150,92913318000181,2024-08,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+158138,10783898000175,2024-10,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+160422,00394452000103,2025-12,1,TRUE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+980054,01611666000149,2024-10,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+983539,13676986000166,2026-01,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,regressor de preço ausente no pré
+925042,03101148000100,2024-04,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+983949,13672605000170,2024-08,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926167,00037127000185,2025-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+985919,29138377000193,2024-05,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+928021,03640285000113,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+158150,10820882000195,2024-06,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+365001,33749086000290,2025-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926637,03288908000483,2024-03,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987607,75654574000182,2024-04,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987459,76105592000178,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160165,00394452000103,2025-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+930618,00509026000160,2024-03,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987871,76995422000106,2024-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160049,00394452000103,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+983375,13718176000125,2024-06,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+261101,56089790000188,2024-06,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987503,76995414000160,2024-07,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+927571,78956513000168,2024-04,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+980605,05995766000177,2024-06,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+985915,29138369000147,2024-12,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+455978,76105550000137,2024-09,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+257021,00394544000185,2026-03,-1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+925718,27273416000130,2024-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+090133,46374500000194,2024-04,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+120023,00394429000100,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+925168,00487140000136,2024-06,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+988561,87990800000185,2025-06,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+927721,07187000000191,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925748,27080530000143,2024-05,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+925748,27080530000143,2025-02,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+983431,13982608000100,2025-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+983781,14217327000124,2024-12,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+987711,75352062000161,2026-02,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+928294,02345707000165,2025-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+985457,95561080000160,2024-10,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+985457,95561080000160,2025-04,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+925962,25089137000195,2025-03,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090121,46374500000194,2024-05,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090128,46374500000194,2024-05,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987481,76105618000188,2025-03,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+930800,53212344000120,2025-01,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+930800,53212344000120,2025-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+154052,25944455000196,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,mês fora de 2023-05..2026-03
+090138,46374500000194,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+090162,46374500000194,2024-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+090162,46374500000194,2025-02,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090166,46374500000194,2024-05,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+984563,19382647000153,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+380116,96291141000180,2025-02,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+380116,96291141000180,2025-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+980162,01597627000134,2024-12,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+380261,96291141000180,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+987833,76205699000198,2024-09,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+380281,96291141000180,2025-01,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+380281,96291141000180,2025-07,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090163,46374500000194,2026-03,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+121101,61914891000186,2026-02,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+380163,96291141000180,2024-07,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+380274,96291141000180,2024-07,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+380264,96291141000180,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+090139,46374500000194,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+131101,46384400000149,2024-08,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+131101,46384400000149,2025-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+131101,46384400000149,2026-03,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,regressor de preço ausente no pré
+454524,76205665000101,2026-01,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+380123,96291141000180,2025-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+990001,10979446000163,2025-07,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+102133,63025530000104,2024-09,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160160,00394452000103,2024-07,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+135011,00348003000110,2026-04,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,mês fora de 2023-05..2026-03
+925458,84008440000185,2024-12,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+925458,84008440000185,2025-06,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+731060,00394502000144,2025-10,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+160019,00394452000103,2025-01,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160019,00394452000103,2026-02,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,regressor de preço ausente no pré
+090170,46374500000194,2026-01,1,TRUE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+135058,00348003000110,2024-08,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090154,46374500000194,2024-06,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+180101,46377800000127,2024-07,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+090173,46374500000194,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+980301,05943030000155,2025-01,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+980301,05943030000155,2025-07,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+532101,60747318000162,2025-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+180176,46377800000127,2024-11,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+180176,46377800000127,2025-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+927163,13136890000105,2025-02,-1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+927163,13136890000105,2026-03,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926787,08241754011937,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,FALSE,mês fora de 2023-05..2026-03
+090129,46374500000194,2024-08,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926164,25053083000108,2024-08,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+926164,25053083000108,2025-03,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+389321,04768671000158,2024-11,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+160015,00394452000103,2024-10,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,TRUE,TRUE,no P5
+980786,01604139000107,2025-02,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+928081,78299815000100,2025-03,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+080024,00509968000148,2025-05,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+389229,01594522000121,2026-04,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,FALSE,FALSE,mês fora de 2023-05..2026-03
+090125,46374500000194,2024-08,1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+982749,12250908000132,2025-01,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+931271,77778728000173,2025-02,1,TRUE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+459337,07412119000110,2025-11,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+988057,83074302000131,2024-09,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+982755,12262721000159,2025-06,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+102116,63025530000104,2025-12,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+925162,08241747000496,2026-01,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+180173,46377800000127,2025-04,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+399005,00394411000109,2025-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+980034,01612675000154,2026-02,-1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+393019,04892707000100,2025-01,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+453204,06158455000116,2025-09,-1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+927117,02133636000137,2024-11,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+926670,08942610000116,2025-05,-1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+926670,08942610000116,2026-01,1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",FALSE,TRUE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+102137,63025530000104,2025-06,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+102140,63025530000104,2024-10,1,FALSE,TRUE,TRUE,TRUE,no C1,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+380244,96291141000180,2024-10,1,FALSE,TRUE,TRUE,TRUE,no C1,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+102127,63025530000104,2025-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+102127,63025530000104,2026-01,1,FALSE,FALSE,FALSE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+986963,45318789000161,2025-05,-1,TRUE,TRUE,TRUE,TRUE,no C1,TRUE,TRUE,TRUE,no P5
+153163,83899526000182,2025-08,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+389277,33673237000192,2025-02,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+389277,33673237000192,2025-08,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+393017,04892707001263,2025-04,1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+930899,27759380000107,2025-07,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,FALSE,FALSE,FALSE,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%)
+932845,59593430000107,2025-11,-1,FALSE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5
+927860,42433698000189,2025-06,-1,FALSE,TRUE,FALSE,FALSE,tratada com < 2 compras com índice em alguma meia janela,TRUE,FALSE,FALSE,regressor de preço ausente no pré
+987721,75730994000109,2026-02,1,TRUE,FALSE,TRUE,FALSE,"janela [m−6, m+5] fora de 2022-11..2026-03",TRUE,TRUE,TRUE,no P5

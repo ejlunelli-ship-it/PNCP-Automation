@@ -1,0 +1,9 @@
+{
+  "G_efetivo": 28.6934606830254,
+  "peso_maior_cnpj": 0.0947314855339751,
+  "peso_5_maiores": 0.346358452903663,
+  "meses_com_eventos": 27,
+  "eventos_por_mes_max": 12,
+  "parcela_variancia_entre_meses": 0.157691800635958,
+  "nota": "parcela_variancia_entre_meses = var das médias mensais (ponderada por nº de eventos) / var total dos resíduos s·DiD − τ; sob independência entre meses e sem choque comum, fica perto de 1/(eventos por mês)."
+}

@@ -291,3 +291,24 @@ desfecho do item.
   - duração aleatória (inviável);
   - painel comprador–fornecedor e sinais de coordenação (Conley–Decarolis), que não são prova de conluio.
 - **Fora do Git:** os arquivos de trabalho (`trabalho/*.fst`, lances e licitantes extraídos de `D:\pncp_v3.db`).
+
+**Nova análise em R, 3ª versão: auditoria econométrica — 18/12/2026**
+
+[`nova_analise_v3_20261218/`](nova_analise_v3_20261218/relatorio_final_v3.md) audita e reanalisa a V2 só em R, com
+protocolo escrito antes dos resultados (módulos M1–M8). Começar por
+[`LEIA-ME_v3.md`](nova_analise_v3_20261218/LEIA-ME_v3.md); checklist em
+[`parecer_de_auditoria_v3.md`](nova_analise_v3_20261218/parecer_de_auditoria_v3.md).
+
+- **Reprodução:** 61 de 61 itens da V2 reproduzidos.
+- **C1 (troca de modo na UASG):** −2,43 lp, IC95 [−6,30; 1,44], p 0,22, não significativo. Seis inferências com p de
+  0,16 a 0,24; calibração com efeito zero rejeita 4,6% a 5,4%.
+- **C1 por índice:** 20 variações, todas negativas; só 2 significativas (corte rígido de extremos; composição fixa com
+  48 eventos).
+- **A2/A5 (associação):** 1.000 placebos por desenho; os EP usuais rejeitam 13% a 17% a 5%. A5 (−6,53) se mantém, com
+  p diagnóstico < 0,001; A2 (−4,53) fica no limite, p de 0,017 a 0,070.
+- **Sensibilidade da associação:** some dentro de UASG × produto na cesta inteira (p 0,42) e nos itens sem descrição
+  PDF (p 0,80). A descrição é mais frequente no AF (+5,0 p.p., p 0,002).
+- **Observabilidade e mecanismos:** nada significativo (após Holm, no caso dos mecanismos).
+- **Materiais × AF:** a UASG explica 84,8% da escolha do modo e a classe de material 1,7%. O material tem efeito
+  significativo, mas desprezível.
+- **Fora do Git:** `trabalho/` (intermediários e checkpoints).

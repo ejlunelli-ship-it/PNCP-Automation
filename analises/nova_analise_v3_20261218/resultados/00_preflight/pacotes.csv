@@ -1,0 +1,13 @@
+﻿pacote,instalado,versao
+data.table,TRUE,1.18.6.1
+fixest,TRUE,0.14.2
+fst,TRUE,0.9.8
+DBI,TRUE,1.4.0
+RSQLite,TRUE,3.54.1
+jsonlite,TRUE,2.0.0
+HonestDiD,TRUE,0.2.8
+did,TRUE,2.5.1
+quadprog,TRUE,1.5.8
+ggplot2,TRUE,4.0.4
+digest,TRUE,0.6.39
+sandwich,TRUE,3.1.3

@@ -1,0 +1,21 @@
+﻿sentido,motivo_fora_C1,motivo_fora_P5,N
+AF→A,no C1,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%),45
+AF→A,tratada com < 2 compras com índice em alguma meia janela,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%),26
+AF→A,no C1,no P5,24
+AF→A,tratada com < 2 compras com índice em alguma meia janela,regressor de preço ausente no pré,17
+AF→A,no C1,regressor de preço ausente no pré,12
+AF→A,"janela [m−6, m+5] fora de 2022-11..2026-03",no P5,7
+AF→A,"janela [m−6, m+5] fora de 2022-11..2026-03",não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%),5
+AF→A,"janela [m−6, m+5] fora de 2022-11..2026-03",regressor de preço ausente no pré,3
+AF→A,"janela [m−6, m+5] fora de 2022-11..2026-03",mês fora de 2023-05..2026-03,3
+AF→A,tratada com < 2 compras com índice em alguma meia janela,no P5,3
+A→AF,no C1,no P5,34
+A→AF,tratada com < 2 compras com índice em alguma meia janela,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%),32
+A→AF,tratada com < 2 compras com índice em alguma meia janela,regressor de preço ausente no pré,29
+A→AF,no C1,não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%),27
+A→AF,"janela [m−6, m+5] fora de 2022-11..2026-03",mês fora de 2023-05..2026-03,21
+A→AF,no C1,regressor de preço ausente no pré,16
+A→AF,"janela [m−6, m+5] fora de 2022-11..2026-03",no P5,12
+A→AF,"janela [m−6, m+5] fora de 2022-11..2026-03",não estável no pré (≥ 5 compras e parcela ≤ 10% / ≥ 90%),11
+A→AF,tratada com < 2 compras com índice em alguma meia janela,no P5,5
+A→AF,"janela [m−6, m+5] fora de 2022-11..2026-03",regressor de preço ausente no pré,3

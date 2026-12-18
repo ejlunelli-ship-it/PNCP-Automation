@@ -1,0 +1,9 @@
+{
+  "tau_jaccard": 0.0228414365492414,
+  "jaccard_medio_controles": 0.0858171510842174,
+  "dp_jaccard_controles": 0.0657100840715596,
+  "jaccard_medio_tratadas": 0.0738394968534306,
+  "tau_em_dp_dos_controles": 0.347609303381298,
+  "tau_relativo_a_media": 0.266164004055853,
+  "leitura": "Jaccard é o nível de sobreposição pré × pós; o contraste é tratada − controles SEM sinal (mede a troca em qualquer sentido, não o AF). Não é ajustado como controle de nada."
+}

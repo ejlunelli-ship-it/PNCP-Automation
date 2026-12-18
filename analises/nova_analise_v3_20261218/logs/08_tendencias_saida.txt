@@ -1,0 +1,33 @@
+[2026-12-17 21:00:19] gravado D:/nova analise terceira versao/resultados/08_tendencias/1_perfis_amostra_constante_bandas.csv (10 linhas)
+[2026-12-17 21:00:20] figura D:/nova analise terceira versao/figuras/m7_perfis_bandas.png
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em base::log(base::abs(b - a)/dif) : NaNs produzidos
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+Aviso em seq_len(length.out - 2L) * (del/n1) :
+  Reciclar uma array de comprimento 1 na aritmética de vetor-array foi descontinuado.
+  Em vez disso, use c() ou as.vector().
+[2026-12-17 21:02:08] gravado D:/nova analise terceira versao/resultados/08_tendencias/2_honestdid_amostra_constante.csv (22 linhas)
+[2026-12-17 21:02:08] gravado D:/nova analise terceira versao/resultados/08_tendencias/2_honestdid_parametros.json
+[2026-12-17 21:02:29] gravado D:/nova analise terceira versao/resultados/08_tendencias/3_falsificacoes_diagnosticos.csv (3 linhas)
+[2026-12-17 21:02:30] gravado D:/nova analise terceira versao/resultados/08_tendencias/4_comparacao_estimadores.csv (5 linhas)
+[2026-12-17 21:02:30] fim; duração 2.7 min; memória máx. R 995 MB

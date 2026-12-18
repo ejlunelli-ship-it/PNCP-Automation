@@ -1,0 +1,13 @@
+﻿caminho,bytes,sha256,seg
+D:/nova analise/trabalho/c1_base.rds,100318367,7c1f6d300b8083504b5cfb24513e15880a29fd420e3158d62ff23927cf02905d,1.3
+D:/nova analise/trabalho/c1_principal.rds,530856,2e97e02de7a81ce294b36818a3c819bc5e7f6d0129f83c7a6f069e432d204ab8,0
+D:/nova analise/trabalho/c1_itens.rds,323227919,1e3ef9395034ebcf77a771873e70bcf4599b2b07f75afc51eeed2398449980ae,3.8
+D:/nova analise/trabalho/preco.fst,613054985,e7a89c34fd8baec803eb6c928116e68606ebe56f0358205e89f8b9d45672f6ba,6.5
+D:/nova analise/trabalho/itens_base.fst,686492233,e1961c04eae9b7b819154787bdd46195c61fcddef8b7452cb1c57ecf767973c6,8
+D:/nova analise/trabalho/compras_base.fst,185521837,62161c46b0afbca179a276c37d55655c349b3a7efb1fe3bbe8167264a255b092,2.3
+D:/nova analise/trabalho/cesta.rds,90537,1ff68733354a76f3710a2dc7cef3e712228164710ba84ad5ad133b6d6240d3e5,0
+D:/nova analise/trabalho/parser_base.fst,404001548,c714a4c5bd216420c2ddbf6e9c640c09cd418ac1e0e6400d869d50e973b6d9cd,4.9
+D:/nova analise segunda versao/trabalho/licitantes.fst,872879661,b355558be5eda6e0aa9144b70b70763eaeeb85dd386cc72becdbe0c78d932ee5,10.3
+D:/nova analise segunda versao/trabalho/lances_item_etapa.fst,162481997,35c6e7ca5fa8d76d267f324c809b8b8c703359651be97284e91cf5aad44b9825,3.1
+D:/nova analise segunda versao/trabalho/descricoes_pdf.fst,527747275,740afdc4fb7305a76adb07d607fbd5358e82f9716094ae77144e29025243d2d7,143.4
+D:/nova analise segunda versao/trabalho/p1_contrastes.rds,761148,7e05903763cccf196ba6c2d338cdeea99e019e8fa815b78c92fdbeaf896f7302,0.1

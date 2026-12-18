@@ -1,0 +1,13 @@
+﻿arquivo,caminho,existe,bytes,mtime,legivel
+c1_base.rds,D:/nova analise/trabalho/c1_base.rds,TRUE,100318367,2026-12-16 16:33:29,TRUE
+c1_principal.rds,D:/nova analise/trabalho/c1_principal.rds,TRUE,530856,2026-12-16 19:37:45,TRUE
+c1_itens.rds,D:/nova analise/trabalho/c1_itens.rds,TRUE,323227919,2026-12-16 16:33:33,TRUE
+preco.fst,D:/nova analise/trabalho/preco.fst,TRUE,613054985,2026-12-16 14:30:45,TRUE
+itens_base.fst,D:/nova analise/trabalho/itens_base.fst,TRUE,686492233,2026-12-16 14:18:10,TRUE
+compras_base.fst,D:/nova analise/trabalho/compras_base.fst,TRUE,185521837,2026-12-16 14:15:13,TRUE
+cesta.rds,D:/nova analise/trabalho/cesta.rds,TRUE,90537,2026-12-16 15:01:18,TRUE
+parser_base.fst,D:/nova analise/trabalho/parser_base.fst,TRUE,404001548,2026-12-16 14:17:35,TRUE
+licitantes.fst,D:/nova analise segunda versao/trabalho/licitantes.fst,TRUE,872879661,2026-12-16 23:38:25,TRUE
+lances_item_etapa.fst,D:/nova analise segunda versao/trabalho/lances_item_etapa.fst,TRUE,162481997,2026-12-17 12:47:11,TRUE
+descricoes_pdf.fst,D:/nova analise segunda versao/trabalho/descricoes_pdf.fst,TRUE,527747275,2026-12-17 12:53:06,TRUE
+p1_contrastes.rds,D:/nova analise segunda versao/trabalho/p1_contrastes.rds,TRUE,761148,2026-12-17 00:11:07,TRUE

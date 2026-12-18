@@ -1,0 +1,10 @@
+            used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   1559451  83.3    2627747  140.4   1601835   85.6
+Vcells 107268220 818.4  248445201 1895.5 214822111 1639.0
+[2026-12-17 17:21:51] gravado D:/nova analise terceira versao/resultados/05_selecao/1_motivos_ausencia_indice_por_modo.csv (21 linhas)
+[2026-12-17 17:21:53] gravado D:/nova analise terceira versao/resultados/05_selecao/1_funil_janelas_C1.csv (78 linhas)
+[2026-12-17 17:23:53] gravado D:/nova analise terceira versao/resultados/05_selecao/2_efeito_troca_observabilidade.csv (8 linhas)
+[2026-12-17 17:23:53] gravado D:/nova analise terceira versao/resultados/05_selecao/2_tratadas_pre_pos_descritivo.csv (4 linhas)
+[2026-12-17 17:23:53] gravado D:/nova analise terceira versao/resultados/05_selecao/3_compras_com_sem_indice.csv (4 linhas)
+[2026-12-17 17:23:53] gravado D:/nova analise terceira versao/resultados/05_selecao/3_decisoes_selecao.json
+[2026-12-17 17:23:53] fim; duração 2.8 min; memória máx. R 2036 MB

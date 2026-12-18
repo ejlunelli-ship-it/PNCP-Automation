@@ -1,0 +1,29 @@
+
+===== 00t_testes_unitarios — início 2026-12-17 16:57:27 =====
+[2026-12-17 16:57:27] ok    unidade: 'UN' → UNIDADE
+[2026-12-17 16:57:27] ok    unidade: 'cx 100,00' → CAIXA 100
+[2026-12-17 16:57:27] ok    unidade: '0,50 L' → 0.5 LITRO
+[2026-12-17 16:57:27] ok    unidade: grandezas não convertidas (1000 ML ≠ 1 L)
+[2026-12-17 16:57:27] ok    unidade: acentos ('Frasco' com acento omitido igual)
+[2026-12-17 16:57:27] ok    sinal: A→AF com preço subindo 10 → τ = +10 (AF mais caro)
+[2026-12-17 16:57:27] ok    sinal: AF→A com preço caindo 10 → τ = +10 (AF mais caro)
+[2026-12-17 16:57:27] ok    sinal: média ponderada com sinais
+[2026-12-17 16:57:27] ok    ref_loo = média bruta das outras UASGs
+[2026-12-17 16:57:27] ok    ref_mediana_loo = mediana bruta das médias das outras UASGs
+[2026-12-17 16:59:56] ok    índice e da V1 recalculado (e_bruto) em 3,4 mi de itens
+[2026-12-17 16:59:56] ok    corte |e| ≤ 100 ln 10 aplicado como na V1
+[2026-12-17 16:59:59] ok    bootstrap conjunto: vetorial = escalar coluna a coluna
+[2026-12-17 16:59:59] ok    bootstrap conjunto: determinístico com a semente
+[2026-12-17 16:59:59] ok    resumo_boot: p centrado (#|r−est| ≥ |est| + 1)/(n + 1)
+[2026-12-17 16:59:59] ok    IF só tratadas = CR1 da V1 (mesmo G)
+[2026-12-17 16:59:59] ok    controles: estáveis no modo de partida nas duas meias janelas
+[2026-12-17 16:59:59] ok    controles: mesma esfera
+[2026-12-17 16:59:59] ok    controles: ≥ 2 compras com índice por meia janela
+[2026-12-17 16:59:59] ok    controles: sem evento próprio a < 6 meses
+[2026-12-17 16:59:59] ok    controles: tratada não está entre os controles
+[2026-12-17 17:00:17] ok    junções: τ pelo motor de pares = τ da V2
+[2026-12-17 17:00:17] ok    junções: mesmos eventos e controles
+[2026-12-17 17:00:17] ok    benchmark V2: τ_AF = −2,4321 (arquivo da V2)
+[2026-12-17 17:00:17] ok    benchmark V2: 158 eventos, 87 CNPJs
+[2026-12-17 17:00:17] gravado D:/nova analise terceira versao/resultados/00t_testes/testes.csv (25 linhas)
+[2026-12-17 17:00:17] fim; duração 2.8 min; memória máx. R 5323 MB

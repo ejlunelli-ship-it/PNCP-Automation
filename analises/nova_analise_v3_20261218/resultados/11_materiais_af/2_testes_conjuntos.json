@@ -1,0 +1,35 @@
+{
+  "classes_elegiveis": 316,
+  "compras_classe": 800348,
+  "wald_classes_bruto": {
+    "F": 7.24438172022428,
+    "p": 3.3308879581919e-194,
+    "gl1": 315,
+    "gl2": 2619
+  },
+  "wald_classes_dentro_uasg": {
+    "F": 4.08414210758015,
+    "p": 8.59035984475193e-88,
+    "gl1": 315,
+    "gl2": 2529
+  },
+  "grupos_elegiveis": 68,
+  "wald_grupos_bruto": {
+    "F": 3.6860745557509,
+    "p": 3.86373822722149e-21,
+    "gl1": 67,
+    "gl2": 2624
+  },
+  "wald_grupos_dentro_uasg": {
+    "F": 1.93397764857757,
+    "p": 1.06062316249515e-05,
+    "gl1": 67,
+    "gl2": 2532
+  },
+  "r2": {
+    "classe.r2": 0.00788764732349412,
+    "uasg.r2": 0.85575844570848,
+    "uasg_mais_classe.r2": 0.855857197255115
+  },
+  "leitura": "Wald: H0 = todas as classes (grupos) têm a mesma % AF; cluster CNPJ. 'dentro da UASG' compara classes compradas pelo mesmo comprador (efeito fixo de UASG)."
+}

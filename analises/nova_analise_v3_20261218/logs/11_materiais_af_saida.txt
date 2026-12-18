@@ -1,0 +1,15 @@
+           used  (Mb) gc trigger  (Mb)  max used  (Mb)
+Ncells  1584111  84.7    3767590 201.3   2733319 146.0
+Vcells 39400848 300.7  103504269 789.7 101552589 774.8
+[2026-12-17 23:32:53] itens de material com classe: 4472221; compras: 174529
+[2026-12-17 23:32:56] gravado D:/nova analise terceira versao/resultados/11_materiais_af/0_geral.csv (1 linhas)
+[2026-12-17 23:33:11] gravado D:/nova analise terceira versao/resultados/11_materiais_af/1_por_grupo.csv (74 linhas)
+[2026-12-17 23:33:11] gravado D:/nova analise terceira versao/resultados/11_materiais_af/1_por_classe.csv (463 linhas)
+[2026-12-17 23:33:11] gravado D:/nova analise terceira versao/resultados/11_materiais_af/1_por_pdm.csv (9831 linhas)
+[2026-12-17 23:34:41] gravado D:/nova analise terceira versao/resultados/11_materiais_af/2_testes_conjuntos.json
+[2026-12-17 23:34:41] gravado D:/nova analise terceira versao/resultados/11_materiais_af/3_top15_classes_por_ano.csv (61 linhas)
+[2026-12-17 23:34:42] figura D:/nova analise terceira versao/figuras/m9_classes_maior_uso_af.png
+[2026-12-17 23:34:44] H1×H2: compras 160616; classes 134; UASGs 4709; CNPJs 2603
+[2026-12-17 23:35:44] gravado D:/nova analise terceira versao/resultados/11_materiais_af/4_permutacoes.csv (200 linhas)
+[2026-12-17 23:35:46] gravado D:/nova analise terceira versao/resultados/11_materiais_af/4_H1_material_vs_H2_comprador.json
+[2026-12-17 23:35:46] fim; duração 3.0 min; memória máx. R 8067 MB

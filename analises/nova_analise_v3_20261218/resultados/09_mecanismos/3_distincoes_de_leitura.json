@@ -1,0 +1,49 @@
+{
+  "i_reducao_mecanica": "redução do melhor lance entre a etapa aberta e a fechada DENTRO do AF (D3): descreve a dinâmica do leilão; não há contrafactual (o mesmo item em A).",
+  "ii_preco_relativo": "preço homologado relativo à referência (índice e): A2/A5 são associações entre unidades; P4 mostra que não dependem da definição de produto.",
+  "iii_efeito_do_regime": "C1: efeito da troca de regime na mesma UASG, sob tendências paralelas; faixa compatível em resultados/06–08.",
+  "iv_despesa_efetiva": "não identificada: sem contratos, aditivos ou execução (Decarolis 2014); itens fracassados sem preço; nenhuma economia fiscal causal é calculada.",
+  "economia_D3_v1": [
+    {
+      "ano": 2023,
+      "versao": "bruta (quantidade do PNCP)",
+      "economia_segunda_etapa": 158094280373.25
+    },
+    {
+      "ano": 2024,
+      "versao": "bruta (quantidade do PNCP)",
+      "economia_segunda_etapa": 11421239401.3844
+    },
+    {
+      "ano": 2025,
+      "versao": "bruta (quantidade do PNCP)",
+      "economia_segunda_etapa": 10803446560.7342
+    },
+    {
+      "ano": 2026,
+      "versao": "bruta (quantidade do PNCP)",
+      "economia_segunda_etapa": 5878042347.2606
+    },
+    {
+      "ano": 2023,
+      "versao": "consistente com o valor total do PDF (±10%)",
+      "economia_segunda_etapa": 2032956933.8905
+    },
+    {
+      "ano": 2024,
+      "versao": "consistente com o valor total do PDF (±10%)",
+      "economia_segunda_etapa": 11420949678.3644
+    },
+    {
+      "ano": 2025,
+      "versao": "consistente com o valor total do PDF (±10%)",
+      "economia_segunda_etapa": 10803398377.4842
+    },
+    {
+      "ano": 2026,
+      "versao": "consistente com o valor total do PDF (±10%)",
+      "economia_segunda_etapa": 5874910017.5793
+    }
+  ],
+  "aviso": "Os ~R$ 11 bilhões/ano do D3 (V1) são a soma da redução mecânica entre etapas do AF (valor da aberta − após a fechada), não economia causal do AF frente ao Aberto."
+}

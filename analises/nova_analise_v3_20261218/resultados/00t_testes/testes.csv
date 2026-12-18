@@ -1,0 +1,26 @@
+﻿teste,ok
+unidade: 'UN' → UNIDADE,TRUE
+"unidade: 'cx 100,00' → CAIXA 100",TRUE
+"unidade: '0,50 L' → 0.5 LITRO",TRUE
+unidade: grandezas não convertidas (1000 ML ≠ 1 L),TRUE
+unidade: acentos ('Frasco' com acento omitido igual),TRUE
+sinal: A→AF com preço subindo 10 → τ = +10 (AF mais caro),TRUE
+sinal: AF→A com preço caindo 10 → τ = +10 (AF mais caro),TRUE
+sinal: média ponderada com sinais,TRUE
+ref_loo = média bruta das outras UASGs,TRUE
+ref_mediana_loo = mediana bruta das médias das outras UASGs,TRUE
+"índice e da V1 recalculado (e_bruto) em 3,4 mi de itens",TRUE
+corte |e| ≤ 100 ln 10 aplicado como na V1,TRUE
+bootstrap conjunto: vetorial = escalar coluna a coluna,TRUE
+bootstrap conjunto: determinístico com a semente,TRUE
+resumo_boot: p centrado (#|r−est| ≥ |est| + 1)/(n + 1),TRUE
+IF só tratadas = CR1 da V1 (mesmo G),TRUE
+controles: estáveis no modo de partida nas duas meias janelas,TRUE
+controles: mesma esfera,TRUE
+controles: ≥ 2 compras com índice por meia janela,TRUE
+controles: sem evento próprio a < 6 meses,TRUE
+controles: tratada não está entre os controles,TRUE
+junções: τ pelo motor de pares = τ da V2,TRUE
+junções: mesmos eventos e controles,TRUE
+"benchmark V2: τ_AF = −2,4321 (arquivo da V2)",TRUE
+"benchmark V2: 158 eventos, 87 CNPJs",TRUE

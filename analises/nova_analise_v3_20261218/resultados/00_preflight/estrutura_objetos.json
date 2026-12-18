@@ -1,0 +1,38 @@
+{
+  "c1_base": {
+    "nomes": ["un", "T", "T_out", "M0", "modo_abe", "modo_pub", "ev_abe", "ev_pub", "prox_abe", "prox_pub", "cp", "cols_out"],
+    "unidades": 5524,
+    "T": 47,
+    "T_out": 41,
+    "M0": "2022-11",
+    "eventos_detectados": 335,
+    "colunas_cp": ["numero_controle_pncp", "fornecedor_novo", "ln_itens", "srp", "exclusiva", "sigilo", "medico", "sucesso", "fracassado", "deserto", "prazo", "ln_lic", "e", "n_e", "e_tr", "eR", "eq", "mix", "comp_esp", "desconto", "ui", "uasg6", "cnpj", "modo", "mes_abe", "mes_pub", "ti", "ti_pub"],
+    "compras": 325671,
+    "compras_com_e": 106928
+  },
+  "c1_principal": {
+    "nomes": ["r0", "evm", "AB", "ctl0", "plc0", "AB12", "e12", "r12"],
+    "eventos_estimados": 158,
+    "AB": [83.1452401849995, 2420.12595367785],
+    "eventos_W12": 81
+  },
+  "preco": {
+    "colunas": ["numero_controle_pncp", "numero_item", "n_lic", "modo_pdf", "unidade_medida", "unidade_norm", "modo", "uasg6", "cnpj", "esfera_c", "uf", "regiao", "srp", "d_pub", "d_abe", "mes_pub", "mes_abe", "trim_pub", "trim_abe", "ano_pub", "ano_abe", "modalidade_nome", "n_itens_compra", "id", "uasg_item", "cod_item_catalogo", "material_ou_servico", "codigo_classe", "codigo_pdm", "numero_grupo", "situacao_item", "homologado", "quantidade", "tem_resultado", "quantidade_resultado", "cod_fornecedor", "catmat", "material", "produto", "classe", "medico", "menor_preco", "beneficio", "grupo", "sigilo", "homol", "fracassado", "deserto", "decidido", "P", "R", "d_res", "lnq", "lnP", "lnR", "cel_t", "e", "e_nout", "e_uout", "eR", "eq", "nivel_mercado", "e_bruto", "desconto"],
+    "linhas": 3447264
+  },
+  "itens_base": {
+    "colunas": ["numero_controle_pncp", "numero_item", "n_lic", "modo_pdf", "unidade_medida", "unidade_norm", "modo", "uasg6", "cnpj", "esfera_c", "uf", "regiao", "srp", "d_pub", "d_abe", "mes_pub", "mes_abe", "trim_pub", "trim_abe", "ano_pub", "ano_abe", "modalidade_nome", "n_itens_compra", "id", "uasg_item", "cod_item_catalogo", "material_ou_servico", "codigo_classe", "codigo_pdm", "numero_grupo", "situacao_item", "homologado", "quantidade", "tem_resultado", "quantidade_resultado", "cod_fornecedor", "catmat", "material", "produto", "classe", "medico", "menor_preco", "beneficio", "grupo", "sigilo", "homol", "fracassado", "deserto", "decidido", "P", "R", "d_res", "lnq"],
+    "linhas": 6380378
+  },
+  "lances_item_etapa": {
+    "colunas": ["chave", "etapa", "n_lances", "n_lances_todos", "n_licitantes", "t_primeiro", "t_ultimo", "melhor", "melhor_15min", "n_lances_15min", "n_lances_2min_finais", "modo", "dup"],
+    "linhas": 4519694
+  },
+  "licitantes": {
+    "colunas": ["modo_disputa", "chave_documento", "tipo_documento", "desclassificado", "vencedor", "quantidade_lances", "melhor_lance", "valor_ofertado", "chave"],
+    "linhas": 30783373
+  },
+  "amostra_lances_banco": ["origem_banco", "uasg", "modalidade_compra", "numero_compra", "item", "grupo", "modo_disputa", "ordem", "documento", "chave_documento", "data_hora", "valor", "percentual", "excluido", "etapa", "lance_vencedor", "arquivo_origem", "hash_arquivo", "versao_parser"],
+  "amostra_licitantes_banco": ["origem_banco", "uasg", "modalidade_compra", "numero_compra", "item", "grupo", "modo_disputa", "ordem", "documento", "chave_documento", "tipo_documento", "nome", "valor_ofertado", "valor_proposta", "valor_negociado", "situacao_proposta", "desclassificado", "vencedor", "quantidade_lances", "lances_excluidos", "melhor_lance", "na_tabela_propostas", "na_tabela_lances", "arquivo_origem", "hash_arquivo", "versao_parser"],
+  "unidades_variaveis": ["R$ por unidade de fornecimento (valor unitário homologado)", "ln(P)", "100·(ln P − média de ln P das outras UASGs no produto × trimestre) = log-pontos", "+1 A→AF; −1 AF→A", "log-pontos; > 0 = AF mais caro"]
+}

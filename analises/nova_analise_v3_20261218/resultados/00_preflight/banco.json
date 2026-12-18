@@ -1,0 +1,16 @@
+{
+  "atual": {
+    "arquivo": "D:/pncp_v3.db",
+    "bytes": "123445673984",
+    "mtime": "2026-12-13 17:20:56.354"
+  },
+  "registrado_v1": {
+    "arquivo": "D:/pncp_v3.db",
+    "bytes": "123445673984",
+    "mtime": "2026-12-13 17:20:56.354"
+  },
+  "igual_v1": true,
+  "sha256": "não calculado: 123 GB em HD externo (horas de leitura); identidade por tamanho + mtime, como V1/V2",
+  "query_only": 1,
+  "tabelas": 17
+}

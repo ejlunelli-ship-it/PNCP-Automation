@@ -1,0 +1,25 @@
+2026-12-17 16:57:11  01_reproducao                      código 0  28.3 min
+2026-12-17 17:00:18  00t_testes_unitarios               código 0  2.9 min
+2026-12-17 17:02:21  02_fluxo_auditoria                 código 0  2.0 min
+2026-12-17 17:06:23  03_amostra_fixa                    código 0  4.0 min
+2026-12-17 17:21:03  04_mensuracao                      código 1  14.7 min
+falhou:  04_mensuracao 
+2026-12-17 17:23:54  05_selecao                         código 0  2.9 min
+2026-12-17 17:41:52  06_inferencia                      código 0  18.0 min
+2026-12-17 17:44:38  08_tendencias                      código 1  2.8 min
+falhou:  08_tendencias 
+2026-12-17 17:51:45  09_mecanismos                      código 0  7.1 min
+2026-12-17 20:59:44  07_placebos                        código 0  76.4 min
+2026-12-17 21:02:30  08_tendencias                      código 0  2.8 min
+2026-12-17 22:09:30  04_mensuracao                      código 0  67.0 min
+2026-12-17 22:11:31  02_fluxo_auditoria                 código 0  2.0 min
+2026-12-17 22:13:32  11_materiais_af                    código 1  2.0 min
+falhou:  11_materiais_af 
+2026-12-17 22:13:35  10_sintese                         código 1  0.0 min
+falhou:  10_sintese 
+2026-12-17 23:35:46  11_materiais_af                    código 0  3.1 min
+2026-12-17 23:35:50  10_sintese                         código 1  0.1 min
+falhou:  10_sintese 
+2026-12-18 03:38:45  10_sintese                         código 1  0.0 min
+falhou:  10_sintese 
+2026-12-18 03:41:15  10_sintese                         código 0  0.0 min
