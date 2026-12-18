@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modos de disputa: 3ª versão</title>
+<meta name="claude:search" content="Relatório da terceira versão de uma análise econométrica dos modos de disputa do pregão eletrônico (Aberto e Aberto-Fechado), uma auditoria feita inteiramente em R. Abre com a conclusão e um gráfico de estimativas com intervalos de confiança, seguido de seções sobre inferência, índices de preço, placebos, tendências, mecanismos e materiais que mais usam o Aberto-Fechado. Parecido com um relatório técnico ou working paper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#e9f3ee);--mute:light-dark(#4a5058,#a3b5ac);--g:#00a862;--mist:light-dark(#eafaf2,#0d2419);--line:light-dark(#dde3e0,#1f3a2d);--neg:light-dark(#007a47,#3fd394)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px);max-width:22ch}
+h2{font-size:clamp(24px,3vw,32px);margin-top:.2em}
+h3{font-size:19px;margin-top:1.6em}
+p,li{max-width:70ch}
+ul{padding-left:1.2em}li{margin:.2em 0}
+code{font-size:.9em;overflow-wrap:anywhere;background:var(--mist);padding:1px 4px;border-radius:3px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.hero{background:var(--g);color:#05140c}
+.hero .lead{color:#0b2e1c}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;margin-top:28px}
+.figs b{display:block;font:700 clamp(34px,4.5vw,48px)/1 "Space Grotesk",sans-serif}
+.figs span{display:block;margin-top:6px;font-size:15px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:20px;padding:12px max(5vw,16px);white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+nav a:hover,nav a:focus-visible{color:var(--g)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.plot{background:var(--mist)}
+.fp{margin-top:18px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 9.5em;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.row .n{font-size:15px}.row .n small{display:block;color:var(--mute);font-size:13px}
+.row .v{font-variant-numeric:tabular-nums;font-size:14px;text-align:right}
+.tr{position:relative;height:26px}
+.tr .z{position:absolute;top:-8px;bottom:-8px;width:2px;background:var(--ink);opacity:.5}
+.tr .ci{position:absolute;top:12px;height:3px;background:var(--mute)}
+.tr .pt{position:absolute;top:6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--neg)}
+.row.c .pt{background:var(--ink);border-radius:2px}
+.row.c .ci{background:var(--ink)}
+.row.w .pt{background:transparent;border:2px solid var(--mute)}
+.ax{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 9.5em;gap:12px;font-size:13px;color:var(--mute)}
+.ax div:nth-child(2){display:flex;justify-content:space-between}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--mute);margin-top:12px}
+.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:50%;background:var(--neg)}
+.key i.c{background:var(--ink);border-radius:2px}.key i.w{background:transparent;border:2px solid var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 48px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0 4px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Space Grotesk",sans-serif;font-weight:700;border-bottom:2px solid var(--ink)}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.hl{background:#ffd84a33}
+.note{font-size:14px;color:var(--mute)}
+.bars{margin:14px 0}
+.bar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.bar div{height:26px;background:var(--g);color:#05140c;font-weight:700;font-size:14px;display:flex;align-items:center;padding-left:8px;white-space:nowrap}
+.bar div.s{background:var(--mist);color:var(--ink);border:1px solid var(--g)}
+.alt{background:var(--mist)}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}
+.row,.ax{grid-template-columns:minmax(0,1fr) 7.5em}.row .tr,.ax div:nth-child(2){grid-column:1/-1;grid-row:2}.ax div:first-child{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<p style="margin:0 0 12px;font-weight:600">3ª versão · 18/12/2026 · auditoria econométrica em R sobre o <code style="background:#ffffff55">pncp_v3.db</code></p>
+<h1>O AF aparece mais barato entre unidades, mas a troca de modo na mesma UASG não tem efeito significativo: −2,4 lp, p = 0,22</h1>
+<p class="lead">A inferência do estudo de eventos está calibrada (rejeita cerca de 5% sob efeito zero). Nas associações, os erros padrão usuais rejeitam 13–17% nos placebos: A5 resiste, A2 fica no limite. O uso do AF é quase um traço do comprador.</p>
+<div class="figs">
+<div><b>−2,4 lp</b><span>troca de modo na mesma UASG (C1); IC95 [−6,3; +1,4]; não significativo</span></div>
+<div><b>2 de 20</b><span>índices de preço alternativos com C1 significativo; todos com sinal negativo</span></div>
+<div><b>13–17%</b><span>rejeição dos testes de 5% nos placebos dos painéis A2/A5</span></div>
+<div><b>84,8% × 1,7%</b><span>variação do uso do AF explicada pela UASG × pela classe de material</span></div>
+</div>
+</div></header>
+<nav><div class="scroll"><a href="#sobre">Sobre</a><a href="#s1">Resumo executivo</a><a href="#s2">Dados e fluxo</a><a href="#s3">Estimando e especificação primária</a><a href="#s4">Inferência e dependência</a><a href="#s5">Mensuração e contaminação da referência</a><a href="#s6">Amostra, produto e seleção da descrição</a><a href="#s7">Seleção e observabilidade</a><a href="#s8">Placebos dos painéis A2/A5</a><a href="#s9">Tendências, HonestDiD e estimadores</a><a href="#s10">Mecanismos</a><a href="#s11">Materiais com mais AF</a><a href="#s12">Resultados divergentes e limites de identificação</a><a href="#s13">Conclusão</a></div></nav>
+<section class="band plot"><div class="in">
+<h2>Os intervalos do estudo de eventos incluem zero; as associações entre unidades, em geral, não</h2>
+<p class="note">Efeito do AF sobre o preço, em log-pontos, com IC95. Escala de −16 a +10 lp. Fontes: resultados/03, 04, 06 e 01 da V3.</p>
+<div class="fp" id="fp"></div>
+<div class="ax"><div></div><div><span>−15</span><span>−10</span><span>−5</span><span>0</span><span>+5</span><span>+10</span></div><div></div></div>
+<div class="key"><span><i></i>associativo entre unidades</span><span><i class="w"></i>associativo dentro do comprador</span><span><i class="c"></i>estudo de eventos (C1)</span></div>
+</div></section>
+<main>
+<section class="band alt" id="sobre"><div class="in"><h2>Sobre esta versão</h2><p><strong>Pergunta:</strong> o modo de disputa Aberto-Fechado (AF) muda o preço homologado em relação ao Aberto (A)? <strong>Base:</strong> <code>D:\pncp_v3.db</code>, aberto só para leitura (<code>mode=ro&amp;immutable=1</code>, <code>query_only</code>). <strong>Execução:</strong> tudo em R 4.6.2 via Rscript, com semente 20261218. O protocolo foi escrito antes dos resultados (<code>protocolo_v3.md</code>); toda mudança posterior está em <code>desvios_v3.md</code>. <strong>Premissa:</strong> nenhuma mudança institucional explica as trocas de modo. Isso não equivale a dizer que as trocas são aleatórias.</p>
+<p>Convenções:</p>
+<ul><li>Efeitos em <strong>lp</strong> (100 × diferença de log, aproximadamente %). <strong>Negativo = AF mais barato.</strong></li><li>"Significativo" quer dizer p &lt; 0,05, com o IC95 sem o zero.</li><li>"Não significativo" <strong>não</strong> quer dizer efeito zero.</li><li>Cada número aponta para o arquivo de onde vem, em <code>resultados/</code>.</li></ul></div></section>
+<section class="band" id="s1"><div class="in"><h2>1. Resumo executivo</h2><ol><li><strong>Efeito causal (C1, trocas de modo dentro da mesma UASG).</strong><ul><li>τ = <strong>−2,43 lp</strong>, IC95 [−6,30; 1,44] (função de influência), p = 0,22. <strong>Não significativo.</strong></li><li>Seis formas de calcular o erro padrão dão p entre 0,16 e 0,24. Nenhuma é significativa.</li><li>A calibração com efeito verdadeiro zero rejeita perto de 5%, ou seja, os testes têm o tamanho certo.</li><li>Fonte: <code>06_inferencia/1_inferencias_lado_a_lado.csv</code> e <code>4_calibracao_resumo.csv</code>.</li></ul></li><li><strong>Sensibilidade do C1 ao índice de preço.</strong><ul><li>Em 20 variações, todas as estimativas são negativas, entre −1,6 e −9,1 lp.</li><li>Só duas são significativas: o corte mais rígido de extremos (−3,94, p 0,005) e a composição fixa de produtos (−9,13, p 0,005, com só 48 dos 158 eventos).</li><li>Fonte: <code>04_mensuracao/3_C1_indices_alternativos.csv</code>.</li></ul></li><li><strong>Associação entre unidades (A2/A5).</strong> Comparando unidades que usam AF com as que usam A, o AF aparece 4,5 a 8 lp mais barato, e isso é significativo.<ul><li>Os placebos mostram que os erros padrão usuais desses painéis são otimistas: testes de 5% rejeitam 13% a 17% das vezes.</li><li>Mesmo assim, <strong>A5 continua significativa</strong> (nenhuma das 1.000 réplicas placebo chega ao t observado, p &lt; 0,001).</li><li><strong>A2 fica no limite</strong> (p diagnóstico 0,017 pelo t; 0,025 a 0,070 pelo β).</li><li>Isso é associação, não efeito causal.</li></ul></li><li><strong>A associação depende da amostra.</strong><ul><li>Comparando dentro da mesma UASG × produto, na cesta inteira, cai para −3,39 lp (p 0,42), <strong>não significativo</strong>.</li><li>Nos itens sem descrição em PDF, é −0,98 (p 0,80), também <strong>não significativo</strong>.</li><li>Ter descrição em PDF é mais comum no AF (+5,0 p.p., p 0,002). Há seleção.</li></ul></li><li><strong>Observabilidade do preço.</strong> A troca de modo não muda a chance de o preço ser observado. Os oito desfechos têm p ≥ 0,05, todos <strong>não significativos</strong> (<code>05_selecao</code>).</li><li><strong>Mecanismos (participação).</strong> Nenhum desfecho é significativo depois da correção de Holm (<code>09_mecanismos</code>).</li><li><strong>Tendências pré-troca.</strong><ul><li>Não há pré-tendência detectada (F1 +0,25, p 0,94).</li><li>O teste tem pouco poder (efeito mínimo detectável de 10,4 lp), e os intervalos do HonestDiD são largos.</li></ul></li><li><strong>Materiais (pedido do usuário).</strong><ul><li>O uso do AF depende quase só do comprador: a UASG explica 84,8% da variação; a classe de material, 1,7%.</li><li>O material tem efeito estatisticamente detectável, mas desprezível (<code>11_materiais_af</code>).</li></ul></li></ol>
+<h3>Conclusão proporcional:</h3>
+<ul><li>Os dados mostram associação negativa entre AF e preço entre unidades, mas ela é sensível à amostra.</li><li>O desenho com trocas dentro da mesma unidade não rejeita efeito nulo nem efeitos negativos de até cerca de 6 lp.</li><li><strong>Não há evidência causal de que o AF reduza o preço.</strong></li><li><strong>Também não há evidência de que o efeito seja zero:</strong> com margem de ±5 lp, o teste de equivalência (TOST) não é rejeitado.</li></ul></div></section>
+<section class="band alt" id="s2"><div class="in"><h2>2. Dados e fluxo (M1)</h2><ul><li><strong>Preflight.</strong> O banco tem 123.445.673.984 bytes, igual ao da V1. Os 12 insumos existem e as 8 checagens de chave e unidade passaram (<code>00_preflight/</code>). Os 25 testes unitários passaram (<code>00t_testes_unitarios</code>).</li><li><strong>Reprodução da V2.</strong> Os 61 itens conciliados reproduzem a V2 (<code>01_reproducao/conciliacao.csv</code>). Entre eles:<ul><li>C1 −2,432 com 158 eventos;</li><li>BJS −2,66;</li><li>A2 −4,527;</li><li>A5 −6,528;</li><li>as seis linhas do P4;</li><li>as primeiras 25 réplicas de cada desenho P2.</li></ul></li><li><strong>Fluxo.</strong> O fluxo compra → item → homologado → preço → índice só diminui, em todos os modos e anos (<code>02_fluxo_auditoria/1_conferencia_fluxo_monotonico.csv</code>, 17 de 17 TRUE).</li><li><strong>Achado de auditoria.</strong><ul><li><code>numero_grupo</code> nunca passa de zero na base, então o filtro de lote que existe nos scripts não exclui nada.</li><li>Havia um rótulo errado na etapa "base de preço" do script 02 da V3, que foi corrigido (<code>desvios_v3.md</code>).</li></ul></li><li><strong>Extremos.</strong><ul><li>Há 57.980 itens com índice extremo nas janelas do C1, em 17.856 compras. Eles tocam os 158 eventos, e 132 deles têm a tratada afetada.</li><li>Sem o corte de extremos, o C1 vai a −4,41 lp, IC95 [−12,36; 3,54], p 0,28. <strong>Não significativo</strong>, e o erro padrão dobra (<code>02_fluxo_auditoria/4_C1_com_sem_corte_extremos.csv</code>).</li></ul></li></ul></div></section>
+<section class="band" id="s3"><div class="in"><h2>3. Estimando e especificação primária (C1)</h2><p><strong>Definição de τ.</strong> τ = Σ ω_k s_k (Δ_t − m̄_k).</p>
+<ul><li><strong>Termos:</strong><ul><li>s = +1 para A→AF e −1 para AF→A;</li><li>Δ_t é a mudança na média do índice e da tratada, 6 meses antes contra 6 depois;</li><li>m̄_k é a mudança média dos controles limpos da mesma esfera.</li></ul></li><li><strong>Índice e:</strong> 100 × (ln P − média de ln P das outras UASGs no mesmo produto × trimestre).</li><li><strong>Inferência:</strong><ul><li>função de influência com clusters pelos CNPJs das tratadas e dos controles;</li><li>bootstrap conjunto de CNPJs, com B = 4999.</li></ul></li><li><strong>Eventos:</strong> 158 no total, sendo 77 A→AF e 81 AF→A, de 87 CNPJs.</li></ul>
+<div class="scroll"><table class="stack"><thead><tr><th>Estimativa</th><th>τ (lp)</th><th>IC95</th><th>p</th><th>Significativo?</th><th>Fonte</th></tr></thead><tbody>
+<tr><td>τ_AF (todos)</td><td class="num">−2,43</td><td>[−6,30; 1,44]</td><td class="num">0,218</td><td>Não</td><td><code>06_inferencia/1_inferencias_lado_a_lado.csv</code></td></tr>
+<tr><td>τ_in (A→AF, 77)</td><td class="num">−1,57</td><td>[−6,84; 3,70]</td><td class="num">0,560</td><td>Não</td><td>idem</td></tr>
+<tr><td>τ_out (AF→A, 81)</td><td class="num">−3,17</td><td>[−9,25; 2,92]</td><td class="num">0,307</td><td>Não</td><td>idem</td></tr>
+<tr><td>BJS (imputação)</td><td class="num">−2,66</td><td>[−6,53; 1,19]</td><td class="num">0,23</td><td>Não</td><td><code>01_reproducao/b_BJS_reestimado.csv</code></td></tr>
+</tbody></table></div></div></section>
+<section class="band alt" id="s4"><div class="in"><h2>4. Inferência e dependência (M5)</h2><h3>Erro padrão do τ_AF por método:</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Método</th><th>EP</th><th>p</th><th>Significativo?</th></tr></thead><tbody>
+<tr><td>CR1 (CNPJ da tratada)</td><td class="num">1,90</td><td class="num">0,203</td><td>Não</td></tr>
+<tr><td>Função de influência</td><td class="num">1,97</td><td class="num">0,218</td><td>Não</td></tr>
+<tr><td>Bootstrap conjunto</td><td class="num">2,10</td><td class="num">0,228</td><td>Não</td></tr>
+<tr><td>Influência por UASG</td><td class="num">2,08</td><td class="num">0,241</td><td>Não</td></tr>
+<tr><td>CR1 por mês (27 meses)</td><td class="num">1,77</td><td class="num">0,180</td><td>Não</td></tr>
+<tr><td>Duplo CNPJ × mês</td><td class="num">1,70</td><td class="num">0,165</td><td>Não</td></tr>
+</tbody></table></div>
+<p>Fonte: <code>06_inferencia/1_inferencias_lado_a_lado.csv</code>.</p>
+<p><strong>Leave-one-out</strong> (<code>06_inferencia/2_leave_one_out_resumo.json</code>):</p>
+<ul><li>Tirando um CNPJ por vez, τ fica entre −3,05 e −1,95.</li><li>Tirando um evento por vez, fica entre −2,82 e −1,73.</li><li>Sem os 5 maiores CNPJs, dá −3,11. Nenhum CNPJ isolado sustenta o resultado.</li><li>O maior CNPJ pesa 9,5% e os cinco maiores, 34,6% (<code>3_concentracao_dependencia.json</code>).</li></ul>
+<p><strong>Calibração</strong> (500 conjuntos de eventos fictícios com efeito zero, <code>4_calibracao_resumo.csv</code>):</p>
+<ul><li>A rejeição a 5% fica entre 4,6% e 5,4% em todos os métodos; o bootstrap rejeita 3,0%.</li><li>A cobertura é de 96%. <strong>Os testes do C1 têm o tamanho correto.</strong></li></ul>
+<p>Figuras: <code>figuras/m5_leave_one_cnpj_out.png</code>, <code>m5_leave_one_evento_out.png</code>, <code>m5_pesos_eventos.png</code>.</p></div></section>
+<section class="band" id="s5"><div class="in"><h2>5. Mensuração e contaminação da referência (M3)</h2><p>Fonte: <code>04_mensuracao/3_C1_indices_alternativos.csv</code>, com a amostra da V2 e o IC da função de influência.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Índice</th><th>τ</th><th>IC95</th><th>p</th><th>Significativo?</th></tr></thead><tbody>
+<tr><td>e da V2</td><td class="num">−2,43</td><td>[−6,30; 1,44]</td><td class="num">0,218</td><td>Não</td></tr>
+<tr><td>Referência produto × mês</td><td class="num">−3,54</td><td>[−7,85; 0,77]</td><td class="num">0,107</td><td>Não</td></tr>
+<tr><td>Referência sem o próprio CNPJ</td><td class="num">−1,60</td><td>[−5,72; 2,52]</td><td class="num">0,445</td><td>Não</td></tr>
+<tr><td>Mediana das UASGs</td><td class="num">−1,93</td><td>[−5,87; 2,02]</td><td class="num">0,338</td><td>Não</td></tr>
+<tr><td>Referência sem UASGs com evento</td><td class="num">−3,14</td><td>[−6,92; 0,63]</td><td class="num">0,102</td><td>Não</td></tr>
+<tr><td>Referência fixada no semestre pré</td><td class="num">−1,88</td><td>[−5,34; 1,57]</td><td class="num">0,285</td><td>Não</td></tr>
+<tr><td>Sem corte de extremos</td><td class="num">−4,41</td><td>[−12,36; 3,54]</td><td class="num">0,277</td><td>Não</td></tr>
+<tr><td>Truncado ±300</td><td class="num">−4,47</td><td>[−10,74; 1,80]</td><td class="num">0,162</td><td>Não</td></tr>
+<tr><td>Winsorizado p1/p99</td><td class="num">−4,41</td><td>[−10,99; 2,17]</td><td class="num">0,189</td><td>Não</td></tr>
+<tr><td>Corte \</td><td>e\</td><td>≤ 100 ln 5</td><td class="num">−3,94</td><td>[−6,69; −1,19]</td><td class="num">0,005</td><td><strong>Sim</strong></td></tr>
+<tr><td>Composição fixa (48 eventos)</td><td class="num">−9,13</td><td>[−15,46; −2,80]</td><td class="num">0,005</td><td><strong>Sim</strong></td></tr>
+</tbody></table></div>
+<p><strong>Contaminação</strong> (<code>4_contaminacao_resumo.csv</code>):</p>
+<ul><li>Na mediana, 10,7% da referência dos eventos vem de UASGs que também trocaram de modo, contra 10,1% nos controles.</li><li>O próprio CNPJ pesa 0,5% na mediana, mas chega a 52% num caso.</li><li>Tirar essas fontes da referência não muda a conclusão.</li></ul>
+<h3>Leitura:</h3>
+<ul><li>O sinal é estável, e a significância depende de como se tratam os extremos e de qual amostra se usa.</li><li>Com 20 variações, duas significativas são compatíveis com acaso.</li><li>A composição fixa usa uma subamostra selecionada.</li></ul></div></section>
+<section class="band alt" id="s6"><div class="in"><h2>6. Amostra, produto e seleção da descrição (M2)</h2><p>Fonte: <code>03_amostra_fixa/2_grade_amostra_produto_efeitos_fixos.csv</code> (desfecho 100 ln P, CR1 por CNPJ).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Amostra</th><th>Efeitos fixos</th><th>β</th><th>IC95</th><th>p</th><th>Significativo?</th></tr></thead><tbody>
+<tr><td>Cesta inteira</td><td>UASG + produto×trimestre</td><td class="num">−5,59</td><td>[−9,58; −1,61]</td><td class="num">0,006</td><td>Sim</td></tr>
+<tr><td>Cesta inteira</td><td>UASG×produto + produto×trimestre</td><td class="num">−3,39</td><td>[−11,72; 4,93]</td><td class="num">0,424</td><td><strong>Não</strong></td></tr>
+<tr><td>Com descrição PDF</td><td>UASG + produto×trimestre</td><td class="num">−7,09</td><td>[−10,34; −3,84]</td><td>&lt;0,001</td><td>Sim</td></tr>
+<tr><td>Com descrição PDF</td><td>UASG×produto + produto×trimestre</td><td class="num">−6,49</td><td>[−12,13; −0,85]</td><td class="num">0,024</td><td>Sim</td></tr>
+<tr><td><strong>Fixa</strong> (622.491 itens)</td><td>UASG + produto×trimestre</td><td class="num">−6,99</td><td>[−11,24; −2,74]</td><td class="num">0,001</td><td>Sim</td></tr>
+<tr><td><strong>Fixa</strong> (622.491 itens)</td><td>UASG×produto + produto×trimestre</td><td class="num">−6,67</td><td>[−10,65; −2,70]</td><td class="num">0,001</td><td>Sim</td></tr>
+<tr><td>Cesta, A5 (índice e)</td><td>UASG + produto×trimestre</td><td class="num">−6,53</td><td>[−8,71; −4,34]</td><td>&lt;0,001</td><td>Sim</td></tr>
+</tbody></table></div>
+<p><strong>Seleção da descrição</strong> (<code>3_selecao_descricao_regressoes.csv</code>, <code>3_associacao_com_sem_descricao.csv</code>):</p>
+<ul><li>Compras AF têm descrição em PDF com mais frequência.<ul><li>Com controles pré-tratamento: +4,98 p.p., p 0,002.</li><li>Com efeito fixo de UASG: +3,95 p.p., p 0,004.</li><li><strong>Os dois são significativos.</strong></li></ul></li><li>Nos itens sem descrição, a associação é −0,98, IC95 [−8,62; 6,66], p 0,80, <strong>não significativa</strong>.</li><li>A diferença entre com e sem descrição é −4,14, p 0,026, <strong>significativa</strong>.</li></ul></div></section>
+<section class="band" id="s7"><div class="in"><h2>7. Seleção e observabilidade (M4)</h2><p>Mesmo desenho do C1, com a observabilidade do preço como desfecho (<code>05_selecao/2_efeito_troca_observabilidade.csv</code>). O efeito está em p.p.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Desfecho</th><th>Efeito</th><th>IC95</th><th>p</th><th>Significativo?</th></tr></thead><tbody>
+<tr><td>% decidido</td><td class="num">−1,56</td><td>[−3,57; 0,45]</td><td class="num">0,128</td><td>Não</td></tr>
+<tr><td>% homologado</td><td class="num">−0,20</td><td>[−3,15; 2,76]</td><td class="num">0,897</td><td>Não</td></tr>
+<tr><td>% com P &gt; 0</td><td class="num">−0,06</td><td>[−3,02; 2,90]</td><td class="num">0,968</td><td>Não</td></tr>
+<tr><td>% com produto</td><td class="num">−0,31</td><td>[−3,46; 2,83]</td><td class="num">0,845</td><td>Não</td></tr>
+<tr><td>% com índice</td><td class="num">−1,14</td><td>[−3,98; 1,70]</td><td class="num">0,431</td><td>Não</td></tr>
+<tr><td>% fracassado</td><td class="num">−0,67</td><td>[−2,52; 1,17]</td><td class="num">0,473</td><td>Não</td></tr>
+<tr><td>% deserto</td><td class="num">−0,69</td><td>[−1,40; 0,01]</td><td>0,054 (Holm 0,43)</td><td>Não</td></tr>
+<tr><td>Compra com índice</td><td class="num">−1,60</td><td>[−5,49; 2,30]</td><td class="num">0,421</td><td>Não</td></tr>
+</tbody></table></div>
+<ul><li>IPW e limites de Lee não foram estimados, porque não há seleção diferencial detectada nem variável de exclusão defensável (<code>05_selecao/3_decisoes_selecao.json</code>).</li></ul></div></section>
+<section class="band alt" id="s8"><div class="in"><h2>8. Placebos dos painéis A2/A5 (M6)</h2><p>1.000 réplicas por painel e desenho (<code>07_placebos/</code>).</p>
+<p><strong>Taxa de rejeição a 5% sob o nulo</strong> (<code>2_tamanho_por_metodo.csv</code>):</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Painel</th><th>Desenho</th><th>CR1 CNPJ</th><th>Escores (wcr)</th><th>Duplo</th><th>DP real ÷ EP</th></tr></thead><tbody>
+<tr><td>A2</td><td>D1</td><td class="num">17,3%</td><td class="num">9,2%</td><td class="num">16,3%</td><td class="num">1,52</td></tr>
+<tr><td>A2</td><td>D2</td><td class="num">15,0%</td><td class="num">12,3%</td><td class="num">14,0%</td><td class="num">1,33</td></tr>
+<tr><td>A5</td><td>D1</td><td class="num">14,8%</td><td class="num">12,5%</td><td class="num">13,2%</td><td class="num">1,37</td></tr>
+<tr><td>A5</td><td>D2</td><td class="num">14,3%</td><td class="num">12,4%</td><td class="num">13,6%</td><td class="num">1,30</td></tr>
+</tbody></table></div>
+<p><strong>Posição do resultado observado</strong> (<code>3_calibracao_estatistica_observada.csv</code>). É um diagnóstico, não um teste formal:</p>
+<ul><li><strong>A2:</strong> t = 3,65. 16 de 1.000 réplicas passam, o que dá p 0,017. Pelo |β|, p é 0,070 (D1) e 0,025 (D2).</li><li><strong>A5:</strong> t = 5,86. Nenhuma réplica passa, então p &lt; 0,001 nos dois desenhos.</li></ul>
+<p><strong>Cluster duplo CNPJ × célula produto-trimestre</strong> (<code>0_observado_cluster_duplo.csv</code>):</p>
+<ul><li>A2: EP 1,12, p &lt; 0,001.</li><li>A5: EP 1,09, p &lt; 0,001.</li><li>A correlação entre CNPJs na mesma célula é negativa, então o cluster duplo não aumenta o EP.</li></ul>
+<h3>Leitura:</h3>
+<ul><li>Os EP usuais desses painéis são 30% a 50% pequenos demais.</li><li>A5 resiste à correção. A2 fica no limite.</li><li>Figura: <code>figuras/m6_placebos_t.png</code>.</li></ul></div></section>
+<section class="band" id="s9"><div class="in"><h2>9. Tendências, HonestDiD e estimadores (M7)</h2><p><strong>Perfil em amostra constante, W = 6, 84 eventos</strong> (<code>08_tendencias/1_perfis_amostra_constante_bandas.csv</code>):</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Trimestre</th><th>Efeito</th><th>IC95</th><th>Banda simultânea</th><th>Significativo?</th></tr></thead><tbody>
+<tr><td>ℓ = −2</td><td class="num">+0,21</td><td>[−7,65; 8,06]</td><td>[−9,41; 9,82]</td><td>Não</td></tr>
+<tr><td>ℓ = 0</td><td class="num">−2,97</td><td>[−10,62; 4,67]</td><td>—</td><td>Não</td></tr>
+<tr><td>ℓ = 1</td><td class="num">−3,38</td><td>[−10,51; 3,74]</td><td>—</td><td>Não</td></tr>
+</tbody></table></div>
+<ul><li>Com W = 12, só 5 eventos têm o perfil completo, o que não é informativo.</li></ul>
+<p><strong>Diagnósticos</strong> (<code>3_falsificacoes_diagnosticos.csv</code>):</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Teste</th><th>Estimativa</th><th>IC95</th><th>p</th><th>Significativo?</th><th>Efeito mínimo detectável</th><th>TOST ±5</th></tr></thead><tbody>
+<tr><td>F1 pré-tendência</td><td class="num">+0,25</td><td>[−6,44; 8,11]</td><td class="num">0,94</td><td>Não</td><td class="num">10,4</td><td>p 0,10 (não rejeita)</td></tr>
+<tr><td>F3 índice do estimado</td><td class="num">+5,52</td><td>[−3,87; 18,80]</td><td class="num">0,32</td><td>Não</td><td class="num">16,3</td><td>—</td></tr>
+<tr><td>F4 placebo −12 meses</td><td class="num">−0,57</td><td>[−10,06; 11,74]</td><td class="num">0,90</td><td>Não</td><td class="num">15,1</td><td>—</td></tr>
+</tbody></table></div>
+<p><strong>HonestDiD</strong> (alvo −3,18, <code>2_honestdid_amostra_constante.csv</code>):</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Restrição</th><th>IC95</th></tr></thead><tbody>
+<tr><td>Original</td><td>[−9,6; 3,2]</td></tr>
+<tr><td>Magnitude relativa M̄ = 0,5</td><td>[−11,8; 5,6]</td></tr>
+<tr><td>M̄ = 1</td><td>[−15,9; 10,3]</td></tr>
+<tr><td>M̄ = 2</td><td>[−25,3; 20,1]</td></tr>
+<tr><td>Suavidade M = 0</td><td>[−18,4; 12,7]</td></tr>
+</tbody></table></div>
+<p>Todos os intervalos incluem zero.</p>
+<p><strong>Estimadores</strong> (<code>4_comparacao_estimadores.csv</code>). Os estimandos e as populações diferem, então concordar não prova paralelismo:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Estimador</th><th>Estimativa</th><th>IC95</th></tr></thead><tbody>
+<tr><td>C1</td><td class="num">−2,43</td><td>[−6,54; 2,05]</td></tr>
+<tr><td>BJS</td><td class="num">−2,66</td><td>[−6,53; 1,19]</td></tr>
+<tr><td>SDID W6</td><td class="num">−4,68</td><td>[−10,47; 1,12]</td></tr>
+<tr><td>dCDH, cesta da V1</td><td class="num">−6,03</td><td>[−9,93; −1,79]</td></tr>
+<tr><td>Callaway–Sant'Anna</td><td class="num">+0,18</td><td>[−6,10; 6,47]</td></tr>
+</tbody></table></div>
+<ul><li>O dCDH teve placebo pré-tendência de +8,1 (p 0,02) na V1.</li></ul>
+<p>Figura: <code>figuras/m7_perfis_bandas.png</code>.</p></div></section>
+<section class="band alt" id="s10"><div class="in"><h2>10. Mecanismos (M8)</h2><p>Fonte: <code>09_mecanismos/1_composicao_desfechos.csv</code>; Holm aplicado sobre 5 desfechos.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Desfecho</th><th>Efeito do AF</th><th>IC95</th><th>p</th><th>p Holm</th><th>Significativo?</th></tr></thead><tbody>
+<tr><td>ln licitantes por item</td><td class="num">+2,34</td><td>[−4,30; 8,98]</td><td class="num">0,49</td><td class="num">0,51</td><td>Não</td></tr>
+<tr><td>% licitantes incumbentes</td><td class="num">−1,86</td><td>[−4,03; 0,31]</td><td class="num">0,093</td><td class="num">0,37</td><td>Não</td></tr>
+<tr><td>% vencedores incumbentes</td><td class="num">−0,64</td><td>[−1,51; 0,23]</td><td class="num">0,147</td><td class="num">0,44</td><td>Não</td></tr>
+<tr><td>Δ HHI das vitórias</td><td class="num">−77</td><td>[−209; 55]</td><td class="num">0,25</td><td class="num">0,51</td><td>Não</td></tr>
+<tr><td>Jaccard dos licitantes</td><td class="num">+0,023</td><td>[0,003; 0,043]</td><td class="num">0,025</td><td class="num">0,13</td><td>Não após Holm</td></tr>
+</tbody></table></div>
+<p><strong>Sinais do D3</strong> (<code>09_mecanismos/2_D3_sinais_verificados.csv</code>):</p>
+<ul><li>Mais licitantes estão associados a queda proporcional maior (−5,07, p &lt; 10⁻⁸⁰).</li><li>Sigilo está associado a queda menor (+3,11, p &lt; 10⁻⁷).</li><li>Ambos são associações dentro do PDF, não efeitos do modo.</li></ul>
+<p><strong>Os R$ 11 bi da V1</strong> são uma extrapolação contábil, não uma estimativa causal (<code>09_mecanismos/3_distincoes_de_leitura.json</code>).</p></div></section>
+<section class="band" id="s11"><div class="in"><h2>11. Materiais com mais AF (pedido do usuário)</h2><p>Fonte: <code>11_materiais_af/</code>. Unidade: compra × classe de material, com 174.529 compras e 37,6% AF (<code>0_geral.csv</code>).</p>
+<p><strong>Classes com mais AF</strong> (<code>1_por_classe.csv</code>, 316 elegíveis com ≥ 200 compras e ≥ 20 UASGs):</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Classe</th><th>% AF</th><th>IC95</th></tr></thead><tbody>
+<tr><td>Alvo de tiro</td><td class="num">56,0</td><td>[43,9; 68,1]</td></tr>
+<tr><td>Bússola de navegação</td><td class="num">55,8</td><td>[42,0; 69,6]</td></tr>
+<tr><td>Carvão vegetal</td><td class="num">53,7</td><td>[47,5; 60,0]</td></tr>
+<tr><td>Coletor de óleo</td><td class="num">50,5</td><td>[38,1; 62,9]</td></tr>
+<tr><td>Moto-esmeril</td><td class="num">50,4</td><td>[39,9; 60,9]</td></tr>
+</tbody></table></div>
+<ul><li>O topo é dominado por ferramentas, solda e peças de manutenção.</li><li>O menor uso está em cueca (13,8%), chinelo (19,3%), queijo (25,7%), condimento (26,4%) e óleo vegetal (26,5%).</li><li><strong>Depois de Holm,</strong> só o carvão vegetal difere da média geral. Nenhuma classe difere dentro da mesma UASG.</li></ul>
+<p><strong>Teste conjunto</strong> (<code>2_testes_conjuntos.json</code>):</p>
+<ul><li>As classes diferem entre si: F = 7,24, p &lt; 10⁻¹⁹⁰.</li><li>Dentro da UASG, também: F = 4,08, p &lt; 10⁻⁸⁰.</li><li>Os dois são significativos, mas o R² da classe é 0,8%, contra 85,6% da UASG.</li></ul>
+<p><strong>H1 (material) × H2 (comprador)</strong> (<code>4_H1_material_vs_H2_comprador.json</code>, <code>4_permutacoes.csv</code>, 200 permutações): 160.616 compras, 134 classes, 4.709 UASGs, 2.603 CNPJs.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Modelo</th><th>R² ajustado</th></tr></thead><tbody>
+<tr><td>Só classe</td><td class="num">1,7%</td></tr>
+<tr><td>Só CNPJ</td><td class="num">54,2%</td></tr>
+<tr><td>Só UASG</td><td class="num">84,8%</td></tr>
+<tr><td>UASG + classe</td><td class="num">84,8%</td></tr>
+</tbody></table></div>
+<ul><li><strong>H1</strong> (classe além da UASG):<ul><li>ganho de 0,0095 p.p.;</li><li>permutação p = 0,005, o mínimo possível; Wald F = 1,82, p = 8×10⁻⁸.</li><li><strong>Significativo, mas desprezível.</strong></li></ul></li><li><strong>H2</strong> (UASG além da classe): ganho de 83 p.p. (52 p.p. para o CNPJ), p = 0,005. <strong>Significativo e grande.</strong></li><li><strong>Polarização:</strong><ul><li>59% das UASGs usam AF em menos de 10% das compras, e 27% em mais de 90%.</li><li>Todas as classes ficam entre 10% e 90%.</li></ul></li><li><strong>Leitura:</strong><ul><li>O modo é uma escolha do comprador, não do material. É uma descrição, não uma causa.</li><li>Isso reforça que comparações entre unidades (A2/A5) carregam características do comprador.</li></ul></li></ul>
+<p>Figura: <code>figuras/m9_classes_maior_uso_af.png</code>.</p></div></section>
+<section class="band alt" id="s12"><div class="in"><h2>12. Resultados divergentes e limites de identificação</h2><h3>Divergências:</h3>
+<ul><li>A associação entre unidades é significativa, enquanto o desenho dentro da unidade não é.</li><li>Os dois apontam na mesma direção (AF mais barato), mas em magnitudes diferentes: cerca de 6 a 8 lp contra 2 a 4 lp.</li><li>A diferença pode vir de seleção de compradores: o modo é quase um traço da UASG.</li><li>Também pode vir da seleção da descrição e de efeitos heterogêneos. Os dados não separam essas explicações.</li></ul>
+<h3>Limites:</h3>
+<ul><li>As pré-tendências são testadas com pouco poder.</li><li>O HonestDiD perde informação já com M̄ = 0,5.</li><li>O W = 12 não tem eventos suficientes.</li><li>A premissa de que as trocas não respondem a choques de preço não é testável diretamente.</li></ul></div></section>
+<section class="band" id="s13"><div class="in"><h2>13. Conclusão</h2><ul><li>O AF está <strong>associado</strong> a preços 4 a 8 lp menores entre unidades.<ul><li>A5 resiste à correção dos placebos; A2 fica no limite.</li><li>A associação some dentro de UASG × produto na cesta inteira e nos itens sem descrição.</li></ul></li><li>O efeito <strong>causal</strong> das trocas de modo é estimado em −2,43 lp, IC95 [−6,30; 1,44], p = 0,22.<ul><li>É <strong>não significativo</strong>, com inferência calibrada.</li><li>O sinal é estável em todos os índices, e a significância só aparece em duas variações.</li></ul></li><li>A evidência não autoriza afirmar que o AF reduz preços, nem que o efeito é zero.</li></ul></div></section>
+</main>
+<footer class="band"><div class="in">Scripts, notas e tabelas: <code>D:\nova analise terceira versao\</code> e <code>analises/nova_analise_v3_20261218/</code> no repositório.</div></footer>
+<script>
+{
+const L=-16,H=10,x=v=>((Math.max(L,Math.min(H,v))-L)/(H-L)*100).toFixed(2)+'%';
+const d=[
+['A5 cesta','UASG + produto × trimestre; p placebo < 0,001',-6.53,-8.71,-4.34,'a'],
+['Amostra fixa','UASG + produto × trimestre; 622.491 itens',-6.99,-11.24,-2.74,'a'],
+['Cesta inteira','UASG + produto × trimestre',-5.59,-9.58,-1.61,'a'],
+['Cesta inteira, UASG × produto','dentro do comprador e do produto',-3.39,-11.72,4.93,'w'],
+['C1, função de influência','158 eventos; p 0,22',-2.43,-6.30,1.44,'c'],
+['C1, bootstrap conjunto','4.999 réplicas',-2.43,-6.27,2.01,'c'],
+['C1, BJS','imputação produto × trimestre',-2.66,-6.53,1.19,'c'],
+['C1 sem corte de extremos','índice bruto',-4.41,-12.36,3.54,'c'],
+['C1, corte |e| ≤ 100 ln 5','uma das 2 variações significativas',-3.94,-6.69,-1.19,'c']
+];
+const f=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toLocaleString('pt-BR',{maximumFractionDigits:2});
+document.getElementById('fp').innerHTML=d.map(([n,s,e,lo,hi,k])=>`<div class="row ${k}"><div class="n">${n}<small>${s}</small></div><div class="tr"><div class="z" style="left:${x(0)}"></div><div class="ci" style="left:${x(lo)};width:calc(${x(hi)} - ${x(lo)})"></div><div class="pt" style="left:${x(e)}"></div></div><div class="v">${f(e)} [${f(lo)}; ${f(hi)}]</div></div>`).join('');
+}
+</script>
+</body>
+</html>

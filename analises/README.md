@@ -311,4 +311,5 @@ protocolo escrito antes dos resultados (módulos M1–M8). Começar por
 - **Observabilidade e mecanismos:** nada significativo (após Holm, no caso dos mecanismos).
 - **Materiais × AF:** a UASG explica 84,8% da escolha do modo e a classe de material 1,7%. O material tem efeito
   significativo, mas desprezível.
+- **Relatório em página:** https://claude.ai/artifact/RbRsmhzoA48bn7nRcqKexN (cópia em `relatorio_v3.html`).
 - **Fora do Git:** `trabalho/` (intermediários e checkpoints).
